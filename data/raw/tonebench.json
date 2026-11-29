@@ -2,24 +2,24 @@
   "health": {
     "sourceId": "tonebench",
     "label": "ToneBench Script Writing",
-    "status": "ok",
-    "fetchedAt": "2026-11-28T15:14:59.385Z",
+    "status": "degraded",
+    "fetchedAt": "2026-11-29T15:17:23.327Z",
     "lastHealthyAt": "2026-11-28T15:14:59.385Z",
-    "staleDays": 0,
+    "staleDays": 1,
     "rowCount": 150,
     "license": "Public Research Leaderboard / Attribution Required",
     "sourceUrl": "https://benchmark.towardsai.com",
-    "message": null,
+    "message": "Live refresh failed (ToneBench produced insufficient valid rows for G-theory SE (0 < 10)); serving cached snapshot from 2026-11-28T15:14:59.385Z",
     "subFeeds": [
       {
         "benchmarkId": "tonebench_writing",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 150,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-11-28T15:14:59.385Z",
-        "message": null
+        "message": "Live refresh failed (ToneBench produced insufficient valid rows for G-theory SE (0 < 10))"
       }
     ],
     "pricingHealth": null

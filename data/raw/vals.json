@@ -3,8 +3,8 @@
     "sourceId": "vals",
     "label": "Vals AI Frontier Suite (8 Benchmarks)",
     "status": "ok",
-    "fetchedAt": "2026-11-28T15:14:59.385Z",
-    "lastHealthyAt": "2026-11-28T15:14:59.385Z",
+    "fetchedAt": "2026-11-29T15:17:23.327Z",
+    "lastHealthyAt": "2026-11-29T15:17:23.327Z",
     "staleDays": 0,
     "rowCount": 447,
     "license": "Public Benchmarks / Attribution Required",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-28T15:14:59.385Z",
+        "lastHealthyAt": "2026-11-29T15:17:23.327Z",
         "message": null
       },
       {
@@ -28,7 +28,7 @@
         "rejectedCount": 1,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-28T15:14:59.385Z",
+        "lastHealthyAt": "2026-11-29T15:17:23.327Z",
         "message": null
       },
       {
@@ -38,7 +38,7 @@
         "rejectedCount": 2,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-28T15:14:59.385Z",
+        "lastHealthyAt": "2026-11-29T15:17:23.327Z",
         "message": null
       },
       {
@@ -48,7 +48,7 @@
         "rejectedCount": 2,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-28T15:14:59.385Z",
+        "lastHealthyAt": "2026-11-29T15:17:23.327Z",
         "message": null
       },
       {
@@ -58,7 +58,7 @@
         "rejectedCount": 6,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-28T15:14:59.385Z",
+        "lastHealthyAt": "2026-11-29T15:17:23.327Z",
         "message": null
       },
       {
@@ -68,7 +68,7 @@
         "rejectedCount": 6,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-28T15:14:59.385Z",
+        "lastHealthyAt": "2026-11-29T15:17:23.327Z",
         "message": null
       },
       {
@@ -78,7 +78,7 @@
         "rejectedCount": 2,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-28T15:14:59.385Z",
+        "lastHealthyAt": "2026-11-29T15:17:23.327Z",
         "message": null
       },
       {
@@ -88,7 +88,7 @@
         "rejectedCount": 4,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-28T15:14:59.385Z",
+        "lastHealthyAt": "2026-11-29T15:17:23.327Z",
         "message": null
       }
     ],
@@ -9565,7 +9565,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9591,7 +9591,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9617,7 +9617,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9643,7 +9643,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9669,7 +9669,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9695,7 +9695,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9721,7 +9721,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9747,7 +9747,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9773,7 +9773,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9799,7 +9799,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9825,7 +9825,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9851,7 +9851,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9877,7 +9877,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9903,7 +9903,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9929,7 +9929,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9955,7 +9955,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9981,7 +9981,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10007,7 +10007,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10033,7 +10033,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10059,7 +10059,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10085,7 +10085,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10111,7 +10111,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10137,7 +10137,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10163,7 +10163,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10189,7 +10189,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10216,7 +10216,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10242,7 +10242,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10268,7 +10268,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10294,7 +10294,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10321,7 +10321,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10347,7 +10347,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10373,7 +10373,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10399,7 +10399,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10425,7 +10425,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10451,7 +10451,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10477,7 +10477,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10503,7 +10503,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10529,7 +10529,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10555,7 +10555,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10581,7 +10581,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10607,7 +10607,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10633,7 +10633,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10659,7 +10659,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10685,7 +10685,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10711,7 +10711,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10737,7 +10737,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10763,7 +10763,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10789,7 +10789,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10815,7 +10815,33 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
+        "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
+      },
+      {
+        "sourceId": "vals",
+        "sourceRowId": "vals:tax_agent_bench:openai/gpt-6.2-astra",
+        "benchmarkId": "vals_tax_agent",
+        "benchmarkVersion": "1",
+        "domainId": "research",
+        "rawModelName": "openai/gpt-6.2-astra",
+        "rawProvider": "openai",
+        "rawEffort": "max",
+        "rawHarness": null,
+        "observedHarness": "Vals Tax Agent",
+        "harnessRegime": "native",
+        "rawScore": 24.33,
+        "seRaw": 3.094,
+        "ciHalfWidth": 6.0642,
+        "ciLower": null,
+        "ciUpper": null,
+        "battleCount": 187,
+        "measuredCostUsd": 7.898144,
+        "suiteCostUsd": null,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10841,7 +10867,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10867,7 +10893,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10893,33 +10919,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
-        "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
-      },
-      {
-        "sourceId": "vals",
-        "sourceRowId": "vals:tax_agent_bench:openai/gpt-6.2-astra",
-        "benchmarkId": "vals_tax_agent",
-        "benchmarkVersion": "1",
-        "domainId": "research",
-        "rawModelName": "openai/gpt-6.2-astra",
-        "rawProvider": "openai",
-        "rawEffort": "max",
-        "rawHarness": null,
-        "observedHarness": "Vals Tax Agent",
-        "harnessRegime": "native",
-        "rawScore": 21.84,
-        "seRaw": 2.794,
-        "ciHalfWidth": 5.4762,
-        "ciLower": null,
-        "ciUpper": null,
-        "battleCount": 187,
-        "measuredCostUsd": 7.898144,
-        "suiteCostUsd": null,
-        "measuredInputTokens": null,
-        "measuredOutputTokens": null,
-        "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10945,7 +10945,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10971,7 +10971,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10997,7 +10997,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11023,7 +11023,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11049,7 +11049,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11076,7 +11076,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11102,7 +11102,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11128,7 +11128,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11154,7 +11154,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11180,7 +11180,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11206,7 +11206,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11232,7 +11232,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11259,7 +11259,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11285,7 +11285,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11311,7 +11311,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11337,7 +11337,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11363,7 +11363,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11389,7 +11389,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11415,7 +11415,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11441,7 +11441,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11467,7 +11467,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11493,7 +11493,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11519,7 +11519,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11545,7 +11545,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11571,7 +11571,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11597,7 +11597,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11623,7 +11623,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11649,7 +11649,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11675,7 +11675,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11701,7 +11701,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11727,7 +11727,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-11-25",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       }
     ],
