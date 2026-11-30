@@ -3,8 +3,8 @@
     "sourceId": "aikido",
     "label": "Aikido Arena Real-World CVE Detection",
     "status": "ok",
-    "fetchedAt": "2026-11-29T15:17:23.327Z",
-    "lastHealthyAt": "2026-11-29T15:17:23.327Z",
+    "fetchedAt": "2026-11-30T18:43:46.896Z",
+    "lastHealthyAt": "2026-11-30T18:43:46.896Z",
     "staleDays": 0,
     "rowCount": 14,
     "license": "Public Research Leaderboard / Attribution Required",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-29T15:17:23.327Z",
+        "lastHealthyAt": "2026-11-30T18:43:46.896Z",
         "message": null
       }
     ],
