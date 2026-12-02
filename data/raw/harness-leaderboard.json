@@ -2,24 +2,24 @@
   "health": {
     "sourceId": "harness-leaderboard",
     "label": "Harness Leaderboard (TB 2.1 + DeepSWE)",
-    "status": "ok",
-    "fetchedAt": "2026-11-30T18:43:46.896Z",
+    "status": "degraded",
+    "fetchedAt": "2026-12-02T01:40:34.413Z",
     "lastHealthyAt": "2026-11-30T18:43:46.896Z",
-    "staleDays": 0,
+    "staleDays": 1,
     "rowCount": 84,
     "license": "Apache-2.0",
     "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard",
-    "message": null,
+    "message": "Live refresh failed (HTTP 404 for https://joelniklaus-harness-leaderboard.hf.space/); serving cached snapshot from 2026-11-30T18:43:46.896Z",
     "subFeeds": [
       {
         "benchmarkId": "__harness_leaderboard__",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 84,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-11-30T18:43:46.896Z",
-        "message": null
+        "message": "Live refresh failed (HTTP 404 for https://joelniklaus-harness-leaderboard.hf.space/)"
       }
     ],
     "pricingHealth": null
