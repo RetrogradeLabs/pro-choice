@@ -3,8 +3,8 @@
     "sourceId": "harness-leaderboard",
     "label": "Harness Leaderboard (TB 2.1 + DeepSWE)",
     "status": "ok",
-    "fetchedAt": "2026-12-03T01:46:36.970Z",
-    "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+    "fetchedAt": "2026-12-03T06:37:46.532Z",
+    "lastHealthyAt": "2026-12-03T06:37:46.532Z",
     "staleDays": 0,
     "rowCount": 102,
     "license": "Apache-2.0",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       }
     ],
@@ -29,7 +29,7 @@
     "pricing": [],
     "harnessLeaderboard": {
       "sourceVersion": "0.1.13",
-      "upstreamGeneratedAt": "2026-12-03T01:45:51Z",
+      "upstreamGeneratedAt": "2026-12-03T06:36:29Z",
       "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "slices": [
         {

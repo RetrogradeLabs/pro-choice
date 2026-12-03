@@ -3,10 +3,10 @@
     "sourceId": "surge",
     "label": "Surge AI Frontier Benchmarks (11 Benchmarks)",
     "status": "ok",
-    "fetchedAt": "2026-12-03T01:46:36.970Z",
-    "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+    "fetchedAt": "2026-12-03T06:37:46.532Z",
+    "lastHealthyAt": "2026-12-03T06:37:46.532Z",
     "staleDays": 0,
-    "rowCount": 411,
+    "rowCount": 413,
     "license": "Public Research Leaderboards / Attribution Required",
     "sourceUrl": "https://www.surgehq.ai/benchmarks",
     "message": null,
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
@@ -28,7 +28,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
@@ -38,7 +38,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
@@ -48,7 +48,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
@@ -58,7 +58,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
@@ -68,7 +68,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
@@ -78,7 +78,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
@@ -88,7 +88,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
@@ -98,7 +98,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
@@ -108,17 +108,17 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       },
       {
         "benchmarkId": "surge_sudo_l7",
         "status": "ok",
-        "rowCount": 25,
+        "rowCount": 27,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "lastHealthyAt": "2026-12-03T06:37:46.532Z",
         "message": null
       }
     ],
@@ -10053,6 +10053,31 @@
       },
       {
         "sourceId": "surge",
+        "sourceRowId": "surge:sudo-l7:Hy Hy4 (High reasoning)",
+        "benchmarkId": "surge_sudo_l7",
+        "benchmarkVersion": "1.0",
+        "domainId": "coding",
+        "rawModelName": "Hy Hy4",
+        "rawProvider": "Hunyuan",
+        "rawEffort": "high",
+        "rawHarness": null,
+        "observedHarness": "Direct API",
+        "harnessRegime": "standardized",
+        "rawScore": 25.6,
+        "ciHalfWidth": null,
+        "ciLower": null,
+        "ciUpper": null,
+        "battleCount": null,
+        "measuredCostUsd": null,
+        "suiteCostUsd": null,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": null,
+        "sourceUrl": "https://www.surgehq.ai/benchmarks/sudo-l7"
+      },
+      {
+        "sourceId": "surge",
         "sourceRowId": "surge:sudo-l7:Qwen 4 Max (xHigh reasoning)",
         "benchmarkId": "surge_sudo_l7",
         "benchmarkVersion": "1.0",
@@ -10364,6 +10389,31 @@
         "observedHarness": "Direct API",
         "harnessRegime": "standardized",
         "rawScore": 10.6,
+        "ciHalfWidth": null,
+        "ciLower": null,
+        "ciUpper": null,
+        "battleCount": null,
+        "measuredCostUsd": null,
+        "suiteCostUsd": null,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": null,
+        "sourceUrl": "https://www.surgehq.ai/benchmarks/sudo-l7"
+      },
+      {
+        "sourceId": "surge",
+        "sourceRowId": "surge:sudo-l7:Ergo 1.0 (Max reasoning)",
+        "benchmarkId": "surge_sudo_l7",
+        "benchmarkVersion": "1.0",
+        "domainId": "coding",
+        "rawModelName": "Ergo 1.0",
+        "rawProvider": "Amazon",
+        "rawEffort": "max",
+        "rawHarness": null,
+        "observedHarness": "Direct API",
+        "harnessRegime": "standardized",
+        "rawScore": 9.7,
         "ciHalfWidth": null,
         "ciLower": null,
         "ciUpper": null,
