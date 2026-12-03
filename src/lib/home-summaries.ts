@@ -107,7 +107,10 @@ export function buildHomeSummaries(
         const formattedV = v
           ? v
               .split(" / ")
-              .map((part) => `v${part.replace(/^v/i, "")}`)
+              .map((part) => {
+                const stripped = part.trim().replace(/^v/i, "");
+                return `v${stripped.split("+")[0]!.trim() || stripped}`;
+              })
               .join(" / ")
           : null;
         return {

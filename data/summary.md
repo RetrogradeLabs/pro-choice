@@ -1,8 +1,8 @@
 # ProChoice Daily Ingestion Summary
 
-- Generated at: 2026-12-02T01:40:34.413Z
-- Snapshot hash: `beafb196dad6dd27`
-- Unmapped allowlisted records: 526
+- Generated at: 2026-12-03T01:46:36.970Z
+- Snapshot hash: `01a8389d29f8fe06`
+- Unmapped allowlisted records: 525
 
 ## Mandatory Source Health
 | Source | Status | Rows | Stale Days | Note |
@@ -15,19 +15,19 @@
 | Epoch AI Benchmark Hub (2 Frontier Benchmarks) | OK | 185 | 0 | OK |
 | FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | OK | 130 | 0 | OK |
 | LMArena Style-Controlled & Agent Parquet Leaderboards | OK | 877 | 0 | OK |
-| Harness Leaderboard (TB 2.1 + DeepSWE) | DEGRADED | 84 | 1 | Live refresh failed (HTTP 404 for https://joelniklaus-harness-leaderboard.hf.space/); serving cached snapshot from 2026-11-30T18:43:46.896Z |
+| Harness Leaderboard (TB 2.1 + DeepSWE) | OK | 102 | 0 | OK |
 | LiveBench 2.0 Contamination-Free Suite | OK | 41 | 0 | OK |
-| Vals AI Frontier Suite (8 Benchmarks) | OK | 447 | 0 | OK |
-| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 907 | 0 | designarena_3d: Upstream btStdErr null on 171 rows; conservatively down-weighted by reliability model; designarena_dataviz: Upstream btStdErr null on 107 rows; conservatively down-weighted by reliability model; designarena_gamedev: Upstream btStdErr null on 178 rows; conservatively down-weighted by reliability model; designarena_mobileapps: Upstream btStdErr null on 56 rows; conservatively down-weighted by reliability model; designarena_slides: Upstream btStdErr null on 38 rows; conservatively down-weighted by reliability model; designarena_svg: Upstream btStdErr null on 147 rows; conservatively down-weighted by reliability model; designarena_website: Upstream btStdErr null on 210 rows; conservatively down-weighted by reliability model |
-| Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 398 | 0 | OK |
-| ToneBench Script Writing | DEGRADED | 150 | 3 | Live refresh failed (ToneBench produced insufficient valid rows for G-theory SE (0 < 10)); serving cached snapshot from 2026-11-28T15:14:59.385Z |
+| Vals AI Frontier Suite (8 Benchmarks) | OK | 451 | 0 | OK |
+| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 915 | 0 | designarena_3d: Upstream btStdErr null on 173 rows; conservatively down-weighted by reliability model; designarena_dataviz: Upstream btStdErr null on 107 rows; conservatively down-weighted by reliability model; designarena_gamedev: Upstream btStdErr null on 179 rows; conservatively down-weighted by reliability model; designarena_mobileapps: Upstream btStdErr null on 57 rows; conservatively down-weighted by reliability model; designarena_slides: Upstream btStdErr null on 39 rows; conservatively down-weighted by reliability model; designarena_svg: Upstream btStdErr null on 148 rows; conservatively down-weighted by reliability model; designarena_website: Upstream btStdErr null on 212 rows; conservatively down-weighted by reliability model |
+| Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 411 | 0 | OK |
+| ToneBench Script Writing | OK | 157 | 0 | OK |
 | First-Party API Pricing (LiteLLM Verified SKUs) | OK | 71 | 0 | OK |
 
 ## Domain Coverage
 | Domain | Epoch | Eligible | Provisional | Frontier Curves |
 | :--- | :--- | ---: | ---: | ---: |
 | Coding | coding-v3.0.0 | 59 | 70 | 9 |
-| Writing | writing-v4.0.0 | 37 | 126 | 8 |
+| Writing | writing-v5.0.0 | 39 | 132 | 8 |
 | Design | design-code-v4.0.0 | 68 | 65 | 9 |
 | Research | research-v4.0.0 | 48 | 196 | 9 |
 | Cyber | cyber-v3.0.0 | 28 | 5 | 9 |
@@ -35,7 +35,7 @@
 
 ## Longitudinal Epoch Linking
 - coding-v3.0.0/standardized vs coding-v2.0.0.json: Verified Mean-Sigma link (n=64, labs=9, r=0.970)
-- writing-v4.0.0/native vs writing-v3.0.0.json: Verified Mean-Sigma link (n=43, labs=8, r=0.968)
+- writing-v5.0.0/native vs writing-v4.0.0.json: Verified Mean-Sigma link (n=40, labs=8, r=0.995)
 - design-code-v4.0.0/native vs design-code-v3.0.0.json: Verified Mean-Sigma link (n=70, labs=9, r=0.996)
 - research-v4.0.0/native vs research-v3.0.0.json: Verified Mean-Sigma link (n=54, labs=9, r=0.968)
 - cyber-v3.0.0/native vs cyber-v2.0.0.json: Verified Mean-Sigma link (n=33, labs=9, r=0.995)
@@ -56,11 +56,11 @@
 | livebench_long_agentic | coding | ACTIVE | 9 | 0.25 | 42% | 0.98 | WARNING |
 | aa_agent_frontiercode | harnesses | ACTIVE | 8 | 0.21 | 54% | N/A | HEALTHY |
 | lmarena_creative_writing | writing | ACTIVE | 9 | 0.00 | 69% | N/A | HEALTHY |
-| tonebench_writing | writing | ACTIVE | 9 | 0.06 | 31% | N/A | WARNING |
-| lmarena_webdev | design_code | ACTIVE | 9 | 0.00 | 92% | 0.98 | HEALTHY |
+| tonebench_writing | writing | ACTIVE | 9 | 0.07 | 19% | N/A | WARNING |
+| lmarena_webdev | design_code | ACTIVE | 9 | 0.00 | 92% | 0.97 | HEALTHY |
 | designarena_website | design_code | ACTIVE | 9 | N/A | N/A | 0.96 | WARNING |
 | designarena_svg | design_code | ACTIVE | 9 | N/A | N/A | 0.96 | WARNING |
-| designarena_3d | design_code | ACTIVE | 9 | N/A | N/A | 0.96 | WARNING |
+| designarena_3d | design_code | ACTIVE | 9 | N/A | N/A | 0.95 | WARNING |
 | designarena_gamedev | design_code | ACTIVE | 9 | N/A | N/A | 0.96 | WARNING |
 | designarena_dataviz | design_code | ACTIVE | 9 | N/A | N/A | 0.97 | WARNING |
 | designarena_mobileapps | design_code | ACTIVE | 8 | N/A | N/A | 0.97 | WARNING |

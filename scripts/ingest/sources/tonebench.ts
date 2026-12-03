@@ -15,7 +15,8 @@ const TONEBENCH_PAGE_URL = "https://benchmark.towardsai.com";
 const EXPECTED_TASK_COUNT = 10;
 const EXPECTED_RANKING_STATUS = "current_10_task_rank";
 const EXPECTED_SCORE_SCOPE = "10_task_current";
-const EXPECTED_JUDGES = ["glm53f", "gpt61", "jev", "published"] as const;
+const EXPECTED_JUDGES = ["glm53fh", "gpt6a", "musee", "published"] as const;
+const PANEL_LAB_PROVIDERS = new Set(["anthropic", "openai", "zhipu", "meta"]);
 const MIN_BOARD_MODELS = 10;
 const MAX_MEAN_DRIFT_PP = 0.15;
 
@@ -56,6 +57,7 @@ interface ToneBenchProvenance {
   weights_sha?: unknown;
   contract_sha?: unknown;
   skills_sha?: unknown;
+  persona_facts_sha?: unknown;
 }
 
 interface ToneBenchRouteOverride {
@@ -74,6 +76,7 @@ interface ToneBenchModelProvenance {
 
 interface ToneBenchPanel {
   judges_used?: unknown;
+  judge_spread?: unknown;
   per_judge_overall?: Record<string, unknown>;
 }
 
@@ -338,6 +341,7 @@ export const tonebenchAdapter: SourceAdapter = {
     const weightsSha = readNonEmptyString(provTop?.weights_sha);
     const contractSha = readNonEmptyString(provTop?.contract_sha);
     const skillsSha = readNonEmptyString(provTop?.skills_sha);
+    const personaFactsSha = readNonEmptyString(provTop?.persona_facts_sha);
     if (
       !judgeRev ||
       !generationRev ||
@@ -345,14 +349,15 @@ export const tonebenchAdapter: SourceAdapter = {
       !rubricAnchorsSha ||
       !weightsSha ||
       !contractSha ||
-      !skillsSha
+      !skillsSha ||
+      !personaFactsSha
     ) {
       throw new Error(
         "ToneBench JSON missing required provenance comparability fingerprint fields",
       );
     }
 
-    // Lock comparability fingerprint (judge x generation x rubric x anchors x weights x contract x skills x tasks x judges)
+    // Lock comparability fingerprint (judge x generation x rubric x anchors x weights x contract x skills x persona x tasks x judges)
     const sortedTaskIds = taskIds.toSorted((a, b) => (a < b ? -1 : a > b ? 1 : 0));
     const fingerprintHash = createHash("sha256")
       .update(
@@ -364,6 +369,7 @@ export const tonebenchAdapter: SourceAdapter = {
           weightsSha,
           contractSha,
           skillsSha,
+          personaFactsSha,
           sortedTaskIds.join(","),
           EXPECTED_JUDGES.join(","),
         ].join("|"),
@@ -486,8 +492,12 @@ export const tonebenchAdapter: SourceAdapter = {
         rejectRow(rowId);
         continue;
       }
-      const judgeMean = judgeScores.reduce((acc, v) => acc + v, 0) / judgeScores.length;
-      if (Math.abs(overall - judgeMean) > MAX_MEAN_DRIFT_PP) {
+      const publishedSpread = parseNumeric(panel?.judge_spread);
+      const actualSpread = Math.max(...judgeScores) - Math.min(...judgeScores);
+      if (
+        publishedSpread !== null &&
+        Math.abs(publishedSpread - actualSpread) > MAX_MEAN_DRIFT_PP
+      ) {
         rejectRow(rowId);
         continue;
       }
@@ -668,17 +678,16 @@ export const tonebenchAdapter: SourceAdapter = {
       );
     }
 
-    // Two-facet Brennan (2001) crossed Model x Task (10) x Judge (4) G-theory relative SE with pooled MS floor
+    // Two-facet Brennan (2001) crossed Model x Task (10) x scale-equalized Judge (4; 3 voting for own-lab models) G-theory SE
     const M = cleanCandidates.length;
     const T = EXPECTED_TASK_COUNT;
     const J = EXPECTED_JUDGES.length;
     const taskMeans = Array.from({ length: T }, () => 0);
-    const judgeMeans = Array.from({ length: J }, () => 0);
+    const rawJudgeMeans = Array.from({ length: J }, () => 0);
+    const rawJudgeSds = Array.from({ length: J }, () => 0);
     const rowTaskMeans = Array.from({ length: M }, () => 0);
-    const rowJudgeMeans = Array.from({ length: M }, () => 0);
 
     let grandTaskMean = 0;
-    let grandJudgeMean = 0;
     for (let i = 0; i < M; i++) {
       const cand = cleanCandidates[i]!;
       let tSum = 0;
@@ -690,19 +699,36 @@ export const tonebenchAdapter: SourceAdapter = {
       rowTaskMeans[i] = tSum / T;
       grandTaskMean += rowTaskMeans[i]!;
 
-      let jSum = 0;
       for (let j = 0; j < J; j++) {
-        const val = cand.judgeScores[j]!;
-        jSum += val;
-        judgeMeans[j] = judgeMeans[j]! + val;
+        rawJudgeMeans[j] = rawJudgeMeans[j]! + cand.judgeScores[j]!;
       }
-      rowJudgeMeans[i] = jSum / J;
-      grandJudgeMean += rowJudgeMeans[i]!;
     }
     grandTaskMean /= M;
-    grandJudgeMean /= M;
     for (let t = 0; t < T; t++) taskMeans[t] = taskMeans[t]! / M;
-    for (let j = 0; j < J; j++) judgeMeans[j] = judgeMeans[j]! / M;
+    for (let j = 0; j < J; j++) rawJudgeMeans[j] = rawJudgeMeans[j]! / M;
+
+    let overallVarSum = 0;
+    for (let i = 0; i < M; i++) {
+      const d = rowTaskMeans[i]! - grandTaskMean;
+      overallVarSum += d * d;
+      for (let j = 0; j < J; j++) {
+        const dj = cleanCandidates[i]!.judgeScores[j]! - rawJudgeMeans[j]!;
+        rawJudgeSds[j] = rawJudgeSds[j]! + dj * dj;
+      }
+    }
+    const overallSd = Math.sqrt(overallVarSum / M);
+    for (let j = 0; j < J; j++) rawJudgeSds[j] = Math.sqrt(rawJudgeSds[j]! / M);
+    if (!(overallSd > 0) || rawJudgeSds.some((sd) => !(sd > 0))) {
+      throw new Error("ToneBench judge scale equalization degenerate");
+    }
+
+    // Align each judge to the published consensus scale (matching ToneBench r7 equal-say scale normalization)
+    const alignedJudgeScores: number[][] = cleanCandidates.map((cand) =>
+      cand.judgeScores.map(
+        (val, j) => grandTaskMean + ((val - rawJudgeMeans[j]!) / rawJudgeSds[j]!) * overallSd,
+      ),
+    );
+    const rowJudgeMeans = alignedJudgeScores.map((scores) => scores.reduce((s, v) => s + v, 0) / J);
 
     const rowTaskVar = Array.from({ length: M }, () => 0);
     const rowJudgeVar = Array.from({ length: M }, () => 0);
@@ -720,29 +746,37 @@ export const tonebenchAdapter: SourceAdapter = {
       ssMT += sT;
       rowTaskVar[i] = (finiteCorrection * sT) / ((T - 1) * T);
 
+      const jScores = alignedJudgeScores[i]!;
+      const votingJ =
+        cand.obs.rawProvider && PANEL_LAB_PROVIDERS.has(cand.obs.rawProvider) ? J - 1 : J;
       let sJ = 0;
       for (let j = 0; j < J; j++) {
-        const resid = cand.judgeScores[j]! - rowJudgeMeans[i]! - (judgeMeans[j]! - grandJudgeMean);
+        const resid = jScores[j]! - rowJudgeMeans[i]!;
         sJ += resid * resid;
       }
       ssMJ += sJ;
-      rowJudgeVar[i] = (finiteCorrection * sJ) / ((J - 1) * J);
+      rowJudgeVar[i] = (finiteCorrection * sJ) / ((J - 1) * votingJ);
     }
 
     const pooledVT = ssMT / ((M - 1) * (T - 1) * T);
-    const pooledVJ = ssMJ / ((M - 1) * (J - 1) * J);
-    if (!Number.isFinite(pooledVT) || !Number.isFinite(pooledVJ) || pooledVT + pooledVJ <= 0) {
+    const pooledMsMJ = ssMJ / ((M - 1) * (J - 1));
+    if (!Number.isFinite(pooledVT) || !Number.isFinite(pooledMsMJ) || pooledVT + pooledMsMJ <= 0) {
       throw new Error("ToneBench G-theory variance components degenerate");
     }
 
-    const observations: RawObservation[] = cleanCandidates.map((cand, i) => ({
-      ...cand.obs,
-      seRaw: Number(
-        Math.sqrt(Math.max(rowTaskVar[i]!, pooledVT) + Math.max(rowJudgeVar[i]!, pooledVJ)).toFixed(
-          4,
+    const observations: RawObservation[] = cleanCandidates.map((cand, i) => {
+      const votingJ =
+        cand.obs.rawProvider && PANEL_LAB_PROVIDERS.has(cand.obs.rawProvider) ? J - 1 : J;
+      const pooledVJ = pooledMsMJ / votingJ;
+      return {
+        ...cand.obs,
+        seRaw: Number(
+          Math.sqrt(
+            Math.max(rowTaskVar[i]!, pooledVT) + Math.max(rowJudgeVar[i]!, pooledVJ),
+          ).toFixed(4),
         ),
-      ),
-    }));
+      };
+    });
 
     return {
       observations,

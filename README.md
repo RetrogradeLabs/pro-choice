@@ -19,16 +19,16 @@ Open-source LLM leaderboard and coding agent harness benchmark by [Retrograde La
 
 ## Live composite indices
 
-Snapshot `beafb196dad6dd27`, updated `2026-12-02` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
+Snapshot `01a8389d29f8fe06`, updated `2026-12-03` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
 
 | Composite index | Active benchmarks | Budget | Best value | Top score |
 | :--- | :---: | :--- | :--- | :--- |
 | [Coding](https://prochoice.industries/coding) | 6 | GPT-6 Luna at 21.5, \$0.0051 | GPT-6.1 Terra at 57.4, \$0.17 | Claude Fable 5.2 at 90.0, \$26.5 |
-| [Writing](https://prochoice.industries/writing) | 2 | GPT-6 Luna at 46.2, \$0.0030 | Claude Opus 5.5 at 73.5, \$0.12 | Claude Fable 5.2 at 75.2, \$0.24 |
-| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 49.0, \$0.0051 | GPT-6.2 Sol at 80.1, \$0.17 | Claude Fable 5.2 at 86.0, \$3.27 |
+| [Writing](https://prochoice.industries/writing) | 2 | GPT-6 Luna at 46.5, \$0.0030 | Claude Opus 5.5 at 73.4, \$0.12 | Claude Fable 5.2 at 75.4, \$0.24 |
+| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 49.0, \$0.0051 | GPT-6.2 Sol at 80.2, \$0.17 | Claude Fable 5.2 at 85.9, \$3.29 |
 | [Research](https://prochoice.industries/research) | 27 | Muse Ember at 53.5, \$0.14 | N/A | Gemini 4 Neon at 77.5, \$3.74 |
 | [Cyber](https://prochoice.industries/cyber) | 3 | GPT-6.1 Terra at 56.4, \$0.44 | GPT-6.2 Sol at 68.6, \$0.80 | Claude Fable 5.2 at 78.4, \$7.93 |
-| [Harnesses](https://prochoice.industries/harnesses) | 1 (+3 controlled) | OpenClaw at 39.5%, \$0.35 | Codex CLI at 42.8%, \$0.49 | OpenCode at 47.7%, \$0.49 |
+| [Harnesses](https://prochoice.industries/harnesses) | 1 (+3 controlled) | Mistral Vibe at 34.9%, \$0.32 | OpenClaw at 39.6%, \$0.35 | OpenCode at 47.8%, \$0.49 |
 
 ## Why ProChoice
 

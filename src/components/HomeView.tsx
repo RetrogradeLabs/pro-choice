@@ -209,11 +209,11 @@ export function HomeView({ summaries, onSelectDomain }: HomeViewProps) {
                               className="h-2 w-2 shrink-0 rounded-full bg-(--interactive)"
                             />
                           )}
-                          <span className="truncate font-sans text-[12.5px] font-medium text-(--ink)">
+                          <span className="truncate font-sans text-[12.5px] font-medium text-(--ink) xl:shrink-0">
                             {sum.topPick.name}
                           </span>
                           {sum.topPick.effort ? (
-                            <span className="hidden shrink-0 text-[10.5px] text-(--ink-faint) xl:inline">
+                            <span className="hidden min-w-0 truncate text-[10.5px] text-(--ink-faint) xl:inline">
                               {sum.topPick.effort}
                             </span>
                           ) : null}
@@ -238,11 +238,11 @@ export function HomeView({ summaries, onSelectDomain }: HomeViewProps) {
                               className="h-2 w-2 shrink-0 rounded-full bg-(--ink-muted)"
                             />
                           )}
-                          <span className="truncate font-sans text-[12.5px] text-(--ink-secondary)">
+                          <span className="truncate font-sans text-[12.5px] text-(--ink-secondary) xl:shrink-0">
                             {sum.secondaryPick.name}
                           </span>
                           {sum.secondaryPick.effort ? (
-                            <span className="hidden shrink-0 text-[10.5px] text-(--ink-faint) xl:inline">
+                            <span className="hidden min-w-0 truncate text-[10.5px] text-(--ink-faint) xl:inline">
                               {sum.secondaryPick.effort}
                             </span>
                           ) : null}

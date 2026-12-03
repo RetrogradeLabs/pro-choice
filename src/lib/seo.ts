@@ -748,7 +748,7 @@ export function renderDomainMarkdown(
       "## Controlled benchmark sources",
       "",
       "- FrontierHarness Eval v1.1 (Terminal-Bench 2.1 + Terminal-Bench 4.0): https://frontierharness.org/",
-      "- Harness Leaderboard (Terminal-Bench 2.1 + DeepSWE v1.1): https://joelniklaus-harness-leaderboard.hf.space/",
+      "- Harness Leaderboard (Terminal-Bench 2.1 + DeepSWE v1.1): https://harness-hub-harness-leaderboard.hf.space/",
     );
   }
 

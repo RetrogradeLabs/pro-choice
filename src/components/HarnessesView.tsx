@@ -29,12 +29,16 @@ const MARGIN = { top: 34, right: 28, bottom: 42, left: 50 };
 const EASE = [0.22, 1, 0.36, 1] as const;
 const SNAP_RADIUS_PX = 24;
 
-function formatVersionLabel(version: string | null): string | null {
+function formatVersionLabel(version: string | null, compact = false): string | null {
   const cleaned = normalizeHarnessVersion(version);
   if (!cleaned) return null;
   return cleaned
     .split(" / ")
-    .map((part) => `v${part.replace(/^v/i, "")}`)
+    .map((part) => {
+      const stripped = part.trim().replace(/^v/i, "");
+      const display = compact ? stripped.split("+")[0]!.trim() : stripped;
+      return `v${display || stripped}`;
+    })
     .join(" / ");
 }
 
@@ -309,8 +313,11 @@ export function HarnessesControlledView({
                     </button>
                   </h2>
 
-                  <p className="mt-1 font-mono text-[11px] text-(--ink-faint)">
-                    {formatVersionLabel(h.version) ?? "Latest"}
+                  <p
+                    title={formatVersionLabel(h.version) ?? undefined}
+                    className="mt-1 truncate font-mono text-[11px] text-(--ink-faint)"
+                  >
+                    {formatVersionLabel(h.version, true) ?? "Latest"}
                     {h.costPerPassUsd !== null
                       ? ` · ${formatCost(h.costPerPassUsd, "usd_per_task")} / solved`
                       : ""}
@@ -579,13 +586,13 @@ export function HarnessesControlledView({
                       }}
                     />
                     <span className="font-medium text-(--ink)">{hoveredEntry.name}</span>
-                    {formatVersionLabel(hoveredEntry.version) ? (
+                    {formatVersionLabel(hoveredEntry.version, true) ? (
                       <>
                         <span aria-hidden="true" className="text-(--ink-faint)">
                           ·
                         </span>
                         <span className="font-mono text-[10.5px] text-(--ink-faint)">
-                          {formatVersionLabel(hoveredEntry.version)}
+                          {formatVersionLabel(hoveredEntry.version, true)}
                         </span>
                       </>
                     ) : null}
@@ -603,45 +610,45 @@ export function HarnessesControlledView({
           const presentCols = HARNESS_BENCHMARK_COLS.filter((col) =>
             entries.some((e) => e.benchmarks.some((b) => col.matchIds.includes(b.benchmarkId))),
           );
-          const firstColPct = 22 + (3 - presentCols.length) * 7.5;
+          const firstColPct = 25 + (3 - presentCols.length) * 7.5;
           return (
             <div className="overflow-x-auto">
-              <table className="w-full min-w-220 table-fixed border-collapse text-left text-[12.5px] tabular">
+              <table className="w-full min-w-240 table-fixed border-collapse text-left text-[12.5px] tabular">
                 <colgroup>
                   <col style={{ width: `${firstColPct}%` }} />
-                  <col style={{ width: "11%" }} />
-                  <col style={{ width: "9%" }} />
+                  <col style={{ width: "11.5%" }} />
+                  <col style={{ width: "8.5%" }} />
                   {presentCols.map((col) => (
                     <col key={col.id} style={{ width: "7.5%" }} />
                   ))}
-                  <col style={{ width: "10.5%" }} />
-                  <col style={{ width: "12.5%" }} />
-                  <col style={{ width: "12.5%" }} />
+                  <col style={{ width: "9.5%" }} />
+                  <col style={{ width: "11.5%" }} />
+                  <col style={{ width: "11.5%" }} />
                 </colgroup>
                 <thead>
                   <tr className="border-b border-(--border) bg-(--subtle) font-mono text-[11px] font-normal text-(--ink-faint)">
                     <th className="py-2.5 pl-5 pr-3 font-normal whitespace-nowrap sm:pl-9 lg:pl-11">
                       Harness
                     </th>
-                    <th className="px-3 py-2.5 font-normal whitespace-nowrap">Provider</th>
-                    <th className="px-3 py-2.5 text-right font-normal whitespace-nowrap">
+                    <th className="px-2.5 py-2.5 font-normal whitespace-nowrap">Provider</th>
+                    <th className="px-2.5 py-2.5 text-right font-normal whitespace-nowrap">
                       Pass rate
                     </th>
                     {presentCols.map((col) => (
                       <th
                         key={col.id}
-                        className="px-3 py-2.5 text-right font-normal whitespace-nowrap"
+                        className="px-2.5 py-2.5 text-right font-normal whitespace-nowrap"
                       >
                         {col.label}
                       </th>
                     ))}
-                    <th className="px-3 py-2.5 text-right font-normal whitespace-nowrap">
+                    <th className="px-2.5 py-2.5 text-right font-normal whitespace-nowrap">
                       Cost / run
                     </th>
-                    <th className="px-3 py-2.5 text-right font-normal whitespace-nowrap">
+                    <th className="px-2.5 py-2.5 text-right font-normal whitespace-nowrap">
                       Cost / solved
                     </th>
-                    <th className="py-2.5 pl-3 pr-5 text-right font-normal whitespace-nowrap sm:pr-9 lg:pr-11">
+                    <th className="py-2.5 pl-2.5 pr-5 text-right font-normal whitespace-nowrap sm:pr-9 lg:pr-11">
                       Pass all 3
                     </th>
                   </tr>
@@ -650,6 +657,8 @@ export function HarnessesControlledView({
                   {entries.map((entry) => {
                     const expanded = expandedSet.has(entry.harnessId);
                     const hovered = hoveredId === entry.harnessId;
+                    const compactVersion = formatVersionLabel(entry.version, true);
+                    const fullVersion = formatVersionLabel(entry.version);
 
                     return (
                       <Fragment key={entry.harnessId}>
@@ -661,7 +670,7 @@ export function HarnessesControlledView({
                             expanded || hovered ? "bg-(--subtle)" : "hover:bg-(--subtle)/70"
                           }`}
                         >
-                          <td className="py-2.5 pl-5 pr-3 sm:pl-9 lg:pl-11">
+                          <td className="overflow-hidden py-2 pl-5 pr-3 sm:pl-9 lg:pl-11">
                             <button
                               type="button"
                               aria-expanded={expanded}
@@ -674,27 +683,38 @@ export function HarnessesControlledView({
                                   expanded ? "rotate-90" : ""
                                 }`}
                               />
-                              <span
-                                className={`truncate font-medium ${
-                                  entry.onFrontier ? "text-(--ink)" : "text-(--ink-secondary)"
-                                }`}
-                              >
-                                {entry.name}
-                              </span>
-                              {formatVersionLabel(entry.version) ? (
-                                <span className="shrink-0 whitespace-nowrap font-mono text-[10.5px] text-(--ink-faint)">
-                                  {formatVersionLabel(entry.version)}
+                              <span className="min-w-0 flex-1">
+                                <span className="flex min-w-0 items-center gap-1.5">
+                                  <span
+                                    title={entry.name}
+                                    className={`truncate font-medium leading-[1.3] ${
+                                      entry.onFrontier ? "text-(--ink)" : "text-(--ink-secondary)"
+                                    }`}
+                                  >
+                                    {entry.name}
+                                  </span>
+                                  {entry.onFrontier ? (
+                                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-(--interactive)" />
+                                  ) : null}
                                 </span>
-                              ) : null}
-                              {entry.onFrontier ? (
-                                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-(--interactive)" />
-                              ) : null}
+                                {compactVersion ? (
+                                  <span
+                                    title={fullVersion ?? undefined}
+                                    className="mt-0.5 block truncate font-mono text-[10.5px] leading-[1.25] text-(--ink-faint)"
+                                  >
+                                    {compactVersion}
+                                  </span>
+                                ) : null}
+                              </span>
                             </button>
                           </td>
-                          <td className="px-3 py-2.5 whitespace-nowrap text-(--ink-muted)">
+                          <td
+                            title={entry.vendor}
+                            className="truncate overflow-hidden px-2.5 py-2 whitespace-nowrap text-(--ink-muted)"
+                          >
                             {entry.vendor}
                           </td>
-                          <td className="px-3 py-2.5 text-right font-mono font-medium whitespace-nowrap text-(--ink)">
+                          <td className="px-2.5 py-2 text-right font-mono font-medium whitespace-nowrap text-(--ink)">
                             {entry.passRate.toFixed(1)}%
                           </td>
                           {presentCols.map((col) => {
@@ -702,21 +722,21 @@ export function HarnessesControlledView({
                             return (
                               <td
                                 key={col.id}
-                                className="px-3 py-2.5 text-right font-mono whitespace-nowrap text-(--ink-secondary)"
+                                className="px-2.5 py-2 text-right font-mono whitespace-nowrap text-(--ink-secondary)"
                               >
                                 {val !== null ? `${val.toFixed(1)}%` : "N/A"}
                               </td>
                             );
                           })}
-                          <td className="px-3 py-2.5 text-right font-mono whitespace-nowrap text-(--ink)">
+                          <td className="px-2.5 py-2 text-right font-mono whitespace-nowrap text-(--ink)">
                             {formatCost(entry.costPerTrialUsd, "usd_per_task")}
                           </td>
-                          <td className="px-3 py-2.5 text-right font-mono whitespace-nowrap text-(--ink-muted)">
+                          <td className="px-2.5 py-2 text-right font-mono whitespace-nowrap text-(--ink-muted)">
                             {entry.costPerPassUsd !== null
                               ? formatCost(entry.costPerPassUsd, "usd_per_task")
                               : "N/A"}
                           </td>
-                          <td className="py-2.5 pl-3 pr-5 text-right font-mono whitespace-nowrap text-(--ink-muted) sm:pr-9 lg:pr-11">
+                          <td className="py-2 pl-2.5 pr-5 text-right font-mono whitespace-nowrap text-(--ink-muted) sm:pr-9 lg:pr-11">
                             {entry.passAll3Rate !== null
                               ? `${entry.passAll3Rate.toFixed(1)}%`
                               : "N/A"}
@@ -779,6 +799,16 @@ export function HarnessesControlledView({
                                         Run profile
                                       </div>
                                       <div className="mt-2 space-y-1 text-(--ink-muted)">
+                                        {fullVersion ? (
+                                          <div className="flex items-start justify-between gap-3">
+                                            <span className="shrink-0 text-(--ink-faint)">
+                                              Version
+                                            </span>
+                                            <span className="text-right wrap-break-word">
+                                              {fullVersion}
+                                            </span>
+                                          </div>
+                                        ) : null}
                                         <div className="flex justify-between">
                                           <span className="text-(--ink-faint)">Tokens / run</span>
                                           <span>{formatTokens(entry.tokensPerTrial)}</span>

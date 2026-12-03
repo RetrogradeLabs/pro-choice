@@ -2,24 +2,24 @@
   "health": {
     "sourceId": "harness-leaderboard",
     "label": "Harness Leaderboard (TB 2.1 + DeepSWE)",
-    "status": "degraded",
-    "fetchedAt": "2026-12-02T01:40:34.413Z",
-    "lastHealthyAt": "2026-11-30T18:43:46.896Z",
-    "staleDays": 1,
-    "rowCount": 84,
+    "status": "ok",
+    "fetchedAt": "2026-12-03T01:46:36.970Z",
+    "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+    "staleDays": 0,
+    "rowCount": 102,
     "license": "Apache-2.0",
-    "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard",
-    "message": "Live refresh failed (HTTP 404 for https://joelniklaus-harness-leaderboard.hf.space/); serving cached snapshot from 2026-11-30T18:43:46.896Z",
+    "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+    "message": null,
     "subFeeds": [
       {
         "benchmarkId": "__harness_leaderboard__",
-        "status": "degraded",
-        "rowCount": 84,
+        "status": "ok",
+        "rowCount": 102,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-11-30T18:43:46.896Z",
-        "message": "Live refresh failed (HTTP 404 for https://joelniklaus-harness-leaderboard.hf.space/)"
+        "lastHealthyAt": "2026-12-03T01:46:36.970Z",
+        "message": null
       }
     ],
     "pricingHealth": null
@@ -28,9 +28,9 @@
     "observations": [],
     "pricing": [],
     "harnessLeaderboard": {
-      "sourceVersion": "0.1.12",
-      "upstreamGeneratedAt": "2026-11-30T18:41:52Z",
-      "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard",
+      "sourceVersion": "0.1.13",
+      "upstreamGeneratedAt": "2026-12-03T01:45:51Z",
+      "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "slices": [
         {
           "sliceId": "_all",
@@ -43,12 +43,12 @@
               "vendor": "Anomaly",
               "color": "#3E8E5E",
               "version": "2.2.6",
-              "passRate": 51.93,
-              "ciLower": 45.46,
-              "ciUpper": 58.21,
+              "passRate": 52.01,
+              "ciLower": 45.54,
+              "ciUpper": 58.28,
               "costPerTrialUsd": 0.4254,
-              "costPerPassUsd": 0.905,
-              "passAll3Rate": 34.41,
+              "costPerPassUsd": 0.9011,
+              "passAll3Rate": 34.52,
               "tokensPerTrial": 12240000,
               "agentSecondsPerTrial": 1943,
               "nScored": 4158,
@@ -67,19 +67,19 @@
                   "passAll3Rate": 23.06,
                   "costPerTrialUsd": 0.6894,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 59.96,
-                  "ciLower": 49.78,
-                  "ciUpper": 69.3,
+                  "passRate": 60.11,
+                  "ciLower": 49.93,
+                  "ciUpper": 69.44,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 45.75,
-                  "costPerTrialUsd": 0.08853,
+                  "passAll3Rate": 45.98,
+                  "costPerTrialUsd": 0.08852,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -89,18 +89,18 @@
               "vendor": "SpaceXAI",
               "color": "#111111",
               "version": "1.0.77",
-              "passRate": 49.79,
-              "ciLower": 43.51,
-              "ciUpper": 56,
-              "costPerTrialUsd": 0.5355,
-              "costPerPassUsd": 1.283,
-              "passAll3Rate": 32.83,
+              "passRate": 49.82,
+              "ciLower": 43.53,
+              "ciUpper": 56.03,
+              "costPerTrialUsd": 0.5356,
+              "costPerPassUsd": 1.28,
+              "passAll3Rate": 32.95,
               "tokensPerTrial": 12900000,
               "agentSecondsPerTrial": 2361,
               "nScored": 4158,
               "onFrontier": false,
               "dominatedById": "opencode",
-              "scoreDeficit": 2.14,
+              "scoreDeficit": 2.19,
               "costRatio": 1.26,
               "benchmarks": [
                 {
@@ -113,19 +113,19 @@
                   "passAll3Rate": 22.79,
                   "costPerTrialUsd": 0.8737,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 57.05,
-                  "ciLower": 47.12,
-                  "ciUpper": 66.38,
+                  "passRate": 57.13,
+                  "ciLower": 47.2,
+                  "ciUpper": 66.46,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 42.87,
-                  "costPerTrialUsd": 0.1041,
+                  "passAll3Rate": 43.1,
+                  "costPerTrialUsd": 0.1042,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -135,18 +135,18 @@
               "vendor": "Earendil",
               "color": "#A855F7",
               "version": "1.2.0",
-              "passRate": 49.7,
-              "ciLower": 43.26,
-              "ciUpper": 56.08,
+              "passRate": 49.74,
+              "ciLower": 43.3,
+              "ciUpper": 56.12,
               "costPerTrialUsd": 0.4348,
-              "costPerPassUsd": 0.9818,
-              "passAll3Rate": 31.25,
+              "costPerPassUsd": 0.9798,
+              "passAll3Rate": 31.37,
               "tokensPerTrial": 10740000,
               "agentSecondsPerTrial": 2448,
               "nScored": 4158,
               "onFrontier": false,
               "dominatedById": "opencode",
-              "scoreDeficit": 2.23,
+              "scoreDeficit": 2.27,
               "costRatio": 1.02,
               "benchmarks": [
                 {
@@ -159,19 +159,19 @@
                   "passAll3Rate": 21.35,
                   "costPerTrialUsd": 0.7167,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 57.09,
-                  "ciLower": 47.09,
-                  "ciUpper": 66.49,
+                  "passRate": 57.16,
+                  "ciLower": 47.16,
+                  "ciUpper": 66.56,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 41.15,
+                  "passAll3Rate": 41.38,
                   "costPerTrialUsd": 0.07519,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -181,18 +181,18 @@
               "vendor": "Moonshot",
               "color": "#0EA5E9",
               "version": "2.2.0",
-              "passRate": 49.62,
-              "ciLower": 43.24,
-              "ciUpper": 55.95,
+              "passRate": 49.58,
+              "ciLower": 43.2,
+              "ciUpper": 55.91,
               "costPerTrialUsd": 0.5131,
-              "costPerPassUsd": 1.151,
+              "costPerPassUsd": 1.147,
               "passAll3Rate": null,
               "tokensPerTrial": 13220000,
               "agentSecondsPerTrial": 2411,
               "nScored": 4157,
               "onFrontier": false,
               "dominatedById": "opencode",
-              "scoreDeficit": 2.31,
+              "scoreDeficit": 2.43,
               "costRatio": 1.21,
               "benchmarks": [
                 {
@@ -205,19 +205,19 @@
                   "passAll3Rate": null,
                   "costPerTrialUsd": 0.8261,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 56.74,
-                  "ciLower": 46.8,
-                  "ciUpper": 66.11,
+                  "passRate": 56.67,
+                  "ciLower": 46.73,
+                  "ciUpper": 66.06,
                   "ciIsUpperBound": true,
                   "passAll3Rate": null,
                   "costPerTrialUsd": 0.1138,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -227,18 +227,18 @@
               "vendor": "DeepSeek",
               "color": "#4D6BFE",
               "version": "0.2.2-rc.1",
-              "passRate": 49.47,
-              "ciLower": 43.04,
-              "ciUpper": 55.86,
-              "costPerTrialUsd": 0.4581,
+              "passRate": 49.49,
+              "ciLower": 43.06,
+              "ciUpper": 55.87,
+              "costPerTrialUsd": 0.458,
               "costPerPassUsd": 1.049,
               "passAll3Rate": 33,
-              "tokensPerTrial": 13340000,
+              "tokensPerTrial": 13330000,
               "agentSecondsPerTrial": 2024,
               "nScored": 4158,
               "onFrontier": false,
               "dominatedById": "opencode",
-              "scoreDeficit": 2.46,
+              "scoreDeficit": 2.52,
               "costRatio": 1.08,
               "benchmarks": [
                 {
@@ -251,19 +251,19 @@
                   "passAll3Rate": 24.5,
                   "costPerTrialUsd": 0.7362,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 55.56,
-                  "ciLower": 45.44,
-                  "ciUpper": 65.21,
+                  "passRate": 55.59,
+                  "ciLower": 45.47,
+                  "ciUpper": 65.24,
                   "ciIsUpperBound": true,
                   "passAll3Rate": 41.49,
-                  "costPerTrialUsd": 0.1033,
+                  "costPerTrialUsd": 0.1031,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -273,43 +273,89 @@
               "vendor": "Princeton/Stanford",
               "color": "#8C6D46",
               "version": "2.4.6",
-              "passRate": 49.29,
-              "ciLower": 42.89,
-              "ciUpper": 55.63,
+              "passRate": 49.31,
+              "ciLower": 42.91,
+              "ciUpper": 55.65,
               "costPerTrialUsd": 0.4858,
-              "costPerPassUsd": 1.152,
-              "passAll3Rate": 31.71,
+              "costPerPassUsd": 1.149,
+              "passAll3Rate": 31.66,
               "tokensPerTrial": 13140000,
-              "agentSecondsPerTrial": 2208,
+              "agentSecondsPerTrial": 2207,
               "nScored": 4158,
               "onFrontier": false,
               "dominatedById": "opencode",
-              "scoreDeficit": 2.64,
+              "scoreDeficit": 2.7,
               "costRatio": 1.14,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
                   "name": "DeepSWE v1.1",
-                  "passRate": 40.72,
-                  "ciLower": 32.8,
-                  "ciUpper": 49.25,
+                  "passRate": 40.69,
+                  "ciLower": 32.77,
+                  "ciUpper": 49.23,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 20.54,
+                  "passAll3Rate": 20.45,
                   "costPerTrialUsd": 0.7493,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 57.85,
-                  "ciLower": 47.8,
-                  "ciUpper": 67.24,
+                  "passRate": 57.93,
+                  "ciLower": 47.88,
+                  "ciUpper": 67.31,
                   "ciIsUpperBound": true,
                   "passAll3Rate": 42.87,
                   "costPerTrialUsd": 0.1495,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "zcode",
+              "name": "ZCode",
+              "vendor": "Zhipu",
+              "color": "#111111",
+              "version": "3.17.2",
+              "passRate": 49.3,
+              "ciLower": 42.82,
+              "ciUpper": 55.72,
+              "costPerTrialUsd": 0.4647,
+              "costPerPassUsd": 1.073,
+              "passAll3Rate": 31,
+              "tokensPerTrial": 12400000,
+              "agentSecondsPerTrial": 2407,
+              "nScored": 4158,
+              "onFrontier": false,
+              "dominatedById": "opencode",
+              "scoreDeficit": 2.71,
+              "costRatio": 1.09,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 40.48,
+                  "ciLower": 32.58,
+                  "ciUpper": 49.02,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 19.01,
+                  "costPerTrialUsd": 0.7535,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 58.12,
+                  "ciLower": 47.83,
+                  "ciUpper": 67.72,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 42.99,
+                  "costPerTrialUsd": 0.09619,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -319,18 +365,18 @@
               "vendor": "Nous Research",
               "color": "#FF9D00",
               "version": "0.22.1",
-              "passRate": 48.25,
-              "ciLower": 41.77,
-              "ciUpper": 54.75,
+              "passRate": 48.16,
+              "ciLower": 41.68,
+              "ciUpper": 54.66,
               "costPerTrialUsd": 0.5003,
-              "costPerPassUsd": 1.099,
-              "passAll3Rate": 29.75,
+              "costPerPassUsd": 1.101,
+              "passAll3Rate": 29.63,
               "tokensPerTrial": 13480000,
-              "agentSecondsPerTrial": 2230,
+              "agentSecondsPerTrial": 2228,
               "nScored": 4158,
               "onFrontier": false,
               "dominatedById": "opencode",
-              "scoreDeficit": 3.68,
+              "scoreDeficit": 3.85,
               "costRatio": 1.18,
               "benchmarks": [
                 {
@@ -343,19 +389,19 @@
                   "passAll3Rate": 20.99,
                   "costPerTrialUsd": 0.8064,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 55.1,
-                  "ciLower": 44.88,
-                  "ciUpper": 64.89,
+                  "passRate": 54.9,
+                  "ciLower": 44.68,
+                  "ciUpper": 64.71,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 38.51,
+                  "passAll3Rate": 38.28,
                   "costPerTrialUsd": 0.1097,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -365,14 +411,14 @@
               "vendor": "OpenAI",
               "color": "#3B7CF6",
               "version": "0.162.1",
-              "passRate": 47.51,
-              "ciLower": 41.25,
-              "ciUpper": 53.77,
+              "passRate": 47.57,
+              "ciLower": 41.31,
+              "ciUpper": 53.82,
               "costPerTrialUsd": 0.4194,
-              "costPerPassUsd": 0.9476,
-              "passAll3Rate": 29.61,
+              "costPerPassUsd": 0.9458,
+              "passAll3Rate": 29.67,
               "tokensPerTrial": 11420000,
-              "agentSecondsPerTrial": 1904,
+              "agentSecondsPerTrial": 1903,
               "nScored": 4158,
               "onFrontier": true,
               "dominatedById": null,
@@ -389,19 +435,19 @@
                   "passAll3Rate": 16.13,
                   "costPerTrialUsd": 0.6725,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 58.66,
-                  "ciLower": 48.53,
-                  "ciUpper": 68.06,
+                  "passRate": 58.77,
+                  "ciLower": 48.64,
+                  "ciUpper": 68.15,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 43.1,
-                  "costPerTrialUsd": 0.09652,
+                  "passAll3Rate": 43.22,
+                  "costPerTrialUsd": 0.09651,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -411,43 +457,43 @@
               "vendor": "Anthropic",
               "color": "#E07A4F",
               "version": "2.1.300",
-              "passRate": 47.02,
-              "ciLower": 40.78,
-              "ciUpper": 53.34,
-              "costPerTrialUsd": 0.5306,
-              "costPerPassUsd": 1.333,
-              "passAll3Rate": 29.39,
-              "tokensPerTrial": 11880000,
-              "agentSecondsPerTrial": 2496,
+              "passRate": 47.08,
+              "ciLower": 40.83,
+              "ciUpper": 53.41,
+              "costPerTrialUsd": 0.5192,
+              "costPerPassUsd": 1.314,
+              "passAll3Rate": 29.36,
+              "tokensPerTrial": 11930000,
+              "agentSecondsPerTrial": 2440,
               "nScored": 4158,
               "onFrontier": false,
               "dominatedById": "codex",
               "scoreDeficit": 0.49,
-              "costRatio": 1.27,
+              "costRatio": 1.24,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
                   "name": "DeepSWE v1.1",
-                  "passRate": 40.21,
-                  "ciLower": 32.61,
-                  "ciUpper": 48.47,
+                  "passRate": 39.79,
+                  "ciLower": 32.17,
+                  "ciUpper": 48.1,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 20.27,
-                  "costPerTrialUsd": 0.8743,
+                  "passAll3Rate": 20.09,
+                  "costPerTrialUsd": 0.8501,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 53.83,
-                  "ciLower": 43.93,
-                  "ciUpper": 63.4,
+                  "passRate": 54.37,
+                  "ciLower": 44.45,
+                  "ciUpper": 63.91,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 38.51,
-                  "costPerTrialUsd": 0.09205,
+                  "passAll3Rate": 38.62,
+                  "costPerTrialUsd": 0.09713,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -460,15 +506,15 @@
               "passRate": 45.3,
               "ciLower": 38.92,
               "ciUpper": 51.85,
-              "costPerTrialUsd": 0.6283,
+              "costPerTrialUsd": 0.6282,
               "costPerPassUsd": 1.551,
               "passAll3Rate": 26.32,
               "tokensPerTrial": 15740000,
-              "agentSecondsPerTrial": 1872,
+              "agentSecondsPerTrial": 1870,
               "nScored": 4158,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 2.21,
+              "scoreDeficit": 2.27,
               "costRatio": 1.5,
               "benchmarks": [
                 {
@@ -481,7 +527,7 @@
                   "passAll3Rate": 16.67,
                   "costPerTrialUsd": 1.035,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -491,9 +537,9 @@
                   "ciUpper": 62.32,
                   "ciIsUpperBound": true,
                   "passAll3Rate": 35.98,
-                  "costPerTrialUsd": 0.1092,
+                  "costPerTrialUsd": 0.1088,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -503,18 +549,18 @@
               "vendor": "Google",
               "color": "#3B7CF0",
               "version": "1.5.6",
-              "passRate": 44.7,
-              "ciLower": 38.97,
-              "ciUpper": 50.66,
+              "passRate": 44.72,
+              "ciLower": 38.99,
+              "ciUpper": 50.68,
               "costPerTrialUsd": 0.7188,
               "costPerPassUsd": 4.482,
-              "passAll3Rate": 29.31,
+              "passAll3Rate": 29.36,
               "tokensPerTrial": 20870000,
               "agentSecondsPerTrial": 2519,
               "nScored": 4158,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 2.81,
+              "scoreDeficit": 2.85,
               "costRatio": 1.71,
               "benchmarks": [
                 {
@@ -527,19 +573,19 @@
                   "passAll3Rate": 20.45,
                   "costPerTrialUsd": 1.136,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 49.58,
-                  "ciLower": 40.63,
-                  "ciUpper": 58.57,
+                  "passRate": 49.62,
+                  "ciLower": 40.67,
+                  "ciUpper": 58.6,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 38.16,
+                  "passAll3Rate": 38.28,
                   "costPerTrialUsd": 0.1862,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -573,7 +619,7 @@
                   "passAll3Rate": 16.49,
                   "costPerTrialUsd": 0.4588,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -585,7 +631,53 @@
                   "passAll3Rate": 37.93,
                   "costPerTrialUsd": 0.1058,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "reasonix",
+              "name": "Reasonix",
+              "vendor": "Reasonix",
+              "color": "#8A6BFF",
+              "version": "2.60.0",
+              "passRate": 42.82,
+              "ciLower": 36.68,
+              "ciUpper": 49.21,
+              "costPerTrialUsd": 0.4287,
+              "costPerPassUsd": 1.257,
+              "passAll3Rate": 25.59,
+              "tokensPerTrial": 12880000,
+              "agentSecondsPerTrial": 2354,
+              "nScored": 4158,
+              "onFrontier": false,
+              "dominatedById": "openclaw",
+              "scoreDeficit": 0.48,
+              "costRatio": 1.41,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 31.77,
+                  "ciLower": 24.58,
+                  "ciUpper": 40.18,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 12.79,
+                  "costPerTrialUsd": 0.6868,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 53.87,
+                  "ciLower": 43.91,
+                  "ciUpper": 63.5,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 38.39,
+                  "costPerTrialUsd": 0.09939,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -619,7 +711,7 @@
                   "passAll3Rate": 13.24,
                   "costPerTrialUsd": 0.6544,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -629,9 +721,9 @@
                   "ciUpper": 60.69,
                   "ciIsUpperBound": true,
                   "passAll3Rate": 35.29,
-                  "costPerTrialUsd": 0.1314,
+                  "costPerTrialUsd": 0.1315,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -665,7 +757,7 @@
                   "passAll3Rate": 14.77,
                   "costPerTrialUsd": 0.7576,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -677,7 +769,53 @@
                   "passAll3Rate": 32.53,
                   "costPerTrialUsd": 0.1131,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "mistral-vibe",
+              "name": "Mistral Vibe",
+              "vendor": "Mistral",
+              "color": "#FA520F",
+              "version": "3.1.2",
+              "passRate": 39.75,
+              "ciLower": 34.02,
+              "ciUpper": 45.87,
+              "costPerTrialUsd": 0.2789,
+              "costPerPassUsd": 0.8198,
+              "passAll3Rate": 24.36,
+              "tokensPerTrial": 9365000,
+              "agentSecondsPerTrial": 2263,
+              "nScored": 4158,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 29.7,
+                  "ciLower": 23.68,
+                  "ciUpper": 37.08,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 14.23,
+                  "costPerTrialUsd": 0.4175,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 49.81,
+                  "ciLower": 40.06,
+                  "ciUpper": 59.57,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 34.48,
+                  "costPerTrialUsd": 0.102,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             }
@@ -688,6 +826,98 @@
           "label": "Flint",
           "org": "Recursive",
           "entries": [
+            {
+              "harnessId": "zcode",
+              "name": "ZCode",
+              "vendor": "Zhipu",
+              "color": "#111111",
+              "version": "3.17.2",
+              "passRate": 27.03,
+              "ciLower": 21.61,
+              "ciUpper": 33.3,
+              "costPerTrialUsd": 0.3032,
+              "costPerPassUsd": 1.217,
+              "passAll3Rate": 16.42,
+              "tokensPerTrial": 13140000,
+              "agentSecondsPerTrial": 5064,
+              "nScored": 594,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 9.61,
+                  "ciLower": 5.4,
+                  "ciUpper": 16.52,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 1.8,
+                  "costPerTrialUsd": 0.5177,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 44.44,
+                  "ciLower": 34.46,
+                  "ciUpper": 54.9,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 31.03,
+                  "costPerTrialUsd": 0.02965,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "mistral-vibe",
+              "name": "Mistral Vibe",
+              "vendor": "Mistral",
+              "color": "#FA520F",
+              "version": "3.1.2",
+              "passRate": 25.18,
+              "ciLower": 19.87,
+              "ciUpper": 31.51,
+              "costPerTrialUsd": 0.1215,
+              "costPerPassUsd": 0.519,
+              "passAll3Rate": 15.14,
+              "tokensPerTrial": 13180000,
+              "agentSecondsPerTrial": 1835,
+              "nScored": 594,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 10.51,
+                  "ciLower": 6.07,
+                  "ciUpper": 17.59,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 2.7,
+                  "costPerTrialUsd": 0.1883,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 39.85,
+                  "ciLower": 30.2,
+                  "ciUpper": 50.35,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 27.59,
+                  "costPerTrialUsd": 0.03615,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
             {
               "harnessId": "opencode",
               "name": "OpenCode",
@@ -703,10 +933,10 @@
               "tokensPerTrial": 13690000,
               "agentSecondsPerTrial": 3302,
               "nScored": 594,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 1.31,
+              "costRatio": 1.73,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -718,7 +948,7 @@
                   "passAll3Rate": 0.9,
                   "costPerTrialUsd": 0.3545,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -730,7 +960,7 @@
                   "passAll3Rate": 27.59,
                   "costPerTrialUsd": 0.02514,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -740,19 +970,19 @@
               "vendor": "Nous Research",
               "color": "#FF9D00",
               "version": "0.22.1",
-              "passRate": 23.59,
-              "ciLower": 18.44,
-              "ciUpper": 29.79,
-              "costPerTrialUsd": 0.238,
-              "costPerPassUsd": 1.096,
-              "passAll3Rate": 11.7,
-              "tokensPerTrial": 15530000,
-              "agentSecondsPerTrial": 4072,
+              "passRate": 23.4,
+              "ciLower": 18.26,
+              "ciUpper": 29.6,
+              "costPerTrialUsd": 0.2379,
+              "costPerPassUsd": 1.104,
+              "passAll3Rate": 11.12,
+              "tokensPerTrial": 15520000,
+              "agentSecondsPerTrial": 4062,
               "nScored": 594,
               "onFrontier": false,
-              "dominatedById": "opencode",
-              "scoreDeficit": 0.28,
-              "costRatio": 1.13,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 1.78,
+              "costRatio": 1.96,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -764,19 +994,19 @@
                   "passAll3Rate": 2.7,
                   "costPerTrialUsd": 0.402,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 39.08,
-                  "ciLower": 29.5,
-                  "ciUpper": 49.59,
+                  "passRate": 38.7,
+                  "ciLower": 29.15,
+                  "ciUpper": 49.2,
                   "ciIsUpperBound": false,
-                  "passAll3Rate": 20.69,
-                  "costPerTrialUsd": 0.02878,
+                  "passAll3Rate": 19.54,
+                  "costPerTrialUsd": 0.02856,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -789,16 +1019,16 @@
               "passRate": 22.6,
               "ciLower": 17.53,
               "ciUpper": 28.81,
-              "costPerTrialUsd": 0.195,
-              "costPerPassUsd": 0.9339,
+              "costPerTrialUsd": 0.1945,
+              "costPerPassUsd": 0.9318,
               "passAll3Rate": 11.37,
-              "tokensPerTrial": 16920000,
+              "tokensPerTrial": 16880000,
               "agentSecondsPerTrial": 2508,
               "nScored": 594,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 2.58,
+              "costRatio": 1.6,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -810,7 +1040,7 @@
                   "passAll3Rate": 0.9,
                   "costPerTrialUsd": 0.3139,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -820,9 +1050,9 @@
                   "ciUpper": 47.27,
                   "ciIsUpperBound": false,
                   "passAll3Rate": 21.84,
-                  "costPerTrialUsd": 0.04322,
+                  "costPerTrialUsd": 0.04223,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -842,9 +1072,9 @@
               "agentSecondsPerTrial": 3647,
               "nScored": 594,
               "onFrontier": false,
-              "dominatedById": "deepseek-harness",
-              "scoreDeficit": 1.1,
-              "costRatio": 1.15,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 3.68,
+              "costRatio": 1.85,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -856,7 +1086,7 @@
                   "passAll3Rate": 1.8,
                   "costPerTrialUsd": 0.3762,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -868,7 +1098,7 @@
                   "passAll3Rate": 16.09,
                   "costPerTrialUsd": 0.03066,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -888,9 +1118,9 @@
               "agentSecondsPerTrial": 4701,
               "nScored": 594,
               "onFrontier": false,
-              "dominatedById": "deepseek-harness",
-              "scoreDeficit": 1.23,
-              "costRatio": 1.33,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 3.81,
+              "costRatio": 2.14,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -902,7 +1132,7 @@
                   "passAll3Rate": 0.9,
                   "costPerTrialUsd": 0.4458,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -914,7 +1144,7 @@
                   "passAll3Rate": 16.09,
                   "costPerTrialUsd": 0.02325,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -934,9 +1164,9 @@
               "agentSecondsPerTrial": 3389,
               "nScored": 594,
               "onFrontier": false,
-              "dominatedById": "deepseek-harness",
-              "scoreDeficit": 2.07,
-              "costRatio": 1.2,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 4.65,
+              "costRatio": 1.93,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -948,7 +1178,7 @@
                   "passAll3Rate": 0,
                   "costPerTrialUsd": 0.3936,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -960,7 +1190,7 @@
                   "passAll3Rate": 19.54,
                   "costPerTrialUsd": 0.03116,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -980,9 +1210,9 @@
               "agentSecondsPerTrial": 5124,
               "nScored": 593,
               "onFrontier": false,
-              "dominatedById": "deepseek-harness",
-              "scoreDeficit": 2.3,
-              "costRatio": 1.51,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 4.88,
+              "costRatio": 2.42,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -994,7 +1224,7 @@
                   "passAll3Rate": null,
                   "costPerTrialUsd": 0.4941,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1006,7 +1236,7 @@
                   "passAll3Rate": null,
                   "costPerTrialUsd": 0.03914,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1025,10 +1255,10 @@
               "tokensPerTrial": 19110000,
               "agentSecondsPerTrial": 2189,
               "nScored": 594,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 5.23,
+              "costRatio": 1.6,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1040,7 +1270,7 @@
                   "passAll3Rate": 3.6,
                   "costPerTrialUsd": 0.3254,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1052,7 +1282,53 @@
                   "passAll3Rate": 19.54,
                   "costPerTrialUsd": 0.02805,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "reasonix",
+              "name": "Reasonix",
+              "vendor": "Reasonix",
+              "color": "#8A6BFF",
+              "version": "2.60.0",
+              "passRate": 18.16,
+              "ciLower": 13.56,
+              "ciUpper": 24.2,
+              "costPerTrialUsd": 0.2869,
+              "costPerPassUsd": 1.704,
+              "passAll3Rate": 10.1,
+              "tokensPerTrial": 11850000,
+              "agentSecondsPerTrial": 5187,
+              "nScored": 594,
+              "onFrontier": false,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 7.02,
+              "costRatio": 2.36,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 7.21,
+                  "ciLower": 3.7,
+                  "ciUpper": 13.58,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 1.8,
+                  "costPerTrialUsd": 0.4864,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 29.12,
+                  "ciLower": 20.62,
+                  "ciUpper": 39.39,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 18.39,
+                  "costPerTrialUsd": 0.03234,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1071,10 +1347,10 @@
               "tokensPerTrial": 10220000,
               "agentSecondsPerTrial": 2849,
               "nScored": 594,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 8.15,
+              "costRatio": 1.26,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1086,7 +1362,7 @@
                   "passAll3Rate": 0,
                   "costPerTrialUsd": 0.2441,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1098,7 +1374,53 @@
                   "passAll3Rate": 18.39,
                   "costPerTrialUsd": 0.03681,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "claude-code",
+              "name": "Claude Code",
+              "vendor": "Anthropic",
+              "color": "#E07A4F",
+              "version": "2.1.300",
+              "passRate": 16.88,
+              "ciLower": 12.44,
+              "ciUpper": 22.78,
+              "costPerTrialUsd": 0.2365,
+              "costPerPassUsd": 1.527,
+              "passAll3Rate": 6.2,
+              "tokensPerTrial": 9473000,
+              "agentSecondsPerTrial": 4829,
+              "nScored": 594,
+              "onFrontier": false,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 8.3,
+              "costRatio": 1.95,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 5.41,
+                  "ciLower": 2.5,
+                  "ciUpper": 11.29,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0.9,
+                  "costPerTrialUsd": 0.4002,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 28.35,
+                  "ciLower": 19.95,
+                  "ciUpper": 38.58,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 11.49,
+                  "costPerTrialUsd": 0.02748,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1114,13 +1436,13 @@
               "costPerTrialUsd": 0.2627,
               "costPerPassUsd": 1.734,
               "passAll3Rate": 7.47,
-              "tokensPerTrial": 12410000,
+              "tokensPerTrial": 12400000,
               "agentSecondsPerTrial": 5016,
               "nScored": 594,
               "onFrontier": false,
-              "dominatedById": "openclaw",
-              "scoreDeficit": 0.41,
-              "costRatio": 1.72,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 8.56,
+              "costRatio": 2.16,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1132,7 +1454,7 @@
                   "passAll3Rate": 0,
                   "costPerTrialUsd": 0.4459,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1142,55 +1464,9 @@
                   "ciUpper": 38.98,
                   "ciIsUpperBound": false,
                   "passAll3Rate": 14.94,
-                  "costPerTrialUsd": 0.02894,
+                  "costPerTrialUsd": 0.02891,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-                }
-              ]
-            },
-            {
-              "harnessId": "claude-code",
-              "name": "Claude Code",
-              "vendor": "Anthropic",
-              "color": "#E07A4F",
-              "version": "2.1.300",
-              "passRate": 16.43,
-              "ciLower": 12.04,
-              "ciUpper": 22.26,
-              "costPerTrialUsd": 0.2308,
-              "costPerPassUsd": 1.541,
-              "passAll3Rate": 5.75,
-              "tokensPerTrial": 9655000,
-              "agentSecondsPerTrial": 4843,
-              "nScored": 594,
-              "onFrontier": false,
-              "dominatedById": "openclaw",
-              "scoreDeficit": 0.6,
-              "costRatio": 1.51,
-              "benchmarks": [
-                {
-                  "benchmarkId": "deep-swe",
-                  "name": "DeepSWE v1.1",
-                  "passRate": 4.5,
-                  "ciLower": 1.94,
-                  "ciUpper": 10.11,
-                  "ciIsUpperBound": false,
-                  "passAll3Rate": 0,
-                  "costPerTrialUsd": 0.3902,
-                  "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-                },
-                {
-                  "benchmarkId": "terminal-bench-2.1",
-                  "name": "Terminal-Bench 2.1",
-                  "passRate": 28.35,
-                  "ciLower": 19.95,
-                  "ciUpper": 38.58,
-                  "ciIsUpperBound": false,
-                  "passAll3Rate": 11.49,
-                  "costPerTrialUsd": 0.02748,
-                  "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1224,7 +1500,7 @@
                   "passAll3Rate": 0,
                   "costPerTrialUsd": 0.05529,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1236,7 +1512,7 @@
                   "passAll3Rate": 10.34,
                   "costPerTrialUsd": 0.02398,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1270,7 +1546,7 @@
                   "passAll3Rate": 0,
                   "costPerTrialUsd": 0.2498,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1282,7 +1558,7 @@
                   "passAll3Rate": 5.75,
                   "costPerTrialUsd": 0.01912,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1316,7 +1592,7 @@
                   "passAll3Rate": 0,
                   "costPerTrialUsd": 0.7959,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1328,7 +1604,7 @@
                   "passAll3Rate": 1.15,
                   "costPerTrialUsd": 0.1146,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             }
@@ -1348,10 +1624,10 @@
               "passRate": 71.01,
               "ciLower": 64.25,
               "ciUpper": 76.61,
-              "costPerTrialUsd": 0.06703,
-              "costPerPassUsd": 0.09523,
+              "costPerTrialUsd": 0.06699,
+              "costPerPassUsd": 0.09518,
               "passAll3Rate": 52.52,
-              "tokensPerTrial": 8275000,
+              "tokensPerTrial": 8272000,
               "agentSecondsPerTrial": 906.5,
               "nScored": 1188,
               "onFrontier": true,
@@ -1369,7 +1645,7 @@
                   "passAll3Rate": 40.09,
                   "costPerTrialUsd": 0.09621,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1379,9 +1655,9 @@
                   "ciUpper": 84.59,
                   "ciIsUpperBound": true,
                   "passAll3Rate": 64.94,
-                  "costPerTrialUsd": 0.02981,
+                  "costPerTrialUsd": 0.02973,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1394,11 +1670,11 @@
               "passRate": 70.79,
               "ciLower": 64,
               "ciUpper": 76.43,
-              "costPerTrialUsd": 0.06577,
-              "costPerPassUsd": 0.09383,
+              "costPerTrialUsd": 0.06575,
+              "costPerPassUsd": 0.09381,
               "passAll3Rate": 52.84,
-              "tokensPerTrial": 8831000,
-              "agentSecondsPerTrial": 797.5,
+              "tokensPerTrial": 8830000,
+              "agentSecondsPerTrial": 797.3,
               "nScored": 1188,
               "onFrontier": true,
               "dominatedById": null,
@@ -1415,7 +1691,7 @@
                   "passAll3Rate": 41.89,
                   "costPerTrialUsd": 0.09962,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1425,9 +1701,9 @@
                   "ciUpper": 83.48,
                   "ciIsUpperBound": true,
                   "passAll3Rate": 63.79,
-                  "costPerTrialUsd": 0.02257,
+                  "costPerTrialUsd": 0.02254,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1437,18 +1713,18 @@
               "vendor": "DeepSeek",
               "color": "#4D6BFE",
               "version": "0.2.2-rc.1",
-              "passRate": 70.37,
-              "ciLower": 63.53,
-              "ciUpper": 76.09,
-              "costPerTrialUsd": 0.07748,
-              "costPerPassUsd": 0.1105,
+              "passRate": 70.47,
+              "ciLower": 63.64,
+              "ciUpper": 76.18,
+              "costPerTrialUsd": 0.07746,
+              "costPerPassUsd": 0.1104,
               "passAll3Rate": 52.98,
               "tokensPerTrial": 10040000,
               "agentSecondsPerTrial": 1069,
               "nScored": 1188,
               "onFrontier": false,
               "dominatedById": "opencode",
-              "scoreDeficit": 0.42,
+              "scoreDeficit": 0.32,
               "costRatio": 1.18,
               "benchmarks": [
                 {
@@ -1461,65 +1737,19 @@
                   "passAll3Rate": 45.05,
                   "costPerTrialUsd": 0.1154,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 73.18,
-                  "ciLower": 63.04,
-                  "ciUpper": 81.37,
+                  "passRate": 73.37,
+                  "ciLower": 63.23,
+                  "ciUpper": 81.52,
                   "ciIsUpperBound": true,
                   "passAll3Rate": 60.92,
-                  "costPerTrialUsd": 0.02916,
+                  "costPerTrialUsd": 0.02912,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-                }
-              ]
-            },
-            {
-              "harnessId": "claude-code",
-              "name": "Claude Code",
-              "vendor": "Anthropic",
-              "color": "#E07A4F",
-              "version": "2.1.300",
-              "passRate": 69.64,
-              "ciLower": 62.81,
-              "ciUpper": 75.37,
-              "costPerTrialUsd": 0.08608,
-              "costPerPassUsd": 0.1247,
-              "passAll3Rate": 51.3,
-              "tokensPerTrial": 7250000,
-              "agentSecondsPerTrial": 1047,
-              "nScored": 1188,
-              "onFrontier": false,
-              "dominatedById": "opencode",
-              "scoreDeficit": 1.15,
-              "costRatio": 1.31,
-              "benchmarks": [
-                {
-                  "benchmarkId": "deep-swe",
-                  "name": "DeepSWE v1.1",
-                  "passRate": 64.56,
-                  "ciLower": 55.31,
-                  "ciUpper": 72.83,
-                  "ciIsUpperBound": true,
-                  "passAll3Rate": 40.54,
-                  "costPerTrialUsd": 0.1325,
-                  "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-                },
-                {
-                  "benchmarkId": "terminal-bench-2.1",
-                  "name": "Terminal-Bench 2.1",
-                  "passRate": 74.71,
-                  "ciLower": 64.67,
-                  "ciUpper": 82.66,
-                  "ciIsUpperBound": true,
-                  "passAll3Rate": 62.07,
-                  "costPerTrialUsd": 0.02687,
-                  "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1529,14 +1759,14 @@
               "vendor": "OpenAI",
               "color": "#3B7CF6",
               "version": "0.162.1",
-              "passRate": 69.63,
-              "ciLower": 62.83,
-              "ciUpper": 75.33,
-              "costPerTrialUsd": 0.05825,
-              "costPerPassUsd": 0.0845,
-              "passAll3Rate": 50.14,
-              "tokensPerTrial": 7440000,
-              "agentSecondsPerTrial": 832.4,
+              "passRate": 69.73,
+              "ciLower": 62.94,
+              "ciUpper": 75.42,
+              "costPerTrialUsd": 0.05823,
+              "costPerPassUsd": 0.08436,
+              "passAll3Rate": 50.43,
+              "tokensPerTrial": 7439000,
+              "agentSecondsPerTrial": 831,
               "nScored": 1188,
               "onFrontier": true,
               "dominatedById": null,
@@ -1553,19 +1783,111 @@
                   "passAll3Rate": 36.49,
                   "costPerTrialUsd": 0.08634,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 76.05,
-                  "ciLower": 66.1,
-                  "ciUpper": 83.8,
+                  "passRate": 76.25,
+                  "ciLower": 66.31,
+                  "ciUpper": 83.96,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 63.79,
-                  "costPerTrialUsd": 0.02241,
+                  "passAll3Rate": 64.37,
+                  "costPerTrialUsd": 0.02236,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "claude-code",
+              "name": "Claude Code",
+              "vendor": "Anthropic",
+              "color": "#E07A4F",
+              "version": "2.1.300",
+              "passRate": 69.64,
+              "ciLower": 62.82,
+              "ciUpper": 75.38,
+              "costPerTrialUsd": 0.08475,
+              "costPerPassUsd": 0.1227,
+              "passAll3Rate": 51.02,
+              "tokensPerTrial": 7253000,
+              "agentSecondsPerTrial": 1042,
+              "nScored": 1188,
+              "onFrontier": false,
+              "dominatedById": "codex",
+              "scoreDeficit": 0.09,
+              "costRatio": 1.46,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 64.56,
+                  "ciLower": 55.32,
+                  "ciUpper": 72.83,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 40.54,
+                  "costPerTrialUsd": 0.1303,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 74.71,
+                  "ciLower": 64.67,
+                  "ciUpper": 82.66,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 61.49,
+                  "costPerTrialUsd": 0.02659,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "antigravity",
+              "name": "Antigravity CLI",
+              "vendor": "Google",
+              "color": "#3B7CF0",
+              "version": "1.5.6",
+              "passRate": 69.63,
+              "ciLower": 62.81,
+              "ciUpper": 75.35,
+              "costPerTrialUsd": 0.07334,
+              "costPerPassUsd": 0.1063,
+              "passAll3Rate": 53.64,
+              "tokensPerTrial": 9611000,
+              "agentSecondsPerTrial": 764,
+              "nScored": 1188,
+              "onFrontier": false,
+              "dominatedById": "codex",
+              "scoreDeficit": 0.1,
+              "costRatio": 1.26,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 63.96,
+                  "ciLower": 54.7,
+                  "ciUpper": 72.28,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 42.34,
+                  "costPerTrialUsd": 0.1034,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 75.29,
+                  "ciLower": 65.29,
+                  "ciUpper": 83.15,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 64.94,
+                  "costPerTrialUsd": 0.03502,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1586,7 +1908,7 @@
               "nScored": 1188,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 0.07,
+              "scoreDeficit": 0.17,
               "costRatio": 1.14,
               "benchmarks": [
                 {
@@ -1599,7 +1921,7 @@
                   "passAll3Rate": 34.23,
                   "costPerTrialUsd": 0.09429,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1611,53 +1933,53 @@
                   "passAll3Rate": 65.52,
                   "costPerTrialUsd": 0.0304,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
             {
-              "harnessId": "antigravity",
-              "name": "Antigravity CLI",
-              "vendor": "Google",
-              "color": "#3B7CF0",
-              "version": "1.5.6",
-              "passRate": 69.53,
-              "ciLower": 62.71,
-              "ciUpper": 75.26,
-              "costPerTrialUsd": 0.07324,
-              "costPerPassUsd": 0.1063,
-              "passAll3Rate": 53.36,
-              "tokensPerTrial": 9597000,
-              "agentSecondsPerTrial": 762.8,
+              "harnessId": "zcode",
+              "name": "ZCode",
+              "vendor": "Zhipu",
+              "color": "#111111",
+              "version": "3.17.2",
+              "passRate": 68.72,
+              "ciLower": 61.86,
+              "ciUpper": 74.55,
+              "costPerTrialUsd": 0.06447,
+              "costPerPassUsd": 0.09456,
+              "passAll3Rate": 50.67,
+              "tokensPerTrial": 8073000,
+              "agentSecondsPerTrial": 983.4,
               "nScored": 1188,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 0.1,
-              "costRatio": 1.26,
+              "scoreDeficit": 1.01,
+              "costRatio": 1.11,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
                   "name": "DeepSWE v1.1",
-                  "passRate": 63.96,
-                  "ciLower": 54.7,
-                  "ciUpper": 72.28,
+                  "passRate": 64.26,
+                  "ciLower": 55.01,
+                  "ciUpper": 72.56,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 42.34,
-                  "costPerTrialUsd": 0.1034,
+                  "passAll3Rate": 40.99,
+                  "costPerTrialUsd": 0.09261,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 75.1,
-                  "ciLower": 65.08,
-                  "ciUpper": 82.99,
+                  "passRate": 73.18,
+                  "ciLower": 63.04,
+                  "ciUpper": 81.36,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 64.37,
-                  "costPerTrialUsd": 0.0348,
+                  "passAll3Rate": 60.34,
+                  "costPerTrialUsd": 0.02858,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1667,31 +1989,31 @@
               "vendor": "Princeton/Stanford",
               "color": "#8C6D46",
               "version": "2.4.6",
-              "passRate": 68.55,
-              "ciLower": 61.71,
-              "ciUpper": 74.35,
+              "passRate": 68.47,
+              "ciLower": 61.63,
+              "ciUpper": 74.28,
               "costPerTrialUsd": 0.07886,
-              "costPerPassUsd": 0.116,
-              "passAll3Rate": 48.94,
-              "tokensPerTrial": 9793000,
-              "agentSecondsPerTrial": 1227,
+              "costPerPassUsd": 0.1162,
+              "passAll3Rate": 48.72,
+              "tokensPerTrial": 9789000,
+              "agentSecondsPerTrial": 1225,
               "nScored": 1188,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 1.08,
+              "scoreDeficit": 1.26,
               "costRatio": 1.35,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
                   "name": "DeepSWE v1.1",
-                  "passRate": 62.76,
-                  "ciLower": 53.5,
-                  "ciUpper": 71.17,
+                  "passRate": 62.61,
+                  "ciLower": 53.34,
+                  "ciUpper": 71.03,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 40.99,
+                  "passAll3Rate": 40.54,
                   "costPerTrialUsd": 0.1141,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1703,7 +2025,7 @@
                   "passAll3Rate": 56.9,
                   "costPerTrialUsd": 0.03394,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1724,7 +2046,7 @@
               "nScored": 1188,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 1.6,
+              "scoreDeficit": 1.7,
               "costRatio": 1.03,
               "benchmarks": [
                 {
@@ -1737,7 +2059,7 @@
                   "passAll3Rate": 40.09,
                   "costPerTrialUsd": 0.0917,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1749,7 +2071,7 @@
                   "passAll3Rate": 58.05,
                   "costPerTrialUsd": 0.01896,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1762,15 +2084,15 @@
               "passRate": 67.64,
               "ciLower": 60.82,
               "ciUpper": 73.47,
-              "costPerTrialUsd": 0.06742,
+              "costPerTrialUsd": 0.06741,
               "costPerPassUsd": 0.1012,
               "passAll3Rate": 48.44,
               "tokensPerTrial": 7861000,
-              "agentSecondsPerTrial": 855.1,
+              "agentSecondsPerTrial": 855.2,
               "nScored": 1188,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 1.99,
+              "scoreDeficit": 2.09,
               "costRatio": 1.16,
               "benchmarks": [
                 {
@@ -1783,7 +2105,7 @@
                   "passAll3Rate": 34.23,
                   "costPerTrialUsd": 0.09466,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1793,9 +2115,9 @@
                   "ciUpper": 83.48,
                   "ciIsUpperBound": true,
                   "passAll3Rate": 62.64,
-                  "costPerTrialUsd": 0.03266,
+                  "costPerTrialUsd": 0.03263,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1816,7 +2138,7 @@
               "nScored": 1188,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 3.34,
+              "scoreDeficit": 3.44,
               "costRatio": 1.18,
               "benchmarks": [
                 {
@@ -1829,7 +2151,7 @@
                   "passAll3Rate": 34.23,
                   "costPerTrialUsd": 0.09841,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1841,53 +2163,99 @@
                   "passAll3Rate": 60.34,
                   "costPerTrialUsd": 0.03118,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
             {
-              "harnessId": "hermes",
-              "name": "Hermes Agent",
-              "vendor": "Nous Research",
-              "color": "#FF9D00",
-              "version": "0.22.1",
-              "passRate": 62.22,
-              "ciLower": 55.24,
-              "ciUpper": 68.51,
-              "costPerTrialUsd": 0.06293,
-              "costPerPassUsd": 0.1016,
-              "passAll3Rate": 43.41,
-              "tokensPerTrial": 7480000,
-              "agentSecondsPerTrial": 856.6,
+              "harnessId": "mistral-vibe",
+              "name": "Mistral Vibe",
+              "vendor": "Mistral",
+              "color": "#FA520F",
+              "version": "3.1.2",
+              "passRate": 65.16,
+              "ciLower": 58.25,
+              "ciUpper": 71.22,
+              "costPerTrialUsd": 0.06477,
+              "costPerPassUsd": 0.1005,
+              "passAll3Rate": 46.75,
+              "tokensPerTrial": 7554000,
+              "agentSecondsPerTrial": 841,
               "nScored": 1188,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 7.41,
-              "costRatio": 1.08,
+              "scoreDeficit": 4.57,
+              "costRatio": 1.11,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
                   "name": "DeepSWE v1.1",
-                  "passRate": 57.96,
-                  "ciLower": 48.69,
-                  "ciUpper": 66.7,
+                  "passRate": 58.86,
+                  "ciLower": 49.56,
+                  "ciUpper": 67.56,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 37.39,
-                  "costPerTrialUsd": 0.09116,
+                  "passAll3Rate": 36.04,
+                  "costPerTrialUsd": 0.09073,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 66.48,
-                  "ciLower": 56.05,
-                  "ciUpper": 75.51,
+                  "passRate": 71.46,
+                  "ciLower": 61.22,
+                  "ciUpper": 79.89,
                   "ciIsUpperBound": true,
-                  "passAll3Rate": 49.43,
-                  "costPerTrialUsd": 0.02691,
+                  "passAll3Rate": 57.47,
+                  "costPerTrialUsd": 0.03165,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "reasonix",
+              "name": "Reasonix",
+              "vendor": "Reasonix",
+              "color": "#8A6BFF",
+              "version": "2.60.0",
+              "passRate": 63.74,
+              "ciLower": 56.91,
+              "ciUpper": 69.78,
+              "costPerTrialUsd": 0.06023,
+              "costPerPassUsd": 0.09638,
+              "passAll3Rate": 44.65,
+              "tokensPerTrial": 6542000,
+              "agentSecondsPerTrial": 822.4,
+              "nScored": 1188,
+              "onFrontier": false,
+              "dominatedById": "codex",
+              "scoreDeficit": 5.99,
+              "costRatio": 1.03,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 53.15,
+                  "ciLower": 43.92,
+                  "ciUpper": 62.18,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 28.38,
+                  "costPerTrialUsd": 0.08438,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 74.33,
+                  "ciLower": 64.26,
+                  "ciUpper": 82.34,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 60.92,
+                  "costPerTrialUsd": 0.02941,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1921,7 +2289,7 @@
                   "passAll3Rate": 30.63,
                   "costPerTrialUsd": 0.07694,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1933,7 +2301,53 @@
                   "passAll3Rate": 55.17,
                   "costPerTrialUsd": 0.03006,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "hermes",
+              "name": "Hermes Agent",
+              "vendor": "Nous Research",
+              "color": "#FF9D00",
+              "version": "0.22.1",
+              "passRate": 62.12,
+              "ciLower": 55.14,
+              "ciUpper": 68.42,
+              "costPerTrialUsd": 0.06293,
+              "costPerPassUsd": 0.1017,
+              "passAll3Rate": 43.41,
+              "tokensPerTrial": 7480000,
+              "agentSecondsPerTrial": 856.6,
+              "nScored": 1188,
+              "onFrontier": false,
+              "dominatedById": "openclaw",
+              "scoreDeficit": 0.01,
+              "costRatio": 1.12,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 57.96,
+                  "ciLower": 48.69,
+                  "ciUpper": 66.7,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 37.39,
+                  "costPerTrialUsd": 0.09116,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 66.28,
+                  "ciLower": 55.85,
+                  "ciUpper": 75.34,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 49.43,
+                  "costPerTrialUsd": 0.02691,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -1967,7 +2381,7 @@
                   "passAll3Rate": 30.63,
                   "costPerTrialUsd": 0.09427,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -1979,7 +2393,7 @@
                   "passAll3Rate": 48.28,
                   "costPerTrialUsd": 0.03127,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             }
@@ -1996,11 +2410,11 @@
               "vendor": "OpenAI",
               "color": "#3B7CF6",
               "version": "0.162.1",
-              "passRate": 55.91,
-              "ciLower": 48.99,
-              "ciUpper": 62.44,
+              "passRate": 56.1,
+              "ciLower": 49.18,
+              "ciUpper": 62.62,
               "costPerTrialUsd": 1.568,
-              "costPerPassUsd": 2.857,
+              "costPerPassUsd": 2.849,
               "passAll3Rate": 36.35,
               "tokensPerTrial": 15220000,
               "agentSecondsPerTrial": 1757,
@@ -2020,19 +2434,19 @@
                   "passAll3Rate": 19.82,
                   "costPerTrialUsd": 2.52,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 64.37,
-                  "ciLower": 53.89,
-                  "ciUpper": 73.63,
+                  "passRate": 64.75,
+                  "ciLower": 54.28,
+                  "ciUpper": 73.97,
                   "ciIsUpperBound": false,
                   "passAll3Rate": 52.87,
                   "costPerTrialUsd": 0.3535,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2042,18 +2456,18 @@
               "vendor": "Moonshot",
               "color": "#0EA5E9",
               "version": "2.2.0",
-              "passRate": 54.74,
-              "ciLower": 47.79,
-              "ciUpper": 61.39,
+              "passRate": 55.13,
+              "ciLower": 48.18,
+              "ciUpper": 61.75,
               "costPerTrialUsd": 1.922,
-              "costPerPassUsd": 3.556,
+              "costPerPassUsd": 3.534,
               "passAll3Rate": 36.3,
               "tokensPerTrial": 18580000,
               "agentSecondsPerTrial": 1977,
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 1.17,
+              "scoreDeficit": 0.97,
               "costRatio": 1.23,
               "benchmarks": [
                 {
@@ -2066,19 +2480,19 @@
                   "passAll3Rate": 24.32,
                   "costPerTrialUsd": 3.086,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 60.54,
-                  "ciLower": 50.03,
-                  "ciUpper": 70.15,
+                  "passRate": 61.3,
+                  "ciLower": 50.8,
+                  "ciUpper": 70.85,
                   "ciIsUpperBound": false,
                   "passAll3Rate": 48.28,
                   "costPerTrialUsd": 0.4365,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2088,18 +2502,18 @@
               "vendor": "Anomaly",
               "color": "#3E8E5E",
               "version": "2.2.6",
-              "passRate": 54.05,
-              "ciLower": 47.15,
-              "ciUpper": 60.66,
+              "passRate": 54.43,
+              "ciLower": 47.53,
+              "ciUpper": 61.01,
               "costPerTrialUsd": 1.63,
-              "costPerPassUsd": 3.073,
-              "passAll3Rate": 32.32,
+              "costPerPassUsd": 3.054,
+              "passAll3Rate": 32.9,
               "tokensPerTrial": 15820000,
               "agentSecondsPerTrial": 1754,
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 1.86,
+              "scoreDeficit": 1.67,
               "costRatio": 1.04,
               "benchmarks": [
                 {
@@ -2112,19 +2526,19 @@
                   "passAll3Rate": 19.82,
                   "costPerTrialUsd": 2.632,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 62.45,
-                  "ciLower": 51.95,
-                  "ciUpper": 71.9,
+                  "passRate": 63.22,
+                  "ciLower": 52.73,
+                  "ciUpper": 72.59,
                   "ciIsUpperBound": false,
-                  "passAll3Rate": 44.83,
+                  "passAll3Rate": 45.98,
                   "costPerTrialUsd": 0.3507,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2134,12 +2548,12 @@
               "vendor": "Earendil",
               "color": "#A855F7",
               "version": "1.2.0",
-              "passRate": 53.68,
-              "ciLower": 46.81,
-              "ciUpper": 60.27,
+              "passRate": 53.87,
+              "ciLower": 47,
+              "ciUpper": 60.45,
               "costPerTrialUsd": 1.645,
-              "costPerPassUsd": 3.133,
-              "passAll3Rate": 31.87,
+              "costPerPassUsd": 3.123,
+              "passAll3Rate": 32.45,
               "tokensPerTrial": 14820000,
               "agentSecondsPerTrial": 2328,
               "nScored": 594,
@@ -2158,19 +2572,19 @@
                   "passAll3Rate": 18.92,
                   "costPerTrialUsd": 2.707,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 63.22,
-                  "ciLower": 52.73,
-                  "ciUpper": 72.59,
+                  "passRate": 63.6,
+                  "ciLower": 53.12,
+                  "ciUpper": 72.94,
                   "ciIsUpperBound": false,
-                  "passAll3Rate": 44.83,
+                  "passAll3Rate": 45.98,
                   "costPerTrialUsd": 0.2915,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2191,7 +2605,7 @@
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 4.12,
+              "scoreDeficit": 4.31,
               "costRatio": 1.7,
               "benchmarks": [
                 {
@@ -2204,7 +2618,7 @@
                   "passAll3Rate": 17.12,
                   "costPerTrialUsd": 4.199,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2216,7 +2630,53 @@
                   "passAll3Rate": 48.28,
                   "costPerTrialUsd": 0.698,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "grok-build",
+              "name": "Grok Build",
+              "vendor": "SpaceXAI",
+              "color": "#111111",
+              "version": "1.0.77",
+              "passRate": 51.71,
+              "ciLower": 44.81,
+              "ciUpper": 58.47,
+              "costPerTrialUsd": 2.119,
+              "costPerPassUsd": 4.154,
+              "passAll3Rate": 32.2,
+              "tokensPerTrial": 21440000,
+              "agentSecondsPerTrial": 2025,
+              "nScored": 594,
+              "onFrontier": false,
+              "dominatedById": "codex",
+              "scoreDeficit": 4.39,
+              "costRatio": 1.35,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 45.95,
+                  "ciLower": 36.97,
+                  "ciUpper": 55.2,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 20.72,
+                  "costPerTrialUsd": 3.457,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 57.47,
+                  "ciLower": 46.98,
+                  "ciUpper": 67.33,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 43.68,
+                  "costPerTrialUsd": 0.4124,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2237,7 +2697,7 @@
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 4.34,
+              "scoreDeficit": 4.53,
               "costRatio": 1.24,
               "benchmarks": [
                 {
@@ -2250,7 +2710,7 @@
                   "passAll3Rate": 20.72,
                   "costPerTrialUsd": 3.132,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2262,53 +2722,53 @@
                   "passAll3Rate": 41.38,
                   "costPerTrialUsd": 0.4413,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
             {
-              "harnessId": "grok-build",
-              "name": "Grok Build",
-              "vendor": "SpaceXAI",
+              "harnessId": "zcode",
+              "name": "ZCode",
+              "vendor": "Zhipu",
               "color": "#111111",
-              "version": "1.0.77",
-              "passRate": 51.52,
-              "ciLower": 44.62,
-              "ciUpper": 58.29,
-              "costPerTrialUsd": 2.119,
-              "costPerPassUsd": 4.168,
-              "passAll3Rate": 31.62,
-              "tokensPerTrial": 21440000,
-              "agentSecondsPerTrial": 2026,
+              "version": "3.17.2",
+              "passRate": 48.84,
+              "ciLower": 42.02,
+              "ciUpper": 55.65,
+              "costPerTrialUsd": 1.724,
+              "costPerPassUsd": 3.592,
+              "passAll3Rate": 28.1,
+              "tokensPerTrial": 16200000,
+              "agentSecondsPerTrial": 1998,
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 4.39,
-              "costRatio": 1.35,
+              "scoreDeficit": 7.26,
+              "costRatio": 1.1,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
                   "name": "DeepSWE v1.1",
-                  "passRate": 45.95,
-                  "ciLower": 36.97,
-                  "ciUpper": 55.2,
+                  "passRate": 41.74,
+                  "ciLower": 32.99,
+                  "ciUpper": 51.04,
                   "ciIsUpperBound": false,
-                  "passAll3Rate": 20.72,
-                  "costPerTrialUsd": 3.457,
+                  "passAll3Rate": 17.12,
+                  "costPerTrialUsd": 2.775,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 57.09,
-                  "ciLower": 46.61,
-                  "ciUpper": 66.97,
+                  "passRate": 55.94,
+                  "ciLower": 45.48,
+                  "ciUpper": 65.9,
                   "ciIsUpperBound": false,
-                  "passAll3Rate": 42.53,
-                  "costPerTrialUsd": 0.4117,
+                  "passAll3Rate": 39.08,
+                  "costPerTrialUsd": 0.3823,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2329,7 +2789,7 @@
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 7.52,
+              "scoreDeficit": 7.71,
               "costRatio": 1.09,
               "benchmarks": [
                 {
@@ -2342,7 +2802,7 @@
                   "passAll3Rate": 14.41,
                   "costPerTrialUsd": 2.749,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2354,7 +2814,7 @@
                   "passAll3Rate": 44.83,
                   "costPerTrialUsd": 0.3919,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2364,11 +2824,11 @@
               "vendor": "Princeton/Stanford",
               "color": "#8C6D46",
               "version": "2.4.6",
-              "passRate": 47.76,
-              "ciLower": 41.2,
-              "ciUpper": 54.28,
+              "passRate": 47.95,
+              "ciLower": 41.39,
+              "ciUpper": 54.46,
               "costPerTrialUsd": 1.831,
-              "costPerPassUsd": 3.998,
+              "costPerPassUsd": 3.984,
               "passAll3Rate": 32.87,
               "tokensPerTrial": 17520000,
               "agentSecondsPerTrial": 1969,
@@ -2388,19 +2848,19 @@
                   "passAll3Rate": 11.71,
                   "costPerTrialUsd": 2.787,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 63.98,
-                  "ciLower": 53.5,
-                  "ciUpper": 73.28,
+                  "passRate": 64.37,
+                  "ciLower": 53.89,
+                  "ciUpper": 73.63,
                   "ciIsUpperBound": false,
                   "passAll3Rate": 54.02,
                   "costPerTrialUsd": 0.6114,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2410,43 +2870,43 @@
               "vendor": "Anthropic",
               "color": "#E07A4F",
               "version": "2.1.300",
-              "passRate": 47.09,
-              "ciLower": 40.32,
-              "ciUpper": 53.95,
-              "costPerTrialUsd": 2.087,
-              "costPerPassUsd": 4.508,
-              "passAll3Rate": 29.7,
-              "tokensPerTrial": 19170000,
-              "agentSecondsPerTrial": 2439,
+              "passRate": 46.76,
+              "ciLower": 40.02,
+              "ciUpper": 53.6,
+              "costPerTrialUsd": 2.023,
+              "costPerPassUsd": 4.417,
+              "passAll3Rate": 29.37,
+              "tokensPerTrial": 18760000,
+              "agentSecondsPerTrial": 2303,
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 8.82,
-              "costRatio": 1.33,
+              "scoreDeficit": 9.34,
+              "costRatio": 1.29,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
                   "name": "DeepSWE v1.1",
-                  "passRate": 40.54,
-                  "ciLower": 31.87,
-                  "ciUpper": 49.84,
+                  "passRate": 38.74,
+                  "ciLower": 30.2,
+                  "ciUpper": 48.03,
                   "ciIsUpperBound": false,
-                  "passAll3Rate": 18.02,
-                  "costPerTrialUsd": 3.451,
+                  "passAll3Rate": 16.22,
+                  "costPerTrialUsd": 3.316,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 53.64,
-                  "ciLower": 43.23,
-                  "ciUpper": 63.74,
+                  "passRate": 54.79,
+                  "ciLower": 44.35,
+                  "ciUpper": 64.82,
                   "ciIsUpperBound": false,
-                  "passAll3Rate": 41.38,
-                  "costPerTrialUsd": 0.347,
+                  "passAll3Rate": 42.53,
+                  "costPerTrialUsd": 0.3723,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2467,7 +2927,7 @@
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 11.13,
+              "scoreDeficit": 11.32,
               "costRatio": 1.28,
               "benchmarks": [
                 {
@@ -2480,7 +2940,7 @@
                   "passAll3Rate": 8.11,
                   "costPerTrialUsd": 3.202,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2492,7 +2952,7 @@
                   "passAll3Rate": 36.78,
                   "costPerTrialUsd": 0.4659,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2505,15 +2965,15 @@
               "passRate": 44.07,
               "ciLower": 37.42,
               "ciUpper": 50.95,
-              "costPerTrialUsd": 2.609,
-              "costPerPassUsd": 6.053,
+              "costPerTrialUsd": 2.608,
+              "costPerPassUsd": 6.052,
               "passAll3Rate": 20.84,
-              "tokensPerTrial": 23210000,
-              "agentSecondsPerTrial": 2735,
+              "tokensPerTrial": 23230000,
+              "agentSecondsPerTrial": 2726,
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 11.84,
+              "scoreDeficit": 12.03,
               "costRatio": 1.66,
               "benchmarks": [
                 {
@@ -2526,7 +2986,7 @@
                   "passAll3Rate": 7.21,
                   "costPerTrialUsd": 4.315,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2536,9 +2996,9 @@
                   "ciUpper": 62.29,
                   "ciIsUpperBound": false,
                   "passAll3Rate": 34.48,
-                  "costPerTrialUsd": 0.4324,
+                  "costPerTrialUsd": 0.4306,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2551,15 +3011,15 @@
               "passRate": 42.56,
               "ciLower": 36.05,
               "ciUpper": 49.33,
-              "costPerTrialUsd": 1.737,
+              "costPerTrialUsd": 1.738,
               "costPerPassUsd": 4.23,
               "passAll3Rate": 21.87,
-              "tokensPerTrial": 14820000,
+              "tokensPerTrial": 14830000,
               "agentSecondsPerTrial": 2141,
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 13.35,
+              "scoreDeficit": 13.54,
               "costRatio": 1.11,
               "benchmarks": [
                 {
@@ -2572,7 +3032,7 @@
                   "passAll3Rate": 8.11,
                   "costPerTrialUsd": 2.68,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2582,9 +3042,101 @@
                   "ciUpper": 64.82,
                   "ciIsUpperBound": false,
                   "passAll3Rate": 35.63,
-                  "costPerTrialUsd": 0.5344,
+                  "costPerTrialUsd": 0.5347,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "reasonix",
+              "name": "Reasonix",
+              "vendor": "Reasonix",
+              "color": "#8A6BFF",
+              "version": "2.60.0",
+              "passRate": 40.92,
+              "ciLower": 34.46,
+              "ciUpper": 47.73,
+              "costPerTrialUsd": 1.518,
+              "costPerPassUsd": 3.838,
+              "passAll3Rate": 19.57,
+              "tokensPerTrial": 14350000,
+              "agentSecondsPerTrial": 1735,
+              "nScored": 594,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 29.73,
+                  "ciLower": 22.02,
+                  "ciUpper": 38.79,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 8.11,
+                  "costPerTrialUsd": 2.405,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 52.11,
+                  "ciLower": 41.74,
+                  "ciUpper": 62.29,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 31.03,
+                  "costPerTrialUsd": 0.3866,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "mistral-vibe",
+              "name": "Mistral Vibe",
+              "vendor": "Mistral",
+              "color": "#FA520F",
+              "version": "3.1.2",
+              "passRate": 39.24,
+              "ciLower": 32.93,
+              "ciUpper": 45.95,
+              "costPerTrialUsd": 1.02,
+              "costPerPassUsd": 2.717,
+              "passAll3Rate": 17.44,
+              "tokensPerTrial": 9674000,
+              "agentSecondsPerTrial": 1090,
+              "nScored": 594,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 25.23,
+                  "ciLower": 18.07,
+                  "ciUpper": 34.04,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 2.7,
+                  "costPerTrialUsd": 1.514,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 53.26,
+                  "ciLower": 42.86,
+                  "ciUpper": 63.38,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 32.18,
+                  "costPerTrialUsd": 0.3899,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2603,10 +3155,10 @@
               "tokensPerTrial": 10290000,
               "agentSecondsPerTrial": 1374,
               "nScored": 594,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "mistral-vibe",
+              "scoreDeficit": 3.94,
+              "costRatio": 1.05,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -2618,7 +3170,7 @@
                   "passAll3Rate": 4.5,
                   "costPerTrialUsd": 1.594,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2630,7 +3182,7 @@
                   "passAll3Rate": 31.03,
                   "costPerTrialUsd": 0.3936,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             }
@@ -2671,7 +3223,7 @@
                   "passAll3Rate": 20.72,
                   "costPerTrialUsd": 0.1522,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2683,7 +3235,7 @@
                   "passAll3Rate": 42.53,
                   "costPerTrialUsd": 0.01697,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2717,7 +3269,7 @@
                   "passAll3Rate": 18.02,
                   "costPerTrialUsd": 0.1484,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2729,7 +3281,7 @@
                   "passAll3Rate": 43.68,
                   "costPerTrialUsd": 0.01678,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2763,7 +3315,7 @@
                   "passAll3Rate": 16.22,
                   "costPerTrialUsd": 0.1783,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2775,7 +3327,7 @@
                   "passAll3Rate": 40.23,
                   "costPerTrialUsd": 0.01918,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2809,7 +3361,7 @@
                   "passAll3Rate": 23.42,
                   "costPerTrialUsd": 0.1636,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2821,7 +3373,7 @@
                   "passAll3Rate": 35.63,
                   "costPerTrialUsd": 0.01647,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2855,7 +3407,7 @@
                   "passAll3Rate": 16.22,
                   "costPerTrialUsd": 0.1979,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2867,7 +3419,7 @@
                   "passAll3Rate": 32.18,
                   "costPerTrialUsd": 0.01563,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2901,7 +3453,7 @@
                   "passAll3Rate": 18.02,
                   "costPerTrialUsd": 0.1551,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2913,7 +3465,7 @@
                   "passAll3Rate": 40.23,
                   "costPerTrialUsd": 0.02253,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2947,7 +3499,7 @@
                   "passAll3Rate": 15.32,
                   "costPerTrialUsd": 0.1346,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -2959,7 +3511,7 @@
                   "passAll3Rate": 36.78,
                   "costPerTrialUsd": 0.01537,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -2993,7 +3545,7 @@
                   "passAll3Rate": 16.22,
                   "costPerTrialUsd": 0.1466,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3005,7 +3557,53 @@
                   "passAll3Rate": 36.78,
                   "costPerTrialUsd": 0.01549,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "zcode",
+              "name": "ZCode",
+              "vendor": "Zhipu",
+              "color": "#111111",
+              "version": "3.17.2",
+              "passRate": 43.34,
+              "ciLower": 36.76,
+              "ciUpper": 50.17,
+              "costPerTrialUsd": 0.1003,
+              "costPerPassUsd": 0.2382,
+              "passAll3Rate": 25.07,
+              "tokensPerTrial": 21080000,
+              "agentSecondsPerTrial": 2551,
+              "nScored": 594,
+              "onFrontier": false,
+              "dominatedById": "codex",
+              "scoreDeficit": 0.88,
+              "costRatio": 1.22,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 33.03,
+                  "ciLower": 24.98,
+                  "ciUpper": 42.22,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 9.91,
+                  "costPerTrialUsd": 0.1664,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 53.64,
+                  "ciLower": 43.23,
+                  "ciUpper": 63.74,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 40.23,
+                  "costPerTrialUsd": 0.01587,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3039,7 +3637,7 @@
                   "passAll3Rate": 18.02,
                   "costPerTrialUsd": 0.1719,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3051,7 +3649,7 @@
                   "passAll3Rate": 34.48,
                   "costPerTrialUsd": 0.016,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3085,7 +3683,7 @@
                   "passAll3Rate": 16.22,
                   "costPerTrialUsd": 0.1785,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3097,7 +3695,53 @@
                   "passAll3Rate": 36.78,
                   "costPerTrialUsd": 0.01851,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "claude-code",
+              "name": "Claude Code",
+              "vendor": "Anthropic",
+              "color": "#E07A4F",
+              "version": "2.1.300",
+              "passRate": 41.49,
+              "ciLower": 34.95,
+              "ciUpper": 48.41,
+              "costPerTrialUsd": 0.1028,
+              "costPerPassUsd": 0.2533,
+              "passAll3Rate": 21.05,
+              "tokensPerTrial": 20800000,
+              "agentSecondsPerTrial": 2561,
+              "nScored": 594,
+              "onFrontier": false,
+              "dominatedById": "codex",
+              "scoreDeficit": 2.73,
+              "costRatio": 1.25,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 33.93,
+                  "ciLower": 25.79,
+                  "ciUpper": 43.15,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 9.91,
+                  "costPerTrialUsd": 0.169,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 49.04,
+                  "ciLower": 38.8,
+                  "ciUpper": 59.36,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 32.18,
+                  "costPerTrialUsd": 0.01828,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3131,7 +3775,7 @@
                   "passAll3Rate": 13.51,
                   "costPerTrialUsd": 0.1721,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3143,53 +3787,53 @@
                   "passAll3Rate": 32.18,
                   "costPerTrialUsd": 0.0183,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
             {
-              "harnessId": "claude-code",
-              "name": "Claude Code",
-              "vendor": "Anthropic",
-              "color": "#E07A4F",
-              "version": "2.1.300",
-              "passRate": 41.32,
-              "ciLower": 34.77,
-              "ciUpper": 48.26,
-              "costPerTrialUsd": 0.09976,
-              "costPerPassUsd": 0.2459,
-              "passAll3Rate": 21.05,
-              "tokensPerTrial": 20000000,
-              "agentSecondsPerTrial": 2687,
+              "harnessId": "reasonix",
+              "name": "Reasonix",
+              "vendor": "Reasonix",
+              "color": "#8A6BFF",
+              "version": "2.60.0",
+              "passRate": 36.46,
+              "ciLower": 30.35,
+              "ciUpper": 43.06,
+              "costPerTrialUsd": 0.1309,
+              "costPerPassUsd": 0.3793,
+              "passAll3Rate": 21.34,
+              "tokensPerTrial": 27830000,
+              "agentSecondsPerTrial": 2888,
               "nScored": 594,
               "onFrontier": false,
               "dominatedById": "codex",
-              "scoreDeficit": 2.9,
-              "costRatio": 1.21,
+              "scoreDeficit": 7.76,
+              "costRatio": 1.59,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
                   "name": "DeepSWE v1.1",
-                  "passRate": 35.14,
-                  "ciLower": 26.89,
-                  "ciUpper": 44.38,
+                  "passRate": 20.42,
+                  "ciLower": 13.97,
+                  "ciUpper": 28.85,
                   "ciIsUpperBound": false,
-                  "passAll3Rate": 9.91,
-                  "costPerTrialUsd": 0.1639,
+                  "passAll3Rate": 3.6,
+                  "costPerTrialUsd": 0.222,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
                   "name": "Terminal-Bench 2.1",
-                  "passRate": 47.51,
-                  "ciLower": 37.34,
-                  "ciUpper": 57.88,
+                  "passRate": 52.49,
+                  "ciLower": 42.12,
+                  "ciUpper": 62.66,
                   "ciIsUpperBound": false,
-                  "passAll3Rate": 32.18,
-                  "costPerTrialUsd": 0.0179,
+                  "passAll3Rate": 39.08,
+                  "costPerTrialUsd": 0.01474,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3223,7 +3867,7 @@
                   "passAll3Rate": 0.9,
                   "costPerTrialUsd": 0.1702,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3235,7 +3879,7 @@
                   "passAll3Rate": 26.44,
                   "costPerTrialUsd": 0.01608,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3269,7 +3913,7 @@
                   "passAll3Rate": 0,
                   "costPerTrialUsd": 0.02695,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3281,7 +3925,53 @@
                   "passAll3Rate": 9.2,
                   "costPerTrialUsd": 0.01088,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "mistral-vibe",
+              "name": "Mistral Vibe",
+              "vendor": "Mistral",
+              "color": "#FA520F",
+              "version": "3.1.2",
+              "passRate": 12.64,
+              "ciLower": 8.66,
+              "ciUpper": 17.93,
+              "costPerTrialUsd": 0.05957,
+              "costPerPassUsd": 0.5362,
+              "passAll3Rate": 6.32,
+              "tokensPerTrial": 12940000,
+              "agentSecondsPerTrial": 6439,
+              "nScored": 594,
+              "onFrontier": false,
+              "dominatedById": "fx",
+              "scoreDeficit": 3.26,
+              "costRatio": 2.99,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 0,
+                  "ciLower": 0,
+                  "ciUpper": 3.35,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0,
+                  "costPerTrialUsd": 0.09394,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 25.29,
+                  "ciLower": 17.33,
+                  "ciUpper": 35.33,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 12.64,
+                  "costPerTrialUsd": 0.01573,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             }
@@ -3322,7 +4012,7 @@
                   "passAll3Rate": 35.14,
                   "costPerTrialUsd": 0.2208,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3334,7 +4024,7 @@
                   "passAll3Rate": 48.28,
                   "costPerTrialUsd": 0.03317,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3368,7 +4058,7 @@
                   "passAll3Rate": 31.98,
                   "costPerTrialUsd": 0.2082,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3380,7 +4070,7 @@
                   "passAll3Rate": 50,
                   "costPerTrialUsd": 0.02726,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3414,7 +4104,7 @@
                   "passAll3Rate": 31.53,
                   "costPerTrialUsd": 0.2149,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3426,7 +4116,7 @@
                   "passAll3Rate": 48.28,
                   "costPerTrialUsd": 0.03716,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3460,7 +4150,7 @@
                   "passAll3Rate": 31.98,
                   "costPerTrialUsd": 0.2912,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3472,7 +4162,7 @@
                   "passAll3Rate": 47.13,
                   "costPerTrialUsd": 0.05238,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3506,7 +4196,7 @@
                   "passAll3Rate": 30.63,
                   "costPerTrialUsd": 0.1927,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3518,99 +4208,7 @@
                   "passAll3Rate": 50,
                   "costPerTrialUsd": 0.02676,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-                }
-              ]
-            },
-            {
-              "harnessId": "kimi-code",
-              "name": "Kimi Code",
-              "vendor": "Moonshot",
-              "color": "#0EA5E9",
-              "version": "2.2.0",
-              "passRate": 60.9,
-              "ciLower": 53.93,
-              "ciUpper": 67.24,
-              "costPerTrialUsd": 0.1754,
-              "costPerPassUsd": 0.2877,
-              "passAll3Rate": 38.94,
-              "tokensPerTrial": 4876000,
-              "agentSecondsPerTrial": 1335,
-              "nScored": 1188,
-              "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 0.5,
-              "costRatio": 1.46,
-              "benchmarks": [
-                {
-                  "benchmarkId": "deep-swe",
-                  "name": "DeepSWE v1.1",
-                  "passRate": 55.71,
-                  "ciLower": 46.47,
-                  "ciUpper": 64.56,
-                  "ciIsUpperBound": true,
-                  "passAll3Rate": 30.18,
-                  "costPerTrialUsd": 0.2779,
-                  "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-                },
-                {
-                  "benchmarkId": "terminal-bench-2.1",
-                  "name": "Terminal-Bench 2.1",
-                  "passRate": 66.09,
-                  "ciLower": 55.66,
-                  "ciUpper": 75.16,
-                  "ciIsUpperBound": true,
-                  "passAll3Rate": 47.7,
-                  "costPerTrialUsd": 0.04453,
-                  "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-                }
-              ]
-            },
-            {
-              "harnessId": "hermes",
-              "name": "Hermes Agent",
-              "vendor": "Nous Research",
-              "color": "#FF9D00",
-              "version": "0.22.1",
-              "passRate": 60.75,
-              "ciLower": 53.77,
-              "ciUpper": 67.11,
-              "costPerTrialUsd": 0.1472,
-              "costPerPassUsd": 0.2433,
-              "passAll3Rate": 36.34,
-              "tokensPerTrial": 4012000,
-              "agentSecondsPerTrial": 1305,
-              "nScored": 1188,
-              "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 0.65,
-              "costRatio": 1.23,
-              "benchmarks": [
-                {
-                  "benchmarkId": "deep-swe",
-                  "name": "DeepSWE v1.1",
-                  "passRate": 55.41,
-                  "ciLower": 46.15,
-                  "ciUpper": 64.31,
-                  "ciIsUpperBound": true,
-                  "passAll3Rate": 26.13,
-                  "costPerTrialUsd": 0.2346,
-                  "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-                },
-                {
-                  "benchmarkId": "terminal-bench-2.1",
-                  "name": "Terminal-Bench 2.1",
-                  "passRate": 66.09,
-                  "ciLower": 55.66,
-                  "ciUpper": 75.17,
-                  "ciIsUpperBound": true,
-                  "passAll3Rate": 46.55,
-                  "costPerTrialUsd": 0.03563,
-                  "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3644,7 +4242,7 @@
                   "passAll3Rate": 32.88,
                   "costPerTrialUsd": 0.2342,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3656,7 +4254,99 @@
                   "passAll3Rate": 45.4,
                   "costPerTrialUsd": 0.04104,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "hermes",
+              "name": "Hermes Agent",
+              "vendor": "Nous Research",
+              "color": "#FF9D00",
+              "version": "0.22.1",
+              "passRate": 60.56,
+              "ciLower": 53.58,
+              "ciUpper": 66.93,
+              "costPerTrialUsd": 0.1472,
+              "costPerPassUsd": 0.2441,
+              "passAll3Rate": 36.34,
+              "tokensPerTrial": 4012000,
+              "agentSecondsPerTrial": 1305,
+              "nScored": 1188,
+              "onFrontier": false,
+              "dominatedById": "pi",
+              "scoreDeficit": 0.84,
+              "costRatio": 1.23,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 55.41,
+                  "ciLower": 46.15,
+                  "ciUpper": 64.31,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 26.13,
+                  "costPerTrialUsd": 0.2346,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 65.71,
+                  "ciLower": 55.27,
+                  "ciUpper": 74.83,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 46.55,
+                  "costPerTrialUsd": 0.03563,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "kimi-code",
+              "name": "Kimi Code",
+              "vendor": "Moonshot",
+              "color": "#0EA5E9",
+              "version": "2.2.0",
+              "passRate": 60.32,
+              "ciLower": 53.35,
+              "ciUpper": 66.7,
+              "costPerTrialUsd": 0.1754,
+              "costPerPassUsd": 0.2901,
+              "passAll3Rate": 38.37,
+              "tokensPerTrial": 4876000,
+              "agentSecondsPerTrial": 1335,
+              "nScored": 1188,
+              "onFrontier": false,
+              "dominatedById": "pi",
+              "scoreDeficit": 1.08,
+              "costRatio": 1.46,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 55.71,
+                  "ciLower": 46.47,
+                  "ciUpper": 64.56,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 30.18,
+                  "costPerTrialUsd": 0.2779,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 64.94,
+                  "ciLower": 54.48,
+                  "ciUpper": 74.14,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 46.55,
+                  "costPerTrialUsd": 0.04453,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3690,7 +4380,7 @@
                   "passAll3Rate": 38.74,
                   "costPerTrialUsd": 0.3395,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3702,7 +4392,53 @@
                   "passAll3Rate": 44.25,
                   "costPerTrialUsd": 0.03583,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "zcode",
+              "name": "ZCode",
+              "vendor": "Zhipu",
+              "color": "#111111",
+              "version": "3.17.2",
+              "passRate": 58.58,
+              "ciLower": 51.61,
+              "ciUpper": 65.05,
+              "costPerTrialUsd": 0.1318,
+              "costPerPassUsd": 0.2248,
+              "passAll3Rate": 34.74,
+              "tokensPerTrial": 3528000,
+              "agentSecondsPerTrial": 1441,
+              "nScored": 1188,
+              "onFrontier": false,
+              "dominatedById": "pi",
+              "scoreDeficit": 2.82,
+              "costRatio": 1.1,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 53.75,
+                  "ciLower": 44.52,
+                  "ciUpper": 62.73,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 25.23,
+                  "costPerTrialUsd": 0.2159,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 63.41,
+                  "ciLower": 52.96,
+                  "ciUpper": 72.72,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 44.25,
+                  "costPerTrialUsd": 0.02456,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3736,7 +4472,7 @@
                   "passAll3Rate": 29.28,
                   "costPerTrialUsd": 0.224,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3748,7 +4484,7 @@
                   "passAll3Rate": 44.83,
                   "costPerTrialUsd": 0.046,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3782,7 +4518,7 @@
                   "passAll3Rate": 29.28,
                   "costPerTrialUsd": 0.4109,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3794,7 +4530,53 @@
                   "passAll3Rate": 44.83,
                   "costPerTrialUsd": 0.06525,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "mistral-vibe",
+              "name": "Mistral Vibe",
+              "vendor": "Mistral",
+              "color": "#FA520F",
+              "version": "3.1.2",
+              "passRate": 56.55,
+              "ciLower": 49.56,
+              "ciUpper": 63.16,
+              "costPerTrialUsd": 0.1287,
+              "costPerPassUsd": 0.2265,
+              "passAll3Rate": 36.13,
+              "tokensPerTrial": 3477000,
+              "agentSecondsPerTrial": 1113,
+              "nScored": 1188,
+              "onFrontier": false,
+              "dominatedById": "pi",
+              "scoreDeficit": 4.85,
+              "costRatio": 1.07,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 53.9,
+                  "ciLower": 44.69,
+                  "ciUpper": 62.86,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 29.73,
+                  "costPerTrialUsd": 0.2011,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 59.2,
+                  "ciLower": 48.7,
+                  "ciUpper": 68.92,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 42.53,
+                  "costPerTrialUsd": 0.03644,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3828,7 +4610,7 @@
                   "passAll3Rate": 25.68,
                   "costPerTrialUsd": 0.2436,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3840,7 +4622,53 @@
                   "passAll3Rate": 45.4,
                   "costPerTrialUsd": 0.03844,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "reasonix",
+              "name": "Reasonix",
+              "vendor": "Reasonix",
+              "color": "#8A6BFF",
+              "version": "2.60.0",
+              "passRate": 54.83,
+              "ciLower": 47.9,
+              "ciUpper": 61.44,
+              "costPerTrialUsd": 0.1472,
+              "costPerPassUsd": 0.2681,
+              "passAll3Rate": 32.3,
+              "tokensPerTrial": 3830000,
+              "agentSecondsPerTrial": 1140,
+              "nScored": 1188,
+              "onFrontier": false,
+              "dominatedById": "pi",
+              "scoreDeficit": 6.57,
+              "costRatio": 1.23,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 48.35,
+                  "ciLower": 39.32,
+                  "ciUpper": 57.5,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 22.07,
+                  "costPerTrialUsd": 0.236,
+                  "nTasks": 111,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 61.3,
+                  "ciLower": 50.8,
+                  "ciUpper": 70.84,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 42.53,
+                  "costPerTrialUsd": 0.03382,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3874,7 +4702,7 @@
                   "passAll3Rate": 22.97,
                   "costPerTrialUsd": 0.2678,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3886,7 +4714,7 @@
                   "passAll3Rate": 43.68,
                   "costPerTrialUsd": 0.0513,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             },
@@ -3920,7 +4748,7 @@
                   "passAll3Rate": 9.01,
                   "costPerTrialUsd": 0.2278,
                   "nTasks": 111,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 },
                 {
                   "benchmarkId": "terminal-bench-2.1",
@@ -3932,7 +4760,7 @@
                   "passAll3Rate": 42.53,
                   "costPerTrialUsd": 0.06021,
                   "nTasks": 87,
-                  "sourceUrl": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
             }

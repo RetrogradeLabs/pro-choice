@@ -138,7 +138,7 @@ export function FrontierCatalogue({
                         expanded || hovered ? "bg-(--subtle)" : "hover:bg-(--subtle)/70"
                       }`}
                     >
-                      <td className="py-2.5 pl-5 pr-3 sm:pl-9 lg:pl-11">
+                      <td className="overflow-hidden py-2.5 pl-5 pr-3 sm:pl-9 lg:pl-11">
                         <button
                           type="button"
                           aria-expanded={expanded}

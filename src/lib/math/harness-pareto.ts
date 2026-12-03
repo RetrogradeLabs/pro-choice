@@ -63,6 +63,7 @@ const CANONICAL_HARNESS_PROVIDER_BY_KEY: Readonly<Record<string, string>> = {
   "google-deepmind": "Google",
   deepmind: "Google",
   nvidia: "NVIDIA",
+  "reasonix contributors (esengine)": "Reasonix",
 };
 
 export function canonicalizeHarnessProviderName(raw: string | null | undefined): string | null {
@@ -244,6 +245,7 @@ function canonicalizeFrontierHarnessId(rawId: string): string {
   if (rawId === "opencode-2.2.7") return "opencode";
   if (rawId === "opencode") return "opencode-1.19";
   if (rawId === "deepseek-standard") return "deepseek-harness";
+  if (rawId === "antigravity-cli") return "antigravity";
   return rawId;
 }
 
@@ -255,6 +257,7 @@ function canonicalizeDisplayName(
   if (hid === "opencode") return "OpenCode";
   if (hid === "kimi-code") return "Kimi Code";
   if (hid === "deepseek-harness") return "DeepSeek Harness";
+  if (hid === "antigravity") return "Antigravity CLI";
   return fhEntry?.name ?? hlbEntry?.name ?? hid;
 }
 

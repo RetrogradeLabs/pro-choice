@@ -23,8 +23,8 @@ import {
 } from "../http.ts";
 import type { PartitionStats, SourceAdapter } from "../types.ts";
 
-const HLB_URL = "https://joelniklaus-harness-leaderboard.hf.space/";
-const HLB_PUBLIC_URL = "https://huggingface.co/spaces/joelniklaus/harness-leaderboard";
+const HLB_URL = "https://harness-hub-harness-leaderboard.hf.space/";
+const HLB_PUBLIC_URL = "https://huggingface.co/spaces/harness-hub/harness-leaderboard";
 const REQUIRED_BENCHMARK_IDS = ["deep-swe", "terminal-bench-2.1"] as const;
 const MIN_UNIQUE_TASKS_BY_BM: Readonly<Record<string, number>> = {
   "deep-swe": 100,

@@ -2530,18 +2530,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_3d",
-    "rawModelName": "gemini-2.5-flash",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:gemini-2.5-flash"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_3d",
     "rawModelName": "gpt-5-mini",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:gpt-5-mini"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_3d",
+    "rawModelName": "gemini-2.5-flash",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:gemini-2.5-flash"
   },
   {
     "sourceId": "designarena",
@@ -2570,18 +2570,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_3d",
-    "rawModelName": "gpt-5.1-codex-mini",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:gpt-5.1-codex-mini"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_3d",
     "rawModelName": "gemini-2.5-flash-lite-preview-09-2025",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:gemini-2.5-flash-lite-preview-09-2025"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_3d",
+    "rawModelName": "gpt-5.1-codex-mini",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:gpt-5.1-codex-mini"
   },
   {
     "sourceId": "designarena",
@@ -2818,18 +2818,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_gamedev",
-    "rawModelName": "claude-opus-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-opus-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_gamedev",
     "rawModelName": "claude-opus-4-1-20250805-thinking",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-opus-4-1"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_gamedev",
+    "rawModelName": "claude-opus-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-opus-4"
   },
   {
     "sourceId": "designarena",
@@ -2858,18 +2858,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_gamedev",
-    "rawModelName": "claude-3.7-sonnet",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-3.7-sonnet"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_gamedev",
     "rawModelName": "deepseek-v3p2-exp",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:deepseek-v3p2-exp"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_gamedev",
+    "rawModelName": "claude-3.7-sonnet",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-3.7-sonnet"
   },
   {
     "sourceId": "designarena",
@@ -2898,6 +2898,14 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_gamedev",
+    "rawModelName": "gpt-5-mini",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:gpt-5-mini"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_gamedev",
     "rawModelName": "deepseek-v3p1-thinking",
     "rawProvider": null,
     "rawHarness": null,
@@ -2910,14 +2918,6 @@
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:deepseek-v3p2"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_gamedev",
-    "rawModelName": "gpt-5-mini",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:gpt-5-mini"
   },
   {
     "sourceId": "designarena",
@@ -2946,18 +2946,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_gamedev",
-    "rawModelName": "qwen3-max",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:qwen3-max"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_gamedev",
     "rawModelName": "glm-4.5-air",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:glm-4.5-air"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_gamedev",
+    "rawModelName": "qwen3-max",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:qwen3-max"
   },
   {
     "sourceId": "designarena",
@@ -3314,18 +3314,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "deepseek-v3p2",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:deepseek-v3p2"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_svg",
     "rawModelName": "deepseek-v3p2-exp",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:deepseek-v3p2-exp"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_svg",
+    "rawModelName": "deepseek-v3p2",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:deepseek-v3p2"
   },
   {
     "sourceId": "designarena",
@@ -3474,18 +3474,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "glm-4.7-flash",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:glm-4.7-flash"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "claude-3.7-sonnet",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-3.7-sonnet"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "glm-4.7-flash",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:glm-4.7-flash"
   },
   {
     "sourceId": "designarena",
@@ -3594,18 +3594,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "claude-sonnet-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-sonnet-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "glm-4.5-air",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:glm-4.5-air"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "claude-sonnet-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-sonnet-4"
   },
   {
     "sourceId": "designarena",
@@ -3946,6 +3946,14 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
+    "rawModelName": "Qwen4 Max",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unsupported_or_unknown_effort:thinking on"
+  },
+  {
+    "sourceId": "tonebench",
+    "benchmarkId": "tonebench_writing",
     "rawModelName": "GPT-5.6 Sol",
     "rawProvider": "openai",
     "rawHarness": null,
@@ -3978,18 +3986,18 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
-    "rawModelName": "Muse Wonder",
-    "rawProvider": "meta",
-    "rawHarness": null,
-    "reason": "unsupported_or_unknown_effort:adaptive"
-  },
-  {
-    "sourceId": "tonebench",
-    "benchmarkId": "tonebench_writing",
     "rawModelName": "GLM-5",
     "rawProvider": "zhipu",
     "rawHarness": null,
     "reason": "unsupported_or_unknown_effort:thinking on"
+  },
+  {
+    "sourceId": "tonebench",
+    "benchmarkId": "tonebench_writing",
+    "rawModelName": "Muse Wonder",
+    "rawProvider": "meta",
+    "rawHarness": null,
+    "reason": "unsupported_or_unknown_effort:adaptive"
   },
   {
     "sourceId": "tonebench",
@@ -4002,18 +4010,18 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
-    "rawModelName": "GLM-4.7",
-    "rawProvider": "zhipu",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GLM-4.7"
-  },
-  {
-    "sourceId": "tonebench",
-    "benchmarkId": "tonebench_writing",
     "rawModelName": "GLM-4.6",
     "rawProvider": "zhipu",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GLM-4.6"
+  },
+  {
+    "sourceId": "tonebench",
+    "benchmarkId": "tonebench_writing",
+    "rawModelName": "GLM-4.7",
+    "rawProvider": "zhipu",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-4.7"
   },
   {
     "sourceId": "tonebench",
@@ -4050,22 +4058,6 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
-    "rawModelName": "Qwen3 235B Thinking",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3 235B"
-  },
-  {
-    "sourceId": "tonebench",
-    "benchmarkId": "tonebench_writing",
-    "rawModelName": "Qwen3 235B A22B",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3 235B A22B"
-  },
-  {
-    "sourceId": "tonebench",
-    "benchmarkId": "tonebench_writing",
     "rawModelName": "Gemini 2.5 Flash-Lite",
     "rawProvider": "google",
     "rawHarness": null,
@@ -4082,10 +4074,10 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
-    "rawModelName": "Qwen3 Next 80B",
+    "rawModelName": "Qwen3 235B A22B",
     "rawProvider": "alibaba",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3 Next 80B"
+    "reason": "unresolved_allowlisted_model:Qwen3 235B A22B"
   },
   {
     "sourceId": "tonebench",
@@ -4098,10 +4090,10 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
-    "rawModelName": "Qwen3 8B",
-    "rawProvider": "alibaba",
+    "rawModelName": "GPT-4o mini",
+    "rawProvider": "openai",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3 8B"
+    "reason": "unresolved_allowlisted_model:GPT-4o mini"
   },
   {
     "sourceId": "tonebench",
@@ -4114,10 +4106,10 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
-    "rawModelName": "GPT-4o mini",
-    "rawProvider": "openai",
+    "rawModelName": "Qwen3 Next 80B",
+    "rawProvider": "alibaba",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GPT-4o mini"
+    "reason": "unresolved_allowlisted_model:Qwen3 Next 80B"
   },
   {
     "sourceId": "tonebench",
