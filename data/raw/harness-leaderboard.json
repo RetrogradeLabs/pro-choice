@@ -2,24 +2,24 @@
   "health": {
     "sourceId": "harness-leaderboard",
     "label": "Harness Leaderboard (TB 2.1 + DeepSWE)",
-    "status": "ok",
-    "fetchedAt": "2026-12-03T06:37:46.532Z",
+    "status": "degraded",
+    "fetchedAt": "2026-12-04T14:31:19.061Z",
     "lastHealthyAt": "2026-12-03T06:37:46.532Z",
-    "staleDays": 0,
+    "staleDays": 1,
     "rowCount": 102,
     "license": "Apache-2.0",
     "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-    "message": null,
+    "message": "harness board error: Incomplete harness board (0/5 model slices, 0 pooled harnesses); retained 6 cached slices",
     "subFeeds": [
       {
         "benchmarkId": "__harness_leaderboard__",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 102,
-        "rejectedCount": 0,
+        "rejectedCount": 60,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-03T06:37:46.532Z",
-        "message": null
+        "message": "harness board error: Incomplete harness board (0/5 model slices, 0 pooled harnesses)"
       }
     ],
     "pricingHealth": null
