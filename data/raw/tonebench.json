@@ -3,8 +3,8 @@
     "sourceId": "tonebench",
     "label": "ToneBench Script Writing",
     "status": "ok",
-    "fetchedAt": "2026-12-04T14:31:19.061Z",
-    "lastHealthyAt": "2026-12-04T14:31:19.061Z",
+    "fetchedAt": "2026-12-05T15:22:15.372Z",
+    "lastHealthyAt": "2026-12-05T15:22:15.372Z",
     "staleDays": 0,
     "rowCount": 161,
     "license": "Public Research Leaderboard / Attribution Required",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-04T14:31:19.061Z",
+        "lastHealthyAt": "2026-12-05T15:22:15.372Z",
         "message": null
       }
     ],
@@ -49,7 +49,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 130949,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -75,7 +75,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 47356,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -101,7 +101,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 27772,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -127,7 +127,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 227647,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -153,7 +153,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 9992,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -179,7 +179,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 44235,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -205,7 +205,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 358358,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -231,7 +231,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 8760,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -257,7 +257,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 13526,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -283,7 +283,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 33112,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -309,7 +309,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2585,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -335,7 +335,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2467,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -361,7 +361,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 29097,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -387,7 +387,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 4567,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -413,7 +413,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2955,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -439,7 +439,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 24670,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -465,7 +465,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 7233,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -491,7 +491,7 @@
         "measuredInputTokens": 13729,
         "measuredOutputTokens": 16074,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -517,7 +517,7 @@
         "measuredInputTokens": 14220,
         "measuredOutputTokens": 17589,
         "evalDate": "2026-12-01",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -543,7 +543,7 @@
         "measuredInputTokens": 14220,
         "measuredOutputTokens": 17951,
         "evalDate": "2026-12-01",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -569,7 +569,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 9657,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -595,7 +595,7 @@
         "measuredInputTokens": 14186,
         "measuredOutputTokens": 6628,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -621,7 +621,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2870,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -647,7 +647,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 7718,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -673,7 +673,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 7945,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -699,7 +699,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2778,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -725,7 +725,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 11578,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -751,7 +751,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2673,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -777,7 +777,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2939,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -803,7 +803,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2662,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -829,7 +829,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2857,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -855,7 +855,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 242528,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -881,7 +881,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2941,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -907,7 +907,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 16521,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -933,7 +933,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 4685,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -959,7 +959,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 21260,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -985,7 +985,7 @@
         "measuredInputTokens": 13729,
         "measuredOutputTokens": 24556,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1011,7 +1011,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 10275,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1037,7 +1037,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2483,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1063,7 +1063,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 4525,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1089,7 +1089,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 19908,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1115,7 +1115,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 14773,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1141,7 +1141,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 20396,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1167,7 +1167,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 18494,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1193,7 +1193,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 37249,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1219,7 +1219,7 @@
         "measuredInputTokens": 14246,
         "measuredOutputTokens": 23633,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1245,7 +1245,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2598,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1271,7 +1271,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 88101,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1297,7 +1297,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 4034,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1323,7 +1323,7 @@
         "measuredInputTokens": 13897,
         "measuredOutputTokens": 12245,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1349,7 +1349,7 @@
         "measuredInputTokens": 13820,
         "measuredOutputTokens": 25603,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1375,7 +1375,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2576,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1401,7 +1401,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 13375,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1427,7 +1427,7 @@
         "measuredInputTokens": 13897,
         "measuredOutputTokens": 13160,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1453,7 +1453,7 @@
         "measuredInputTokens": 14246,
         "measuredOutputTokens": 4037,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1479,7 +1479,7 @@
         "measuredInputTokens": 13820,
         "measuredOutputTokens": 22164,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1505,7 +1505,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 6524,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1531,7 +1531,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 3953,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1557,7 +1557,7 @@
         "measuredInputTokens": 13740,
         "measuredOutputTokens": 50621,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1583,7 +1583,7 @@
         "measuredInputTokens": 13740,
         "measuredOutputTokens": 26371,
         "evalDate": "2026-12-02",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1609,7 +1609,7 @@
         "measuredInputTokens": 14246,
         "measuredOutputTokens": 7465,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1635,7 +1635,7 @@
         "measuredInputTokens": 13897,
         "measuredOutputTokens": 15749,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1661,7 +1661,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 19561,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1687,7 +1687,7 @@
         "measuredInputTokens": 13820,
         "measuredOutputTokens": 12747,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1713,7 +1713,7 @@
         "measuredInputTokens": 14246,
         "measuredOutputTokens": 5482,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1739,7 +1739,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 37591,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1765,7 +1765,7 @@
         "measuredInputTokens": 63694,
         "measuredOutputTokens": 49166,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1791,7 +1791,7 @@
         "measuredInputTokens": 13730,
         "measuredOutputTokens": 7218,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1817,7 +1817,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 3189,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1843,7 +1843,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 7022,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1869,7 +1869,7 @@
         "measuredInputTokens": 13740,
         "measuredOutputTokens": 35728,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1895,7 +1895,7 @@
         "measuredInputTokens": 14246,
         "measuredOutputTokens": 19612,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1921,7 +1921,7 @@
         "measuredInputTokens": 13886,
         "measuredOutputTokens": 35048,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1947,7 +1947,7 @@
         "measuredInputTokens": 13892,
         "measuredOutputTokens": 26821,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1973,7 +1973,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 115944,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -1999,7 +1999,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 2671,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2025,7 +2025,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 5081,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2051,7 +2051,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 32199,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2077,7 +2077,7 @@
         "measuredInputTokens": 14211,
         "measuredOutputTokens": 29645,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2103,7 +2103,7 @@
         "measuredInputTokens": 13820,
         "measuredOutputTokens": 9200,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2129,7 +2129,7 @@
         "measuredInputTokens": 13556,
         "measuredOutputTokens": 6026,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2155,7 +2155,7 @@
         "measuredInputTokens": 14289,
         "measuredOutputTokens": 22205,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2181,7 +2181,7 @@
         "measuredInputTokens": 13820,
         "measuredOutputTokens": 7817,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2207,7 +2207,7 @@
         "measuredInputTokens": 14246,
         "measuredOutputTokens": 9171,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2233,7 +2233,7 @@
         "measuredInputTokens": 13873,
         "measuredOutputTokens": 42329,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2259,7 +2259,7 @@
         "measuredInputTokens": 13614,
         "measuredOutputTokens": 16402,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2285,7 +2285,7 @@
         "measuredInputTokens": 16964,
         "measuredOutputTokens": 12085,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2311,7 +2311,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 11553,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2337,7 +2337,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 3210,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2363,7 +2363,7 @@
         "measuredInputTokens": 13740,
         "measuredOutputTokens": 2830,
         "evalDate": "2026-12-02",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2389,7 +2389,7 @@
         "measuredInputTokens": 13852,
         "measuredOutputTokens": 63406,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2415,7 +2415,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 12271,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2441,7 +2441,7 @@
         "measuredInputTokens": 16249,
         "measuredOutputTokens": 19291,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2467,7 +2467,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 49379,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2493,7 +2493,7 @@
         "measuredInputTokens": 15274,
         "measuredOutputTokens": 23355,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2519,7 +2519,7 @@
         "measuredInputTokens": 13556,
         "measuredOutputTokens": 4918,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2545,7 +2545,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 7962,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2571,7 +2571,7 @@
         "measuredInputTokens": 13740,
         "measuredOutputTokens": 28242,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2597,7 +2597,7 @@
         "measuredInputTokens": 13556,
         "measuredOutputTokens": 4131,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2623,7 +2623,7 @@
         "measuredInputTokens": 15274,
         "measuredOutputTokens": 11576,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2649,7 +2649,7 @@
         "measuredInputTokens": 14895,
         "measuredOutputTokens": 53155,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2675,7 +2675,7 @@
         "measuredInputTokens": 14246,
         "measuredOutputTokens": 3365,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2701,7 +2701,7 @@
         "measuredInputTokens": 13556,
         "measuredOutputTokens": 4838,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2727,7 +2727,7 @@
         "measuredInputTokens": 14895,
         "measuredOutputTokens": 6725,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2753,7 +2753,7 @@
         "measuredInputTokens": 13556,
         "measuredOutputTokens": 7969,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2779,7 +2779,7 @@
         "measuredInputTokens": 13740,
         "measuredOutputTokens": 11009,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2805,7 +2805,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 4835,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2831,7 +2831,7 @@
         "measuredInputTokens": 14246,
         "measuredOutputTokens": 3497,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2857,7 +2857,7 @@
         "measuredInputTokens": 14147,
         "measuredOutputTokens": 2805,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2883,7 +2883,7 @@
         "measuredInputTokens": 14895,
         "measuredOutputTokens": 29501,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2909,7 +2909,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 3248,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2935,7 +2935,7 @@
         "measuredInputTokens": 14173,
         "measuredOutputTokens": 9364,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2961,7 +2961,7 @@
         "measuredInputTokens": 13794,
         "measuredOutputTokens": 16510,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -2987,7 +2987,7 @@
         "measuredInputTokens": 14211,
         "measuredOutputTokens": 32578,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3013,7 +3013,7 @@
         "measuredInputTokens": 13795,
         "measuredOutputTokens": 2852,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3039,7 +3039,7 @@
         "measuredInputTokens": 13556,
         "measuredOutputTokens": 3257,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3065,7 +3065,7 @@
         "measuredInputTokens": 13733,
         "measuredOutputTokens": 16019,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3091,7 +3091,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 5006,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3117,7 +3117,7 @@
         "measuredInputTokens": 13733,
         "measuredOutputTokens": 18586,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3143,7 +3143,7 @@
         "measuredInputTokens": 13590,
         "measuredOutputTokens": 30850,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3169,7 +3169,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 10558,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3195,7 +3195,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 6636,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3221,7 +3221,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 22418,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3247,7 +3247,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 9940,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3273,7 +3273,7 @@
         "measuredInputTokens": 13642,
         "measuredOutputTokens": 23904,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3299,7 +3299,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 19434,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3325,7 +3325,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 12946,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3351,7 +3351,7 @@
         "measuredInputTokens": 13873,
         "measuredOutputTokens": 19800,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3377,7 +3377,7 @@
         "measuredInputTokens": 13794,
         "measuredOutputTokens": 7252,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3403,7 +3403,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 9965,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3429,7 +3429,7 @@
         "measuredInputTokens": 13589,
         "measuredOutputTokens": 4165,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3455,7 +3455,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 12879,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3481,7 +3481,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 7042,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3507,7 +3507,7 @@
         "measuredInputTokens": 13597,
         "measuredOutputTokens": 6083,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3533,7 +3533,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 6688,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3559,7 +3559,7 @@
         "measuredInputTokens": 13539,
         "measuredOutputTokens": 3443,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3585,7 +3585,7 @@
         "measuredInputTokens": 13539,
         "measuredOutputTokens": 6756,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3611,7 +3611,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 4856,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3637,7 +3637,7 @@
         "measuredInputTokens": 13545,
         "measuredOutputTokens": 1900,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3663,7 +3663,7 @@
         "measuredInputTokens": 13579,
         "measuredOutputTokens": 13136,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3689,7 +3689,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 1978,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3715,7 +3715,7 @@
         "measuredInputTokens": 14084,
         "measuredOutputTokens": 1615,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3741,7 +3741,7 @@
         "measuredInputTokens": 14083,
         "measuredOutputTokens": 2708,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3767,7 +3767,7 @@
         "measuredInputTokens": 14084,
         "measuredOutputTokens": 26174,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3793,7 +3793,7 @@
         "measuredInputTokens": 14072,
         "measuredOutputTokens": 1886,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3819,7 +3819,7 @@
         "measuredInputTokens": 14083,
         "measuredOutputTokens": 4229,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3845,7 +3845,7 @@
         "measuredInputTokens": 14083,
         "measuredOutputTokens": 4177,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3871,7 +3871,7 @@
         "measuredInputTokens": 14266,
         "measuredOutputTokens": 2381,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3897,7 +3897,7 @@
         "measuredInputTokens": 13734,
         "measuredOutputTokens": 3987,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3923,7 +3923,7 @@
         "measuredInputTokens": 13899,
         "measuredOutputTokens": 2804,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3949,7 +3949,7 @@
         "measuredInputTokens": 13273,
         "measuredOutputTokens": 14063,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -3975,7 +3975,7 @@
         "measuredInputTokens": 13652,
         "measuredOutputTokens": 12887,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -4001,7 +4001,7 @@
         "measuredInputTokens": 14263,
         "measuredOutputTokens": 1239,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -4027,7 +4027,7 @@
         "measuredInputTokens": 13652,
         "measuredOutputTokens": 2760,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -4053,7 +4053,7 @@
         "measuredInputTokens": 14263,
         "measuredOutputTokens": 1882,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -4079,7 +4079,7 @@
         "measuredInputTokens": 14173,
         "measuredOutputTokens": 5353,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -4105,7 +4105,7 @@
         "measuredInputTokens": 13590,
         "measuredOutputTokens": 1348,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -4131,7 +4131,7 @@
         "measuredInputTokens": 13590,
         "measuredOutputTokens": 1119,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -4157,7 +4157,7 @@
         "measuredInputTokens": 13899,
         "measuredOutputTokens": 2203,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -4183,7 +4183,7 @@
         "measuredInputTokens": 13545,
         "measuredOutputTokens": 781,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       },
       {
@@ -4209,7 +4209,7 @@
         "measuredInputTokens": 14274,
         "measuredOutputTokens": 1654,
         "evalDate": "2026-11-28",
-        "publishedDate": "2026-12-03",
+        "publishedDate": "2026-12-04",
         "sourceUrl": "https://benchmark.towardsai.com"
       }
     ],
