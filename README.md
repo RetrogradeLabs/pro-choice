@@ -19,13 +19,13 @@ Open-source LLM leaderboard and coding agent harness benchmark by [Retrograde La
 
 ## Live composite indices
 
-Snapshot `7e5b742b772cbf08`, updated `2026-12-05` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
+Snapshot `c6b77bb37bfd8860`, updated `2026-12-06` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
 
 | Composite index | Active benchmarks | Budget | Best value | Top score |
 | :--- | :---: | :--- | :--- | :--- |
 | [Coding](https://prochoice.industries/coding) | 6 | GPT-6 Luna at 22.1, \$0.0051 | GPT-6.1 Terra at 57.3, \$0.17 | Claude Fable 5.2 at 90.0, \$26.5 |
 | [Writing](https://prochoice.industries/writing) | 2 | GPT-6 Luna at 46.5, \$0.0030 | Claude Opus 5.5 at 73.4, \$0.12 | Claude Fable 5.2 at 75.4, \$0.24 |
-| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 49.0, \$0.0051 | GPT-6.2 Sol at 79.3, \$0.17 | Claude Fable 5.2 at 85.5, \$3.33 |
+| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 49.0, \$0.0051 | GPT-6.2 Sol at 79.0, \$0.17 | Claude Fable 5.2 at 85.5, \$3.32 |
 | [Research](https://prochoice.industries/research) | 27 | Muse Ember at 53.6, \$0.14 | N/A | Gemini 4 Neon at 77.1, \$3.74 |
 | [Cyber](https://prochoice.industries/cyber) | 3 | GPT-6.1 Terra at 56.4, \$0.44 | GPT-6.2 Sol at 68.6, \$0.80 | Claude Fable 5.2 at 78.4, \$7.93 |
 | [Harnesses](https://prochoice.industries/harnesses) | 1 (+3 controlled) | Mistral Vibe at 34.9%, \$0.32 | OpenClaw at 39.6%, \$0.35 | OpenCode at 47.8%, \$0.49 |

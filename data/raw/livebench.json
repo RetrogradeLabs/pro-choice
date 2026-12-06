@@ -3,8 +3,8 @@
     "sourceId": "livebench",
     "label": "LiveBench 2.0 Contamination-Free Suite",
     "status": "ok",
-    "fetchedAt": "2026-12-05T15:22:15.372Z",
-    "lastHealthyAt": "2026-12-05T15:22:15.372Z",
+    "fetchedAt": "2026-12-06T15:25:32.228Z",
+    "lastHealthyAt": "2026-12-06T15:25:32.228Z",
     "staleDays": 0,
     "rowCount": 44,
     "license": "Apache-2.0",
@@ -18,7 +18,7 @@
         "rejectedCount": 1,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-05T15:22:15.372Z",
+        "lastHealthyAt": "2026-12-06T15:25:32.228Z",
         "message": null
       }
     ],
