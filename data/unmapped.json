@@ -66,6 +66,14 @@
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "critpt_v2_hard",
+    "rawModelName": "GLM-5.4 (Low)",
+    "rawProvider": "Z AI",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-5.4"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "critpt_v2_hard",
     "rawModelName": "Gemma 4 E4B (Reasoning)",
     "rawProvider": "Google",
     "rawHarness": null,
@@ -82,7 +90,23 @@
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "critpt_v2_hard",
+    "rawModelName": "GLM-5.4 (High)",
+    "rawProvider": "Z AI",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-5.4"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "critpt_v2_hard",
     "rawModelName": "GLM-5.4 (Max)",
+    "rawProvider": "Z AI",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-5.4"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "frontiercode_2_0",
+    "rawModelName": "GLM-5.4 (Low)",
     "rawProvider": "Z AI",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GLM-5.4"
@@ -102,6 +126,14 @@
     "rawProvider": "Alibaba",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "frontiercode_2_0",
+    "rawModelName": "GLM-5.4 (High)",
+    "rawProvider": "Z AI",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-5.4"
   },
   {
     "sourceId": "artificial-analysis",
@@ -2490,18 +2522,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_3d",
-    "rawModelName": "claude-sonnet-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-sonnet-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_3d",
     "rawModelName": "claude-opus-4",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-opus-4"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_3d",
+    "rawModelName": "claude-sonnet-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-sonnet-4"
   },
   {
     "sourceId": "designarena",
@@ -2546,18 +2578,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_3d",
-    "rawModelName": "glm-4.5-air",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:glm-4.5-air"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_3d",
     "rawModelName": "qwen3.5-plus-02-15",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:qwen3.5-plus-02-15"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_3d",
+    "rawModelName": "glm-4.5-air",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:glm-4.5-air"
   },
   {
     "sourceId": "designarena",
@@ -2786,18 +2818,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_dataviz",
-    "rawModelName": "glm-4.6",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:glm-4.6"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_dataviz",
     "rawModelName": "claude-opus-4-1-20250805",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-opus-4-1"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_dataviz",
+    "rawModelName": "glm-4.6",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:glm-4.6"
   },
   {
     "sourceId": "designarena",
@@ -2886,6 +2918,14 @@
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:grok-3"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_gamedev",
+    "rawModelName": "glm-5.4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:glm-5.4"
   },
   {
     "sourceId": "designarena",
@@ -3450,14 +3490,6 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "deepseek-v3p2-exp",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:deepseek-v3p2-exp"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_svg",
     "rawModelName": "deepseek-v3p2",
     "rawProvider": null,
     "rawHarness": null,
@@ -3466,10 +3498,10 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "grok-4",
+    "rawModelName": "deepseek-v3p2-exp",
     "rawProvider": null,
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:grok-4"
+    "reason": "unresolved_allowlisted_model:deepseek-v3p2-exp"
   },
   {
     "sourceId": "designarena",
@@ -3478,6 +3510,14 @@
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:gemini-2.5-flash-preview-09-2025"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_svg",
+    "rawModelName": "grok-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:grok-4"
   },
   {
     "sourceId": "designarena",
@@ -3562,6 +3602,14 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
+    "rawModelName": "glm-5.4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:glm-5.4"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
     "rawModelName": "glm-5-turbo",
     "rawProvider": null,
     "rawHarness": null,
@@ -3606,6 +3654,14 @@
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:glm-4.7"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "qwen4-35b-a3b",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:qwen4-35b-a3b"
   },
   {
     "sourceId": "designarena",

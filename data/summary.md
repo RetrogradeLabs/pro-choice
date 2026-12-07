@@ -1,13 +1,13 @@
 # ProChoice Daily Ingestion Summary
 
-- Generated at: 2026-12-06T15:25:32.228Z
-- Snapshot hash: `c6b77bb37bfd8860`
-- Unmapped allowlisted records: 543
+- Generated at: 2026-12-07T18:48:26.658Z
+- Snapshot hash: `5c0abc552d5263e7`
+- Unmapped allowlisted records: 550
 
 ## Mandatory Source Health
 | Source | Status | Rows | Stale Days | Note |
 | :--- | :--- | ---: | ---: | :--- |
-| Artificial Analysis Frontier Suite | OK | 403 | 0 | OK |
+| Artificial Analysis Frontier Suite | OK | 407 | 0 | OK |
 | Aikido Arena Real-World CVE Detection | OK | 14 | 0 | OK |
 | ARC Prize (ARC-AGI-3 Semi-Private) | OK | 89 | 0 | OK |
 | Collinear CWE-bench v2 (150 Held-Out Private Tasks) | OK | 22 | 0 | OK |
@@ -15,10 +15,10 @@
 | Epoch AI Benchmark Hub (2 Frontier Benchmarks) | OK | 187 | 0 | OK |
 | FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | OK | 130 | 0 | OK |
 | LMArena Style-Controlled & Agent Parquet Leaderboards | OK | 897 | 0 | OK |
-| Harness Leaderboard (TB 2.1 + DeepSWE) | DEGRADED | 102 | 3 | harness board error: Incomplete harness board (0/6 model slices, 0 pooled harnesses); retained 6 cached slices |
+| Harness Leaderboard (TB 2.1 + DeepSWE) | DEGRADED | 102 | 4 | harness board error: Incomplete harness board (0/6 model slices, 0 pooled harnesses); retained 6 cached slices |
 | LiveBench 2.0 Contamination-Free Suite | OK | 44 | 0 | OK |
 | Vals AI Frontier Suite (8 Benchmarks) | OK | 452 | 0 | OK |
-| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 921 | 0 | designarena_3d: Upstream btStdErr null on 174 rows; conservatively down-weighted by reliability model; designarena_dataviz: Upstream btStdErr null on 107 rows; conservatively down-weighted by reliability model; designarena_gamedev: Upstream btStdErr null on 182 rows; conservatively down-weighted by reliability model; designarena_mobileapps: Upstream btStdErr null on 57 rows; conservatively down-weighted by reliability model; designarena_slides: Upstream btStdErr null on 39 rows; conservatively down-weighted by reliability model; designarena_svg: Upstream btStdErr null on 148 rows; conservatively down-weighted by reliability model; designarena_website: Upstream btStdErr null on 214 rows; conservatively down-weighted by reliability model |
+| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 924 | 0 | designarena_3d: Upstream btStdErr null on 174 rows; conservatively down-weighted by reliability model; designarena_dataviz: Upstream btStdErr null on 107 rows; conservatively down-weighted by reliability model; designarena_gamedev: Upstream btStdErr null on 183 rows; conservatively down-weighted by reliability model; designarena_mobileapps: Upstream btStdErr null on 57 rows; conservatively down-weighted by reliability model; designarena_slides: Upstream btStdErr null on 39 rows; conservatively down-weighted by reliability model; designarena_svg: Upstream btStdErr null on 148 rows; conservatively down-weighted by reliability model; designarena_website: Upstream btStdErr null on 216 rows; conservatively down-weighted by reliability model |
 | Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 413 | 0 | OK |
 | ToneBench Script Writing | OK | 161 | 0 | OK |
 | First-Party API Pricing (LiteLLM Verified SKUs) | OK | 71 | 0 | OK |
@@ -58,9 +58,9 @@
 | lmarena_creative_writing | writing | ACTIVE | 9 | 0.00 | 69% | N/A | HEALTHY |
 | tonebench_writing | writing | ACTIVE | 9 | 0.07 | 19% | N/A | WARNING |
 | lmarena_webdev | design_code | ACTIVE | 9 | 0.00 | 94% | 0.97 | HEALTHY |
-| designarena_website | design_code | ACTIVE | 9 | N/A | N/A | 0.96 | WARNING |
+| designarena_website | design_code | ACTIVE | 9 | N/A | N/A | 0.97 | WARNING |
 | designarena_svg | design_code | ACTIVE | 9 | N/A | N/A | 0.95 | WARNING |
-| designarena_3d | design_code | ACTIVE | 9 | N/A | N/A | 0.96 | WARNING |
+| designarena_3d | design_code | ACTIVE | 9 | N/A | N/A | 0.95 | WARNING |
 | designarena_gamedev | design_code | ACTIVE | 9 | N/A | N/A | 0.96 | WARNING |
 | designarena_dataviz | design_code | ACTIVE | 9 | N/A | N/A | 0.97 | WARNING |
 | designarena_mobileapps | design_code | ACTIVE | 8 | N/A | N/A | 0.97 | WARNING |
