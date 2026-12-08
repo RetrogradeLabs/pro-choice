@@ -1,13 +1,13 @@
 # ProChoice Daily Ingestion Summary
 
-- Generated at: 2026-12-07T18:48:26.658Z
-- Snapshot hash: `5c0abc552d5263e7`
-- Unmapped allowlisted records: 550
+- Generated at: 2026-12-08T17:52:55.061Z
+- Snapshot hash: `f7656093e626ea66`
+- Unmapped allowlisted records: 560
 
 ## Mandatory Source Health
 | Source | Status | Rows | Stale Days | Note |
 | :--- | :--- | ---: | ---: | :--- |
-| Artificial Analysis Frontier Suite | OK | 407 | 0 | OK |
+| Artificial Analysis Frontier Suite | OK | 405 | 0 | OK |
 | Aikido Arena Real-World CVE Detection | OK | 14 | 0 | OK |
 | ARC Prize (ARC-AGI-3 Semi-Private) | OK | 89 | 0 | OK |
 | Collinear CWE-bench v2 (150 Held-Out Private Tasks) | OK | 22 | 0 | OK |
@@ -15,26 +15,26 @@
 | Epoch AI Benchmark Hub (2 Frontier Benchmarks) | OK | 187 | 0 | OK |
 | FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | OK | 130 | 0 | OK |
 | LMArena Style-Controlled & Agent Parquet Leaderboards | OK | 897 | 0 | OK |
-| Harness Leaderboard (TB 2.1 + DeepSWE) | DEGRADED | 102 | 4 | harness board error: Incomplete harness board (0/6 model slices, 0 pooled harnesses); retained 6 cached slices |
+| Harness Leaderboard (TB 2.1 + DeepSWE) | DEGRADED | 102 | 5 | harness board error: Incomplete harness board (0/6 model slices, 0 pooled harnesses); retained 6 cached slices |
 | LiveBench 2.0 Contamination-Free Suite | OK | 44 | 0 | OK |
-| Vals AI Frontier Suite (8 Benchmarks) | OK | 452 | 0 | OK |
-| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 924 | 0 | designarena_3d: Upstream btStdErr null on 174 rows; conservatively down-weighted by reliability model; designarena_dataviz: Upstream btStdErr null on 107 rows; conservatively down-weighted by reliability model; designarena_gamedev: Upstream btStdErr null on 183 rows; conservatively down-weighted by reliability model; designarena_mobileapps: Upstream btStdErr null on 57 rows; conservatively down-weighted by reliability model; designarena_slides: Upstream btStdErr null on 39 rows; conservatively down-weighted by reliability model; designarena_svg: Upstream btStdErr null on 148 rows; conservatively down-weighted by reliability model; designarena_website: Upstream btStdErr null on 216 rows; conservatively down-weighted by reliability model |
-| Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 413 | 0 | OK |
+| Vals AI Frontier Suite (8 Benchmarks) | OK | 454 | 0 | OK |
+| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 926 | 0 | designarena_3d: Upstream btStdErr null on 176 rows; conservatively down-weighted by reliability model; designarena_dataviz: Upstream btStdErr null on 107 rows; conservatively down-weighted by reliability model; designarena_gamedev: Upstream btStdErr null on 183 rows; conservatively down-weighted by reliability model; designarena_mobileapps: Upstream btStdErr null on 57 rows; conservatively down-weighted by reliability model; designarena_slides: Upstream btStdErr null on 39 rows; conservatively down-weighted by reliability model; designarena_svg: Upstream btStdErr null on 148 rows; conservatively down-weighted by reliability model; designarena_website: Upstream btStdErr null on 216 rows; conservatively down-weighted by reliability model |
+| Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 421 | 0 | OK |
 | ToneBench Script Writing | OK | 161 | 0 | OK |
 | First-Party API Pricing (LiteLLM Verified SKUs) | OK | 71 | 0 | OK |
 
 ## Domain Coverage
 | Domain | Epoch | Eligible | Provisional | Frontier Curves |
 | :--- | :--- | ---: | ---: | ---: |
-| Coding | coding-v3.0.0 | 60 | 69 | 9 |
+| Coding | coding-v3.0.0 | 59 | 69 | 9 |
 | Writing | writing-v5.0.0 | 39 | 132 | 8 |
 | Design | design-code-v4.0.0 | 68 | 64 | 9 |
-| Research | research-v4.0.0 | 49 | 191 | 9 |
+| Research | research-v4.0.0 | 49 | 190 | 9 |
 | Cyber | cyber-v3.0.0 | 28 | 5 | 9 |
 | Harnesses | harnesses-v3.0.0 | 39 | 1 | 20 |
 
 ## Longitudinal Epoch Linking
-- coding-v3.0.0/standardized vs coding-v2.0.0.json: Verified Mean-Sigma link (n=64, labs=9, r=0.969)
+- coding-v3.0.0/standardized vs coding-v2.0.0.json: Verified Mean-Sigma link (n=63, labs=9, r=0.969)
 - writing-v5.0.0/native vs writing-v4.0.0.json: Verified Mean-Sigma link (n=40, labs=8, r=0.995)
 - design-code-v4.0.0/native vs design-code-v3.0.0.json: Verified Mean-Sigma link (n=70, labs=9, r=0.996)
 - research-v4.0.0/native vs research-v3.0.0.json: Verified Mean-Sigma link (n=54, labs=9, r=0.965)
@@ -51,7 +51,7 @@
 | frontiercode_2_0 | coding | ACTIVE | 9 | 0.36 | 53% | 0.92 | HEALTHY |
 | epoch_cursorbench | coding | ACTIVE | 5 | N/A | N/A | 0.99 | WARNING |
 | lmarena_agent | coding | ACTIVE | 9 | 0.00 | 81% | 0.95 | HEALTHY |
-| surge_sudo_l7 | coding | ACTIVE | 8 | 0.08 | 50% | 0.98 | HEALTHY |
+| surge_sudo_l7 | coding | ACTIVE | 8 | 0.08 | 50% | 0.97 | HEALTHY |
 | vals_code_migration | coding | ACTIVE | 9 | 0.00 | 83% | 0.96 | HEALTHY |
 | livebench_long_agentic | coding | ACTIVE | 9 | 0.25 | 42% | 0.98 | WARNING |
 | aa_agent_frontiercode | harnesses | ACTIVE | 8 | 0.21 | 54% | N/A | HEALTHY |
@@ -65,24 +65,24 @@
 | designarena_dataviz | design_code | ACTIVE | 9 | N/A | N/A | 0.97 | WARNING |
 | designarena_mobileapps | design_code | ACTIVE | 8 | N/A | N/A | 0.97 | WARNING |
 | designarena_slides | design_code | ACTIVE | 8 | N/A | N/A | 0.98 | WARNING |
-| mlcr_aa | research | ACTIVE | 9 | 0.74 | 33% | 0.98 | WARNING |
+| mlcr_aa | research | ACTIVE | 9 | 0.74 | 33% | 0.99 | WARNING |
 | critpt_v2_hard | research | ACTIVE | 9 | 0.34 | 50% | 0.99 | HEALTHY |
 | aa_analyst_agent | research | ACTIVE | 8 | 0.61 | 54% | 1.00 | WARNING |
 | aa_mka | research | ACTIVE | 8 | 0.63 | 43% | 1.00 | WARNING |
 | aa_briefcase | research | ACTIVE | 8 | 0.00 | 89% | 0.99 | HEALTHY |
 | aa_harvey_lab | research | ACTIVE | 7 | 0.42 | 48% | 0.99 | WARNING |
-| lmarena_factuality | research | ACTIVE | 9 | 0.00 | 83% | 0.91 | HEALTHY |
+| lmarena_factuality | research | ACTIVE | 9 | 0.00 | 83% | 0.92 | HEALTHY |
 | vals_legal_research | research | ACTIVE | 9 | 0.08 | 11% | 0.98 | WARNING |
-| vals_finance_agent | research | ACTIVE | 9 | 0.13 | 28% | 0.99 | WARNING |
-| vals_emb | research | ACTIVE | 9 | 0.06 | 17% | 0.99 | WARNING |
+| vals_finance_agent | research | ACTIVE | 9 | 0.13 | 28% | 1.00 | WARNING |
+| vals_emb | research | ACTIVE | 9 | 0.06 | 17% | 1.00 | WARNING |
 | vals_tax_agent | research | ACTIVE | 9 | 0.04 | 39% | 0.93 | WARNING |
 | vals_mystery_mechanism | research | ACTIVE | 9 | 0.00 | 64% | 0.98 | HEALTHY |
 | vals_medcode | research | ACTIVE | 9 | 0.00 | 72% | 0.96 | HEALTHY |
 | surge_gdp_xlsx | research | ACTIVE | 9 | 0.43 | 25% | 0.99 | WARNING |
 | surge_dayjob_finance | research | ACTIVE | 9 | 0.32 | 61% | 0.98 | HEALTHY |
 | surge_dayjob_law | research | ACTIVE | 8 | 0.41 | 54% | 1.00 | HEALTHY |
-| surge_dayjob_healthcare | research | ACTIVE | 9 | 0.51 | 61% | 0.98 | WARNING |
-| surge_corecraft | research | ACTIVE | 9 | N/A | N/A | 0.98 | WARNING |
+| surge_dayjob_healthcare | research | ACTIVE | 9 | 0.51 | 61% | 0.99 | WARNING |
+| surge_corecraft | research | ACTIVE | 9 | N/A | N/A | 0.99 | WARNING |
 | surge_riemann | research | ACTIVE | 9 | 0.49 | 44% | 0.99 | WARNING |
 | epoch_frontiermath_t13 | research | ACTIVE | 9 | 0.00 | 72% | 0.92 | HEALTHY |
 | arc_agi_3 | research | ACTIVE | 6 | 0.00 | 60% | 0.99 | HEALTHY |

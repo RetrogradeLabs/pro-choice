@@ -3,10 +3,10 @@
     "sourceId": "vals",
     "label": "Vals AI Frontier Suite (8 Benchmarks)",
     "status": "ok",
-    "fetchedAt": "2026-12-07T18:48:26.658Z",
-    "lastHealthyAt": "2026-12-07T18:48:26.658Z",
+    "fetchedAt": "2026-12-08T17:52:55.061Z",
+    "lastHealthyAt": "2026-12-08T17:52:55.061Z",
     "staleDays": 0,
-    "rowCount": 452,
+    "rowCount": 454,
     "license": "Public Benchmarks / Attribution Required",
     "sourceUrl": "https://www.vals.ai/benchmarks",
     "message": null,
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-07T18:48:26.658Z",
+        "lastHealthyAt": "2026-12-08T17:52:55.061Z",
         "message": null
       },
       {
@@ -28,67 +28,67 @@
         "rejectedCount": 1,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-07T18:48:26.658Z",
+        "lastHealthyAt": "2026-12-08T17:52:55.061Z",
         "message": null
       },
       {
         "benchmarkId": "vals_emb",
         "status": "ok",
         "rowCount": 47,
-        "rejectedCount": 2,
+        "rejectedCount": 3,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-07T18:48:26.658Z",
+        "lastHealthyAt": "2026-12-08T17:52:55.061Z",
         "message": null
       },
       {
         "benchmarkId": "vals_finance_agent",
         "status": "ok",
         "rowCount": 43,
-        "rejectedCount": 2,
+        "rejectedCount": 3,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-07T18:48:26.658Z",
+        "lastHealthyAt": "2026-12-08T17:52:55.061Z",
         "message": null
       },
       {
         "benchmarkId": "vals_legal_research",
         "status": "ok",
         "rowCount": 90,
-        "rejectedCount": 6,
+        "rejectedCount": 7,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-07T18:48:26.658Z",
+        "lastHealthyAt": "2026-12-08T17:52:55.061Z",
         "message": null
       },
       {
         "benchmarkId": "vals_medcode",
         "status": "ok",
-        "rowCount": 103,
+        "rowCount": 104,
         "rejectedCount": 6,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-07T18:48:26.658Z",
+        "lastHealthyAt": "2026-12-08T17:52:55.061Z",
         "message": null
       },
       {
         "benchmarkId": "vals_mystery_mechanism",
         "status": "ok",
-        "rowCount": 33,
+        "rowCount": 34,
         "rejectedCount": 2,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-07T18:48:26.658Z",
+        "lastHealthyAt": "2026-12-08T17:52:55.061Z",
         "message": null
       },
       {
         "benchmarkId": "vals_tax_agent",
         "status": "ok",
         "rowCount": 85,
-        "rejectedCount": 4,
+        "rejectedCount": 5,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-07T18:48:26.658Z",
+        "lastHealthyAt": "2026-12-08T17:52:55.061Z",
         "message": null
       }
     ],
@@ -119,7 +119,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -145,7 +145,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -171,7 +171,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -197,7 +197,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -223,7 +223,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -249,7 +249,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -275,7 +275,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -301,7 +301,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -327,7 +327,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -353,7 +353,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -380,7 +380,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -407,7 +407,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -433,7 +433,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -459,7 +459,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -485,7 +485,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -511,7 +511,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -537,7 +537,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -563,7 +563,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -589,7 +589,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -615,7 +615,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -641,7 +641,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -667,7 +667,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -693,7 +693,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-10",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/a2j"
       },
       {
@@ -1448,7 +1448,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1474,7 +1474,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1500,7 +1500,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1526,7 +1526,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1552,7 +1552,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1578,7 +1578,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1604,7 +1604,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1630,7 +1630,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1656,7 +1656,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1682,7 +1682,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1708,7 +1708,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1734,7 +1734,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1760,7 +1760,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1786,7 +1786,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1812,7 +1812,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1838,7 +1838,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1864,7 +1864,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1890,7 +1890,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1916,7 +1916,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1942,7 +1942,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1968,7 +1968,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -1994,7 +1994,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2020,7 +2020,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2046,7 +2046,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2072,7 +2072,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2098,7 +2098,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2124,7 +2124,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2150,7 +2150,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2176,7 +2176,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2202,7 +2202,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2228,7 +2228,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2254,7 +2254,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2280,7 +2280,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2306,7 +2306,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2332,7 +2332,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2358,7 +2358,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2384,7 +2384,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2410,7 +2410,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2436,7 +2436,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2462,7 +2462,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2488,7 +2488,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2514,7 +2514,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2540,7 +2540,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2566,7 +2566,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2592,7 +2592,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2618,7 +2618,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2644,7 +2644,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1"
       },
       {
@@ -2670,7 +2670,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2696,7 +2696,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2722,7 +2722,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2748,7 +2748,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2774,7 +2774,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2800,7 +2800,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2826,7 +2826,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2852,7 +2852,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2878,7 +2878,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2904,7 +2904,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2930,7 +2930,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2956,7 +2956,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -2982,7 +2982,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3008,7 +3008,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3034,7 +3034,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3060,7 +3060,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3086,7 +3086,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3112,7 +3112,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3138,7 +3138,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3164,7 +3164,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3190,7 +3190,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3216,7 +3216,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3242,7 +3242,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3268,7 +3268,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3294,7 +3294,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3320,7 +3320,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3346,7 +3346,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3372,7 +3372,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3398,7 +3398,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3424,7 +3424,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3450,7 +3450,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3476,7 +3476,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3502,7 +3502,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3528,7 +3528,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3554,7 +3554,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3580,7 +3580,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3606,7 +3606,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3632,7 +3632,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3658,7 +3658,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3684,7 +3684,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3710,7 +3710,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3736,7 +3736,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3762,7 +3762,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1"
       },
       {
@@ -3788,7 +3788,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -3815,7 +3815,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -3841,7 +3841,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -3867,7 +3867,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -3893,7 +3893,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -3919,7 +3919,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -3945,7 +3945,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -3971,7 +3971,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -3997,7 +3997,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4023,7 +4023,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4049,7 +4049,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4075,7 +4075,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4101,7 +4101,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4127,7 +4127,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4153,7 +4153,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4179,7 +4179,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4205,7 +4205,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4231,7 +4231,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4257,7 +4257,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4283,7 +4283,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4309,7 +4309,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4335,7 +4335,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4361,7 +4361,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4387,7 +4387,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4413,7 +4413,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4439,7 +4439,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4465,7 +4465,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4491,7 +4491,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4517,7 +4517,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4543,7 +4543,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4569,7 +4569,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4596,7 +4596,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4622,7 +4622,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4648,7 +4648,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4674,7 +4674,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4700,7 +4700,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4726,7 +4726,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4752,7 +4752,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4778,7 +4778,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4804,7 +4804,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4830,7 +4830,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4856,7 +4856,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4882,7 +4882,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4908,7 +4908,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4934,7 +4934,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4960,7 +4960,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4986,7 +4986,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5012,7 +5012,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5038,7 +5038,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5064,7 +5064,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5090,7 +5090,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5116,7 +5116,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5142,7 +5142,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5168,7 +5168,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5194,7 +5194,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5220,7 +5220,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5246,7 +5246,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5272,7 +5272,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5298,7 +5298,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5325,7 +5325,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5351,7 +5351,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5377,7 +5377,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5403,7 +5403,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5429,7 +5429,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5455,7 +5455,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5481,7 +5481,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5507,7 +5507,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5533,7 +5533,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5559,7 +5559,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5585,7 +5585,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5612,7 +5612,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5638,7 +5638,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5664,7 +5664,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5690,7 +5690,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5716,7 +5716,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5742,7 +5742,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5768,7 +5768,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5794,7 +5794,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5820,7 +5820,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5846,7 +5846,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5872,7 +5872,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5898,7 +5898,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5924,7 +5924,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5950,7 +5950,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5976,7 +5976,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6002,7 +6002,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6028,7 +6028,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6054,7 +6054,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6080,7 +6080,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6106,7 +6106,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6132,7 +6132,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6158,7 +6158,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6184,7 +6184,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6210,7 +6210,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6236,7 +6236,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6262,7 +6262,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6288,7 +6288,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6314,7 +6314,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6340,7 +6340,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6366,7 +6366,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6392,7 +6392,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6418,7 +6418,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6444,7 +6444,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6470,7 +6470,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6496,7 +6496,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6522,7 +6522,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6548,7 +6548,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6574,7 +6574,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6601,7 +6601,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6627,7 +6627,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6653,7 +6653,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6679,7 +6679,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6705,7 +6705,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6731,7 +6731,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6757,7 +6757,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6783,7 +6783,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6809,7 +6809,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6835,7 +6835,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6861,7 +6861,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6887,7 +6887,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6913,7 +6913,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6939,7 +6939,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6965,7 +6965,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -6991,7 +6991,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7017,7 +7017,33 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
+        "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
+      },
+      {
+        "sourceId": "vals",
+        "sourceRowId": "vals:medcode:minimax/MiniMax-M4",
+        "benchmarkId": "vals_medcode",
+        "benchmarkVersion": "1",
+        "domainId": "research",
+        "rawModelName": "minimax/MiniMax-M4",
+        "rawProvider": "minimax",
+        "rawEffort": "max",
+        "rawHarness": null,
+        "observedHarness": "Direct API",
+        "harnessRegime": "native",
+        "rawScore": 46.7,
+        "seRaw": 2.181,
+        "ciHalfWidth": 4.2748,
+        "ciLower": null,
+        "ciUpper": null,
+        "battleCount": null,
+        "measuredCostUsd": 0.05309,
+        "suiteCostUsd": null,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7043,7 +7069,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7069,7 +7095,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7095,7 +7121,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7121,7 +7147,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7147,7 +7173,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7173,7 +7199,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7199,7 +7225,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7225,7 +7251,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7251,7 +7277,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7277,7 +7303,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7303,7 +7329,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7329,7 +7355,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7355,7 +7381,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7381,7 +7407,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7407,7 +7433,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7433,7 +7459,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7459,7 +7485,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7485,7 +7511,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7511,7 +7537,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7537,7 +7563,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7563,7 +7589,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7589,7 +7615,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7615,7 +7641,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7641,7 +7667,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7667,7 +7693,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7693,7 +7719,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7719,7 +7745,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7745,7 +7771,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7771,7 +7797,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7797,7 +7823,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7823,7 +7849,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7849,7 +7875,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7875,7 +7901,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7901,7 +7927,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7927,7 +7953,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7953,7 +7979,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -7979,7 +8005,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8005,7 +8031,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8031,7 +8057,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8057,7 +8083,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8083,7 +8109,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8109,7 +8135,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8135,7 +8161,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8161,7 +8187,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8187,7 +8213,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8213,7 +8239,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8239,7 +8265,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8265,7 +8291,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8291,7 +8317,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8317,7 +8343,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8343,7 +8369,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8369,7 +8395,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8395,7 +8421,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8421,7 +8447,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8447,7 +8473,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8473,7 +8499,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8499,7 +8525,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8525,7 +8551,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8551,7 +8577,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8577,7 +8603,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8603,7 +8629,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8629,7 +8655,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8655,7 +8681,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8681,7 +8707,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8707,7 +8733,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8733,7 +8759,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8759,7 +8785,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8785,7 +8811,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-11-19",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/medcode"
       },
       {
@@ -8811,7 +8837,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -8837,7 +8863,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -8863,7 +8889,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -8889,7 +8915,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -8915,7 +8941,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -8941,7 +8967,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -8967,7 +8993,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -8993,7 +9019,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9019,7 +9045,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9045,7 +9071,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9071,7 +9097,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9097,7 +9123,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9123,7 +9149,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9149,7 +9175,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9175,7 +9201,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9201,7 +9227,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9227,7 +9253,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9253,7 +9279,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9279,7 +9305,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9305,7 +9331,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9331,7 +9357,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9357,7 +9383,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9383,7 +9409,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9409,7 +9435,33 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
+        "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
+      },
+      {
+        "sourceId": "vals",
+        "sourceRowId": "vals:mysterymechanism:minimax/MiniMax-M4",
+        "benchmarkId": "vals_mystery_mechanism",
+        "benchmarkVersion": "1",
+        "domainId": "research",
+        "rawModelName": "minimax/MiniMax-M4",
+        "rawProvider": "minimax",
+        "rawEffort": "max",
+        "rawHarness": null,
+        "observedHarness": "Direct API",
+        "harnessRegime": "native",
+        "rawScore": 22.07,
+        "seRaw": 2.79,
+        "ciHalfWidth": 5.4684,
+        "ciLower": null,
+        "ciUpper": null,
+        "battleCount": 222,
+        "measuredCostUsd": 0.617962,
+        "suiteCostUsd": null,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9435,7 +9487,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9461,7 +9513,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9487,7 +9539,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9513,7 +9565,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9539,7 +9591,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9565,7 +9617,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9591,7 +9643,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9617,7 +9669,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9643,7 +9695,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-03",
         "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism"
       },
       {
@@ -9669,7 +9721,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9695,7 +9747,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9721,7 +9773,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9747,7 +9799,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9773,7 +9825,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9799,7 +9851,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9825,7 +9877,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9851,7 +9903,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9877,7 +9929,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9903,7 +9955,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9929,7 +9981,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9955,7 +10007,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -9981,7 +10033,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10007,7 +10059,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10033,7 +10085,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10059,7 +10111,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10085,7 +10137,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10111,7 +10163,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10137,7 +10189,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10163,7 +10215,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10189,7 +10241,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10215,7 +10267,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10241,7 +10293,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10267,7 +10319,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10293,7 +10345,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10320,7 +10372,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10346,7 +10398,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10372,7 +10424,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10398,7 +10450,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10425,7 +10477,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10451,7 +10503,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10477,7 +10529,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10503,7 +10555,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10529,7 +10581,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10555,7 +10607,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10581,7 +10633,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10607,7 +10659,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10633,7 +10685,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10659,7 +10711,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10685,7 +10737,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10711,7 +10763,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10737,7 +10789,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10763,7 +10815,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10789,7 +10841,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10815,7 +10867,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10841,7 +10893,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10867,7 +10919,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10893,7 +10945,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10919,7 +10971,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10945,7 +10997,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10971,7 +11023,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -10997,7 +11049,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11023,7 +11075,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11049,7 +11101,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11075,7 +11127,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11101,7 +11153,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11127,7 +11179,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11153,7 +11205,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11179,7 +11231,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11206,7 +11258,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11232,7 +11284,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11258,7 +11310,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11284,7 +11336,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11310,7 +11362,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11336,7 +11388,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11362,7 +11414,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11389,7 +11441,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11415,7 +11467,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11441,7 +11493,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11467,7 +11519,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11493,7 +11545,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11519,7 +11571,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11545,7 +11597,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11571,7 +11623,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11597,7 +11649,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11623,7 +11675,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11649,7 +11701,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11675,7 +11727,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11701,7 +11753,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11727,7 +11779,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11753,7 +11805,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11779,7 +11831,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11805,7 +11857,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11831,7 +11883,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       },
       {
@@ -11857,7 +11909,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-02",
+        "publishedDate": "2026-12-07",
         "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench"
       }
     ],
