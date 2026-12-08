@@ -1,6 +1,6 @@
 # ProChoice
 
-Open-source LLM leaderboard and coding agent harness benchmark by [Retrograde Labs](https://inretrograde.io). Compare frontier language models by composite score and real dollar cost across six independent domains, with dominated configurations cut from the chart.
+Open-source LLM leaderboard and coding agent harness benchmark by [Retrograde Labs](https://retrogradelabs.org). Compare frontier language models by composite score and real dollar cost across six independent domains, with dominated configurations cut from the chart.
 
 **Live site:** [prochoice.industries](https://prochoice.industries)
 

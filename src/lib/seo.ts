@@ -20,7 +20,7 @@ export const SITE_TITLE = "ProChoice | No Nonsense LLM Leaderboards & Rankings";
 export const SITE_DESCRIPTION =
   "Compare frontier LLMs and coding harnesses on private held-out and live benchmarks by score and real dollar cost across six domains. Built by Retrograde Labs.";
 export const ORG_NAME = "Retrograde Labs";
-export const ORG_URL = "https://inretrograde.io";
+export const ORG_URL = "https://retrogradelabs.org";
 export const ORG_GITHUB_URL = "https://github.com/RetrogradeLabs";
 export const REPO_URL = "https://github.com/RetrogradeLabs/pro-choice";
 export const CODE_LICENSE_URL = "https://opensource.org/licenses/MIT";
