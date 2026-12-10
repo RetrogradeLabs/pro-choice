@@ -370,6 +370,14 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_agent",
+    "rawModelName": "Muse Ember 1.1 (Max)",
+    "rawProvider": "meta",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_agent",
     "rawModelName": "GLM-5.4 (Max)",
     "rawProvider": "zai",
     "rawHarness": null,
@@ -382,6 +390,14 @@
     "rawProvider": "alibaba",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Qwen4-35B-A3B"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_agent_work",
+    "rawModelName": "Muse Ember 1.1 (Max)",
+    "rawProvider": "meta",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
   },
   {
     "sourceId": "lmarena",
@@ -2186,10 +2202,26 @@
   {
     "sourceId": "vals",
     "benchmarkId": "vals_emb",
+    "rawModelName": "meta/muse-ember-1-1",
+    "rawProvider": "meta",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:muse-ember-1-1"
+  },
+  {
+    "sourceId": "vals",
+    "benchmarkId": "vals_emb",
     "rawModelName": "zai/glm-5.4",
     "rawProvider": "zai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:glm-5.4"
+  },
+  {
+    "sourceId": "vals",
+    "benchmarkId": "vals_finance_agent",
+    "rawModelName": "meta/muse-ember-1-1",
+    "rawProvider": "meta",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:muse-ember-1-1"
   },
   {
     "sourceId": "vals",
@@ -2206,6 +2238,14 @@
     "rawProvider": "zai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:glm-5.4"
+  },
+  {
+    "sourceId": "vals",
+    "benchmarkId": "vals_legal_research",
+    "rawModelName": "meta/muse-ember-1-1",
+    "rawProvider": "meta",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:muse-ember-1-1"
   },
   {
     "sourceId": "vals",
@@ -2466,6 +2506,14 @@
   {
     "sourceId": "vals",
     "benchmarkId": "vals_tax_agent",
+    "rawModelName": "meta/muse-ember-1-1",
+    "rawProvider": "meta",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:muse-ember-1-1"
+  },
+  {
+    "sourceId": "vals",
+    "benchmarkId": "vals_tax_agent",
     "rawModelName": "DeepSeek V4",
     "rawProvider": "deepseek",
     "rawHarness": null,
@@ -2698,18 +2746,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_3d",
-    "rawModelName": "grok-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:grok-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_3d",
     "rawModelName": "grok-4-fast-non-reasoning",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:grok-4-fast"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_3d",
+    "rawModelName": "grok-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:grok-4"
   },
   {
     "sourceId": "designarena",
@@ -2946,18 +2994,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_gamedev",
-    "rawModelName": "claude-opus-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-opus-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_gamedev",
     "rawModelName": "claude-opus-4-1-20250805-thinking",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-opus-4-1"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_gamedev",
+    "rawModelName": "claude-opus-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-opus-4"
   },
   {
     "sourceId": "designarena",
@@ -3066,18 +3114,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_gamedev",
-    "rawModelName": "qwen3-max",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:qwen3-max"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_gamedev",
     "rawModelName": "glm-4.5-air",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:glm-4.5-air"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_gamedev",
+    "rawModelName": "qwen3-max",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:qwen3-max"
   },
   {
     "sourceId": "designarena",
@@ -3386,18 +3434,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "grok-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:grok-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_svg",
     "rawModelName": "gemini-2.5-flash-preview-09-2025",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:gemini-2.5-flash-preview-09-2025"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_svg",
+    "rawModelName": "grok-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:grok-4"
   },
   {
     "sourceId": "designarena",
@@ -3594,18 +3642,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "glm-4.6",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:glm-4.6"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "deepseek-v3p2",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:deepseek-v3p2"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "glm-4.6",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:glm-4.6"
   },
   {
     "sourceId": "designarena",

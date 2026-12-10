@@ -19,13 +19,13 @@ Open-source LLM leaderboard and coding agent harness benchmark by [Retrograde La
 
 ## Live composite indices
 
-Snapshot `df1949ba0725e41b`, updated `2026-12-09` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
+Snapshot `037bb0ddd75b94a1`, updated `2026-12-10` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
 
 | Composite index | Active benchmarks | Budget | Best value | Top score |
 | :--- | :---: | :--- | :--- | :--- |
-| [Coding](https://prochoice.industries/coding) | 6 | GPT-6 Luna at 22.1, \$0.0051 | GPT-6.1 Terra at 57.0, \$0.17 | Claude Fable 5.2 at 89.7, \$26.5 |
+| [Coding](https://prochoice.industries/coding) | 6 | GPT-6 Luna at 22.2, \$0.0051 | GPT-6.1 Terra at 57.2, \$0.17 | Claude Fable 5.2 at 88.7, \$26.5 |
 | [Writing](https://prochoice.industries/writing) | 2 | GPT-6 Luna at 46.5, \$0.0030 | Claude Opus 5.5 at 73.4, \$0.12 | Claude Fable 5.2 at 75.4, \$0.24 |
-| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 53.9, \$0.0049 | GPT-6.2 Sol at 82.6, \$0.17 | GPT-6.2 Astra at 85.2, \$0.74 |
+| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 53.9, \$0.0050 | GPT-6.2 Sol at 83.1, \$0.17 | GPT-6.2 Astra at 85.2, \$0.74 |
 | [Research](https://prochoice.industries/research) | 27 | GPT-6 Luna at 44.8, \$0.15 | N/A | Gemini 4 Neon at 77.1, \$3.74 |
 | [Cyber](https://prochoice.industries/cyber) | 3 | GPT-6.1 Terra at 56.4, \$0.44 | GPT-6.2 Sol at 68.6, \$0.80 | Claude Fable 5.2 at 78.4, \$7.93 |
 | [Harnesses](https://prochoice.industries/harnesses) | 1 (+3 controlled) | Mistral Vibe at 34.9%, \$0.32 | OpenClaw at 39.6%, \$0.35 | OpenCode at 47.8%, \$0.49 |
