@@ -3,10 +3,10 @@
     "sourceId": "pricing",
     "label": "First-Party API Pricing (LiteLLM Verified SKUs)",
     "status": "ok",
-    "fetchedAt": "2026-12-10T22:11:06.871Z",
-    "lastHealthyAt": "2026-12-10T22:11:06.871Z",
+    "fetchedAt": "2026-12-11T23:02:31.895Z",
+    "lastHealthyAt": "2026-12-11T23:02:31.895Z",
     "staleDays": 0,
-    "rowCount": 71,
+    "rowCount": 72,
     "license": "MIT / Public API",
     "sourceUrl": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
     "message": null,
@@ -14,11 +14,11 @@
     "pricingHealth": {
       "benchmarkId": "__pricing__",
       "status": "ok",
-      "rowCount": 71,
+      "rowCount": 72,
       "rejectedCount": 0,
       "consecutiveDropDays": 0,
       "lastLowCountDate": null,
-      "lastHealthyAt": "2026-12-10T22:11:06.871Z",
+      "lastHealthyAt": "2026-12-11T23:02:31.895Z",
       "message": null
     }
   },
@@ -635,6 +635,18 @@
         "cachedInputPer1mUsd": 0.1,
         "contextWindow": 1050000,
         "releaseDate": "2026-11-17",
+        "sourceId": "litellm"
+      },
+      {
+        "provider": "openai",
+        "servingProvider": "openai",
+        "apiSku": "gpt-6.3-astra",
+        "modelSlug": "gpt-6.3-astra",
+        "inputPer1mUsd": 8,
+        "outputPer1mUsd": 40,
+        "cachedInputPer1mUsd": 0.4,
+        "contextWindow": 1050000,
+        "releaseDate": null,
         "sourceId": "litellm"
       },
       {
