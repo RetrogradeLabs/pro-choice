@@ -3,7 +3,7 @@
     "sourceId": "vals",
     "label": "Vals AI Frontier Suite (8 Benchmarks)",
     "status": "degraded",
-    "fetchedAt": "2026-12-11T23:02:31.895Z",
+    "fetchedAt": "2026-12-12T21:48:13.664Z",
     "lastHealthyAt": "2026-12-10T22:11:06.871Z",
     "staleDays": 1,
     "rowCount": 484,
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-11T23:02:31.895Z",
+        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
         "message": null
       },
       {
@@ -28,7 +28,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-11T23:02:31.895Z",
+        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
         "message": null
       },
       {
@@ -38,7 +38,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-11T23:02:31.895Z",
+        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
         "message": null
       },
       {
@@ -48,7 +48,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-11T23:02:31.895Z",
+        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
         "message": null
       },
       {
@@ -68,7 +68,7 @@
         "rejectedCount": 4,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-11T23:02:31.895Z",
+        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
         "message": null
       },
       {
@@ -78,7 +78,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-11T23:02:31.895Z",
+        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
         "message": null
       },
       {
@@ -88,7 +88,7 @@
         "rejectedCount": 1,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-11T23:02:31.895Z",
+        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
         "message": null
       }
     ],
