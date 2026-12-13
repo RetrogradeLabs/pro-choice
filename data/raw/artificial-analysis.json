@@ -3,9 +3,9 @@
     "sourceId": "artificial-analysis",
     "label": "Artificial Analysis Frontier Suite",
     "status": "degraded",
-    "fetchedAt": "2026-12-12T21:48:13.664Z",
+    "fetchedAt": "2026-12-13T21:05:00.156Z",
     "lastHealthyAt": "2026-12-08T17:52:55.061Z",
-    "staleDays": 4,
+    "staleDays": 5,
     "rowCount": 380,
     "license": "Public Benchmarks / Attribution Required",
     "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
+        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
         "message": null
       },
       {
@@ -28,7 +28,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
+        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
         "message": null
       },
       {
@@ -48,7 +48,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
+        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
         "message": null
       },
       {
@@ -58,7 +58,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
+        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
         "message": null
       },
       {
@@ -68,7 +68,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
+        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
         "message": null
       },
       {
@@ -78,7 +78,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
+        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
         "message": null
       },
       {
@@ -88,7 +88,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-12T21:48:13.664Z",
+        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
         "message": null
       }
     ],
