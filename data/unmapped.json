@@ -2162,6 +2162,14 @@
   {
     "sourceId": "livebench",
     "benchmarkId": "livebench_long_agentic",
+    "rawModelName": "DeepSeek V4.1 Flash 1214",
+    "rawProvider": "DeepSeek",
+    "rawHarness": null,
+    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
+  },
+  {
+    "sourceId": "livebench",
+    "benchmarkId": "livebench_long_agentic",
     "rawModelName": "Muse Ember 1.1",
     "rawProvider": "Meta",
     "rawHarness": null,
@@ -2562,18 +2570,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_3d",
-    "rawModelName": "claude-sonnet-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-sonnet-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_3d",
     "rawModelName": "claude-opus-4",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-opus-4"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_3d",
+    "rawModelName": "claude-sonnet-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-sonnet-4"
   },
   {
     "sourceId": "designarena",
@@ -2690,18 +2698,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_3d",
-    "rawModelName": "grok-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:grok-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_3d",
     "rawModelName": "grok-4-fast-non-reasoning",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:grok-4-fast"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_3d",
+    "rawModelName": "grok-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:grok-4"
   },
   {
     "sourceId": "designarena",
@@ -3378,18 +3386,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "grok-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:grok-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_svg",
     "rawModelName": "gemini-2.5-flash-preview-09-2025",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:gemini-2.5-flash-preview-09-2025"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_svg",
+    "rawModelName": "grok-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:grok-4"
   },
   {
     "sourceId": "designarena",
@@ -3594,18 +3602,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "deepseek-v3p2",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:deepseek-v3p2"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "glm-4.6",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:glm-4.6"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "deepseek-v3p2",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:deepseek-v3p2"
   },
   {
     "sourceId": "designarena",
@@ -3634,18 +3642,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "claude-opus-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-opus-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "claude-opus-4-1-20250805",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-opus-4-1"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "claude-opus-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-opus-4"
   },
   {
     "sourceId": "designarena",
@@ -3802,18 +3810,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "qwen3-235b-a22b-instruct-2507",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:qwen3-235b-a22b-instruct-2507"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "grok-3",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:grok-3"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "qwen3-235b-a22b-instruct-2507",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:qwen3-235b-a22b-instruct-2507"
   },
   {
     "sourceId": "designarena",
@@ -4026,6 +4034,22 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
+    "rawModelName": "Muse Ember 1.1",
+    "rawProvider": "meta",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
+  },
+  {
+    "sourceId": "tonebench",
+    "benchmarkId": "tonebench_writing",
+    "rawModelName": "Qwen4 35B A3B",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
+  },
+  {
+    "sourceId": "tonebench",
+    "benchmarkId": "tonebench_writing",
     "rawModelName": "Qwen3.8 Max",
     "rawProvider": "alibaba",
     "rawHarness": null,
@@ -4058,6 +4082,14 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
+    "rawModelName": "GLM-4.6",
+    "rawProvider": "zhipu",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-4.6"
+  },
+  {
+    "sourceId": "tonebench",
+    "benchmarkId": "tonebench_writing",
     "rawModelName": "GLM-4.7",
     "rawProvider": "zhipu",
     "rawHarness": null,
@@ -4070,14 +4102,6 @@
     "rawProvider": "google",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Gemini 2.5 Pro"
-  },
-  {
-    "sourceId": "tonebench",
-    "benchmarkId": "tonebench_writing",
-    "rawModelName": "GLM-4.6",
-    "rawProvider": "zhipu",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GLM-4.6"
   },
   {
     "sourceId": "tonebench",

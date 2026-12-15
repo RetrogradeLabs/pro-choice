@@ -3,8 +3,8 @@
     "sourceId": "surge",
     "label": "Surge AI Frontier Benchmarks (11 Benchmarks)",
     "status": "ok",
-    "fetchedAt": "2026-12-13T21:05:00.156Z",
-    "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+    "fetchedAt": "2026-12-15T00:59:25.226Z",
+    "lastHealthyAt": "2026-12-15T00:59:25.226Z",
     "staleDays": 0,
     "rowCount": 436,
     "license": "Public Research Leaderboards / Attribution Required",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -28,7 +28,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -38,7 +38,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -48,7 +48,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -58,7 +58,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -68,7 +68,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -78,7 +78,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -88,7 +88,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -98,7 +98,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -108,7 +108,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       },
       {
@@ -118,7 +118,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-13T21:05:00.156Z",
+        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
         "message": null
       }
     ],
@@ -953,17 +953,17 @@
       },
       {
         "sourceId": "surge",
-        "sourceRowId": "surge:chartography:Gemini 3.1 Pro (High reasoning)",
+        "sourceRowId": "surge:chartography:Hy Hy4 (High reasoning)",
         "benchmarkId": "surge_chartography",
         "benchmarkVersion": "1.0",
         "domainId": "research",
-        "rawModelName": "Gemini 3.1 Pro",
-        "rawProvider": "Google",
+        "rawModelName": "Hy Hy4",
+        "rawProvider": "Hunyuan",
         "rawEffort": "high",
         "rawHarness": null,
         "observedHarness": "Direct API",
         "harnessRegime": "native",
-        "rawScore": 54.2,
+        "rawScore": 56.6,
         "ciHalfWidth": null,
         "ciLower": null,
         "ciUpper": null,
@@ -978,17 +978,17 @@
       },
       {
         "sourceId": "surge",
-        "sourceRowId": "surge:chartography:Hy Hy4 (High reasoning)",
+        "sourceRowId": "surge:chartography:Gemini 3.1 Pro (High reasoning)",
         "benchmarkId": "surge_chartography",
         "benchmarkVersion": "1.0",
         "domainId": "research",
-        "rawModelName": "Hy Hy4",
-        "rawProvider": "Hunyuan",
+        "rawModelName": "Gemini 3.1 Pro",
+        "rawProvider": "Google",
         "rawEffort": "high",
         "rawHarness": null,
         "observedHarness": "Direct API",
         "harnessRegime": "native",
-        "rawScore": 49.2,
+        "rawScore": 54.2,
         "ciHalfWidth": null,
         "ciLower": null,
         "ciUpper": null,
