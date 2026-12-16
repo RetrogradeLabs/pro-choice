@@ -162,6 +162,14 @@
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "mlcr_aa",
+    "rawModelName": "DeepSeek V4.1 Flash 1214 (Max)",
+    "rawProvider": "DeepSeek",
+    "rawHarness": null,
+    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "mlcr_aa",
     "rawModelName": "Qwen4 35B A3B (Xhigh)",
     "rawProvider": "Alibaba",
     "rawHarness": null,
@@ -198,6 +206,22 @@
     "rawProvider": "spacexai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Grok 4.20 (Beta Reasoning)"
+  },
+  {
+    "sourceId": "epoch",
+    "benchmarkId": "epoch_frontiermath_t13",
+    "rawModelName": "gemma-4-31B-it-qat-w4a16-ct",
+    "rawProvider": "Google DeepMind",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:gemma-4-31B-it-qat-w4a16-ct"
+  },
+  {
+    "sourceId": "epoch",
+    "benchmarkId": "epoch_frontiermath_t13",
+    "rawModelName": "gemma-4-31B-it-self-hosted",
+    "rawProvider": "Google DeepMind",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:gemma-4-31B-it-self-hosted"
   },
   {
     "sourceId": "epoch",
@@ -458,18 +482,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Qwen3.5-Max-Preview",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3.5-Max-Preview"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Grok 4.20 Multi-Agent Beta (0309)",
     "rawProvider": "xai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Grok 4.20 Multi-Agent Beta"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Qwen3.5-Max-Preview",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3.5-Max-Preview"
   },
   {
     "sourceId": "lmarena",
@@ -650,14 +674,6 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Gemini 2.5 Flash",
-    "rawProvider": "google",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Gemini 2.5 Flash"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Qwen3-Max-Preview",
     "rawProvider": "alibaba",
     "rawHarness": null,
@@ -666,10 +682,10 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Qwen3-Max (2025-09-23)",
-    "rawProvider": "alibaba",
+    "rawModelName": "Kimi K2.5 (Instant)",
+    "rawProvider": "moonshot",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3-Max"
+    "reason": "unresolved_allowlisted_model:Kimi K2.5 (Instant)"
   },
   {
     "sourceId": "lmarena",
@@ -682,10 +698,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Kimi K2.5 (Instant)",
-    "rawProvider": "moonshot",
+    "rawModelName": "Gemini 2.5 Flash",
+    "rawProvider": "google",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Kimi K2.5 (Instant)"
+    "reason": "unresolved_allowlisted_model:Gemini 2.5 Flash"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Qwen3-Max (2025-09-23)",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3-Max"
   },
   {
     "sourceId": "lmarena",
@@ -874,18 +898,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Gemini 1.5 Pro (002)",
-    "rawProvider": "google",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Gemini 1.5 Pro (002)"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Qwen3.5-27B",
     "rawProvider": "alibaba",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Qwen3.5-27B"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Gemini 1.5 Pro (002)",
+    "rawProvider": "google",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Gemini 1.5 Pro (002)"
   },
   {
     "sourceId": "lmarena",
@@ -962,14 +986,6 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Qwen3-VL-235B-A22B-Thinking",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3-VL-235B-A22B"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Qwen3.5-Flash",
     "rawProvider": "alibaba",
     "rawHarness": null,
@@ -990,6 +1006,14 @@
     "rawProvider": "openai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:o4-mini"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Qwen3-VL-235B-A22B-Thinking",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3-VL-235B-A22B"
   },
   {
     "sourceId": "lmarena",
@@ -1018,18 +1042,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "GLM-4.5-Air",
-    "rawProvider": "zai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GLM-4.5-Air"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "GPT-4o (2024-08-06)",
     "rawProvider": "openai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GPT-4o"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "GLM-4.5-Air",
+    "rawProvider": "zai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-4.5-Air"
   },
   {
     "sourceId": "lmarena",
@@ -1042,18 +1066,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Gemini 1.5 Pro (001)",
-    "rawProvider": "google",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Gemini 1.5 Pro (001)"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "GPT-4 Turbo (2024-04-09)",
     "rawProvider": "openai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GPT-4 Turbo"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Gemini 1.5 Pro (001)",
+    "rawProvider": "google",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Gemini 1.5 Pro (001)"
   },
   {
     "sourceId": "lmarena",
@@ -1122,18 +1146,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "GLM-4.5V",
-    "rawProvider": "zai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GLM-4.5V"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "DeepSeek-V2.5 (1210)",
     "rawProvider": "deepseek",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:DeepSeek-V2.5"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "GLM-4.5V",
+    "rawProvider": "zai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-4.5V"
   },
   {
     "sourceId": "lmarena",
@@ -1146,14 +1170,6 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Claude 3.5 Haiku (20241022)",
-    "rawProvider": "anthropic",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Claude 3.5 Haiku"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "GLM-4.7-Flash",
     "rawProvider": "zai",
     "rawHarness": null,
@@ -1162,10 +1178,10 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Llama 3.1 405B Instruct (FP8)",
-    "rawProvider": "meta",
+    "rawModelName": "Claude 3.5 Haiku (20241022)",
+    "rawProvider": "anthropic",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Llama 3.1 405B Instruct (FP8)"
+    "reason": "unresolved_allowlisted_model:Claude 3.5 Haiku"
   },
   {
     "sourceId": "lmarena",
@@ -1174,6 +1190,14 @@
     "rawProvider": "anthropic",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Claude 3.5 Sonnet"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Llama 3.1 405B Instruct (FP8)",
+    "rawProvider": "meta",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Llama 3.1 405B Instruct (FP8)"
   },
   {
     "sourceId": "lmarena",
@@ -1270,14 +1294,6 @@
     "rawProvider": "alibaba",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Qwen"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Gemma 2 9B IT SimPO",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Gemma 2 9B IT SimPO"
   },
   {
     "sourceId": "lmarena",
@@ -1898,14 +1914,6 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_factuality",
-    "rawModelName": "Qwen3-VL-235B-A22B-Instruct",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3-VL-235B-A22B-Instruct"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_factuality",
     "rawModelName": "Qwen3.5-Flash",
     "rawProvider": "alibaba",
     "rawHarness": null,
@@ -1922,10 +1930,10 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_factuality",
-    "rawModelName": "GPT-4.1 (2025-04-14)",
-    "rawProvider": "openai",
+    "rawModelName": "Qwen3-VL-235B-A22B-Instruct",
+    "rawProvider": "alibaba",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GPT-4.1"
+    "reason": "unresolved_allowlisted_model:Qwen3-VL-235B-A22B-Instruct"
   },
   {
     "sourceId": "lmarena",
@@ -1934,6 +1942,14 @@
     "rawProvider": "alibaba",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Qwen3.5-35B-A3B"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_factuality",
+    "rawModelName": "GPT-4.1 (2025-04-14)",
+    "rawProvider": "openai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GPT-4.1"
   },
   {
     "sourceId": "lmarena",
@@ -2006,6 +2022,14 @@
     "rawProvider": "openai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:o4-mini"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_webdev",
+    "rawModelName": "DeepSeek-V4.1-Flash-20261214 (Max)",
+    "rawProvider": "deepseek",
+    "rawHarness": null,
+    "reason": "unverified_revision_date:deepseek-v4.1-flash@20261214"
   },
   {
     "sourceId": "lmarena",

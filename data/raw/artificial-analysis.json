@@ -3,10 +3,10 @@
     "sourceId": "artificial-analysis",
     "label": "Artificial Analysis Frontier Suite",
     "status": "degraded",
-    "fetchedAt": "2026-12-16T02:02:31.797Z",
+    "fetchedAt": "2026-12-16T16:52:32.747Z",
     "lastHealthyAt": "2026-12-08T17:52:55.061Z",
     "staleDays": 7,
-    "rowCount": 378,
+    "rowCount": 379,
     "license": "Public Benchmarks / Attribution Required",
     "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
     "message": "0 live rows for aa_briefcase; retained 30 cached rows",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-16T02:02:31.797Z",
+        "lastHealthyAt": "2026-12-16T16:52:32.747Z",
         "message": null
       },
       {
@@ -28,7 +28,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-16T02:02:31.797Z",
+        "lastHealthyAt": "2026-12-16T16:52:32.747Z",
         "message": null
       },
       {
@@ -48,7 +48,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-16T02:02:31.797Z",
+        "lastHealthyAt": "2026-12-16T16:52:32.747Z",
         "message": null
       },
       {
@@ -58,7 +58,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-16T02:02:31.797Z",
+        "lastHealthyAt": "2026-12-16T16:52:32.747Z",
         "message": null
       },
       {
@@ -68,7 +68,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-16T02:02:31.797Z",
+        "lastHealthyAt": "2026-12-16T16:52:32.747Z",
         "message": null
       },
       {
@@ -78,17 +78,17 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-16T02:02:31.797Z",
+        "lastHealthyAt": "2026-12-16T16:52:32.747Z",
         "message": null
       },
       {
         "benchmarkId": "mlcr_aa",
         "status": "ok",
-        "rowCount": 64,
+        "rowCount": 65,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-16T02:02:31.797Z",
+        "lastHealthyAt": "2026-12-16T16:52:32.747Z",
         "message": null
       }
     ],
@@ -8773,6 +8773,31 @@
         "battleCount": null,
         "measuredCostUsd": null,
         "suiteCostUsd": 0.084498,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": null,
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/mlcr-aa"
+      },
+      {
+        "sourceId": "artificial-analysis",
+        "sourceRowId": "aa:mlcr_aa:80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+        "benchmarkId": "mlcr_aa",
+        "benchmarkVersion": "1.0",
+        "domainId": "research",
+        "rawModelName": "DeepSeek V4.1 Flash 1214 (Max)",
+        "rawProvider": "DeepSeek",
+        "rawEffort": "max",
+        "rawHarness": null,
+        "observedHarness": "Direct API",
+        "harnessRegime": "native",
+        "rawScore": 32.22,
+        "ciHalfWidth": null,
+        "ciLower": null,
+        "ciUpper": null,
+        "battleCount": null,
+        "measuredCostUsd": null,
+        "suiteCostUsd": 0.857478,
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
