@@ -3,8 +3,8 @@
     "sourceId": "cwe-bench",
     "label": "Collinear CWE-bench v2 (150 Held-Out Private Tasks)",
     "status": "ok",
-    "fetchedAt": "2026-12-15T00:59:25.226Z",
-    "lastHealthyAt": "2026-12-15T00:59:25.226Z",
+    "fetchedAt": "2026-12-16T02:02:31.797Z",
+    "lastHealthyAt": "2026-12-16T02:02:31.797Z",
     "staleDays": 0,
     "rowCount": 24,
     "license": "Apache-2.0",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-15T00:59:25.226Z",
+        "lastHealthyAt": "2026-12-16T02:02:31.797Z",
         "message": null
       }
     ],
