@@ -40,8 +40,8 @@ const VALS_FEEDS: readonly ValsFeedSpec[] = [
   {
     slug: "legal_research",
     benchmarkId: "vals_legal_research",
-    refusalFallbackKey: "legal_research",
-    version: "1",
+    refusalFallbackKey: "legal_research_v2",
+    version: "2",
     domainId: "research",
     harnessRegime: "native",
     defaultObservedHarness: "Direct API",

@@ -19,16 +19,16 @@ Open-source LLM leaderboard and coding agent harness benchmark by [Retrograde La
 
 ## Live composite indices
 
-Snapshot `bb6dae745deb3a1e`, updated `2026-12-16` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
+Snapshot `36674bf0e3255b3c`, updated `2026-12-23` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
 
 | Composite index | Active benchmarks | Budget | Best value | Top score |
 | :--- | :---: | :--- | :--- | :--- |
-| [Coding](https://prochoice.industries/coding) | 6 | GPT-6 Luna at 21.6, \$0.0056 | GPT-6.3 Astra at 75.2, \$1.95 | Claude Fable 5.2 at 89.4, \$26.5 |
-| [Writing](https://prochoice.industries/writing) | 2 | GPT-6 Luna at 46.1, \$0.0030 | N/A | Gemini 4 Carbon at 77.4, \$0.12 |
-| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 52.9, \$0.0050 | GPT-6.2 Sol at 79.7, \$0.17 | GPT-6.3 Astra at 96.2, \$2.72 |
-| [Research](https://prochoice.industries/research) | 27 | GPT-6 Luna at 44.8, \$0.20 | N/A | GPT-6.3 Astra at 79.8, \$6.13 |
+| [Coding](https://prochoice.industries/coding) | 6 | GPT-6 Luna at 21.6, \$0.0048 | Claude Opus 5.6 at 84.0, \$1.44 | Claude Fable 5.2 at 90.0, \$32.6 |
+| [Writing](https://prochoice.industries/writing) | 2 | GPT-6 Luna at 45.8, \$0.0030 | Gemini 4 Carbon at 77.3, \$0.12 | GPT-6.3 Astra at 79.5, \$0.24 |
+| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 52.0, \$0.0050 | Muse Ember 1.1 at 68.9, \$0.017 | GPT-6.3 Astra at 95.4, \$2.75 |
+| [Research](https://prochoice.industries/research) | 27 | Muse Ember 1.1 at 55.4, \$0.088 | Gemini Helium at 71.0, \$3.80 | GPT-6.3 Astra at 75.8, \$8.06 |
 | [Cyber](https://prochoice.industries/cyber) | 3 | GPT-6.1 Terra at 56.4, \$0.44 | GPT-6.2 Sol at 68.6, \$0.80 | Claude Fable 5.2 at 78.4, \$7.93 |
-| [Harnesses](https://prochoice.industries/harnesses) | 1 (+3 controlled) | Mistral Vibe at 34.9%, \$0.32 | OpenClaw at 39.6%, \$0.35 | OpenCode at 47.8%, \$0.49 |
+| [Harnesses](https://prochoice.industries/harnesses) | 1 (+3 controlled) | goose at 46.7%, \$0.19 | Bionic at 47.0%, \$0.22 | Oppi at 48.5%, \$0.24 |
 
 ## Why ProChoice
 

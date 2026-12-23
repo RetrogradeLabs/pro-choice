@@ -15,6 +15,7 @@ import {
   type HarnessModelSlice,
 } from "../../../src/lib/schema.ts";
 import {
+  fetchJson,
   fetchText,
   parseNonNegative,
   parseNumeric,
@@ -54,26 +55,36 @@ interface HlbRawHarness {
   n_tasks3?: number;
   complete?: boolean;
   versions?: string[];
+  per_model?: Record<string, number>;
   benchmarks?: Record<string, HlbRawBenchmark>;
+}
+
+interface HlbRawEffortSlice {
+  harnesses?: Record<string, HlbRawHarness>;
+  models?: string[];
 }
 
 interface HlbRawPayload {
   generated_at?: string;
   version?: string;
+  rest?: string;
   config?: {
     harnesses?: Record<string, { display?: string; vendor?: string; color?: string }>;
     benchmarks?: Record<
       string,
       { display?: string; name?: string; subset_sizes?: { full?: number } }
     >;
-    models?: Record<string, { display?: string; short?: string; org?: string }>;
+    models?: Record<
+      string,
+      { display?: string; short?: string; org?: string; deprecated?: unknown }
+    >;
   };
   leaderboard?: Record<
     string,
     {
       stages?: {
         full?: {
-          efforts?: Record<string, { harnesses?: Record<string, HlbRawHarness> }>;
+          efforts?: Record<string, HlbRawEffortSlice>;
         };
       };
     }
@@ -382,18 +393,47 @@ export const harnessLeaderboardAdapter: SourceAdapter = {
       throw new Error("Harness Leaderboard inline JSON payload missing (#hlb-data)");
     }
 
-    const parsed = JSON.parse(match[1]) as HlbRawPayload;
-    const generatedAt = parsed.generated_at?.trim();
-    const sourceVersion = parsed.version?.trim();
-    if (
-      !generatedAt ||
-      parseStrictUtcDateMs(generatedAt) === null ||
-      !sourceVersion ||
-      !parsed.leaderboard
-    ) {
-      throw new Error(
-        "Harness Leaderboard payload missing valid generated_at, version, or leaderboard",
-      );
+    const inlineParsed = JSON.parse(match[1]) as HlbRawPayload;
+    const generatedAt = inlineParsed.generated_at?.trim();
+    const sourceVersion = inlineParsed.version?.trim();
+    if (!generatedAt || parseStrictUtcDateMs(generatedAt) === null || !sourceVersion) {
+      throw new Error("Harness Leaderboard payload missing valid generated_at or version");
+    }
+
+    // HLB splits full per-model slices into a content-addressed `rest` JSON beside the initial shell
+    let parsed: HlbRawPayload = inlineParsed;
+    if (typeof inlineParsed.rest === "string" && inlineParsed.rest.trim().length > 0) {
+      const restUrl = new URL(inlineParsed.rest.trim(), HLB_URL);
+      if (restUrl.origin !== new URL(HLB_URL).origin) {
+        throw new Error(`Harness Leaderboard rest payload crossed origin (${restUrl.origin})`);
+      }
+      const restPayload = await fetchJson<HlbRawPayload>(restUrl.toString(), {
+        timeoutMs: 25_000,
+      });
+      if (
+        !restPayload ||
+        typeof restPayload !== "object" ||
+        Array.isArray(restPayload) ||
+        !restPayload.leaderboard
+      ) {
+        throw new Error("Harness Leaderboard rest payload malformed or missing leaderboard");
+      }
+      const restVersion = restPayload.version?.trim();
+      if (restVersion && restVersion !== sourceVersion) {
+        throw new Error(
+          `Harness Leaderboard rest version mismatch (${restVersion} !== ${sourceVersion})`,
+        );
+      }
+      parsed = {
+        ...inlineParsed,
+        ...restPayload,
+        generated_at: generatedAt,
+        version: sourceVersion,
+      };
+    }
+
+    if (!parsed.leaderboard) {
+      throw new Error("Harness Leaderboard payload missing leaderboard data");
     }
 
     const harnessConfig = parsed.config?.harnesses ?? {};
@@ -408,14 +448,44 @@ export const harnessLeaderboardAdapter: SourceAdapter = {
       }
     }
 
-    const modelKeys = Object.keys(parsed.leaderboard)
-      .filter((k) => k !== "_all")
-      .toSorted(compareAscii);
+    const allEffortsKey = "_all";
+    const pooledEffortObj =
+      parsed.leaderboard[allEffortsKey]?.stages?.full?.efforts?.[allEffortsKey];
+    const pooledHarnessesObj = pooledEffortObj?.harnesses;
+    if (!pooledHarnessesObj || typeof pooledHarnessesObj !== "object") {
+      throw new Error("Harness Leaderboard missing pooled '_all' macro harness slice");
+    }
+
+    // Use upstream's declared pooled model roster when present so deprecated or unpooled preview models never break _all parity
+    let modelKeys: string[];
+    if (Array.isArray(pooledEffortObj?.models) && pooledEffortObj.models.length > 0) {
+      const declared = new Set<string>();
+      for (const rawModelId of pooledEffortObj.models) {
+        if (typeof rawModelId !== "string" || !rawModelId.trim() || rawModelId === allEffortsKey) {
+          throw new Error("Harness Leaderboard pooled '_all.models' contains invalid model ID");
+        }
+        const modelId = rawModelId.trim();
+        if (!parsed.leaderboard[modelId]) {
+          throw new Error(
+            `Harness Leaderboard pooled model '${modelId}' missing from leaderboard payload`,
+          );
+        }
+        if (modelConfig[modelId]?.deprecated) {
+          throw new Error(
+            `Harness Leaderboard pooled '_all.models' includes deprecated model '${modelId}'`,
+          );
+        }
+        declared.add(modelId);
+      }
+      modelKeys = [...declared].toSorted(compareAscii);
+    } else {
+      modelKeys = Object.keys(parsed.leaderboard)
+        .filter((k) => k !== allEffortsKey && !modelConfig[k]?.deprecated)
+        .toSorted(compareAscii);
+    }
     if (modelKeys.length === 0) {
       throw new Error("Harness Leaderboard missing individual control-model slices");
     }
-
-    const allEffortsKey = "_all";
     let totalAttempted = 0;
     let totalRejected = 0;
 
@@ -528,9 +598,12 @@ export const harnessLeaderboardAdapter: SourceAdapter = {
 
     const parsedModelSlices: HarnessModelSlice[] = [];
     for (const sliceId of modelKeys) {
+      const effortsObj = parsed.leaderboard[sliceId]?.stages?.full?.efforts ?? {};
+      const singleEfforts = effortKeysByModel.get(sliceId) ?? [];
+      const effCount = singleEfforts.length;
       const harnessesObj =
-        parsed.leaderboard[sliceId]?.stages?.full?.efforts?.[allEffortsKey]?.harnesses;
-      const effCount = effortKeysByModel.get(sliceId)?.length ?? 0;
+        effortsObj[allEffortsKey]?.harnesses ??
+        (effCount === 1 ? effortsObj[singleEfforts[0]!]?.harnesses : undefined);
       const propMap = modelPropBySliceHarness.get(sliceId);
       if (!harnessesObj || typeof harnessesObj !== "object" || effCount === 0 || !propMap) {
         totalAttempted += MIN_CONTROLLED_HARNESSES;
@@ -562,15 +635,14 @@ export const harnessLeaderboardAdapter: SourceAdapter = {
       });
     }
 
-    const pooledHarnessesObj =
-      parsed.leaderboard[allEffortsKey]?.stages?.full?.efforts?.[allEffortsKey]?.harnesses;
-    if (!pooledHarnessesObj || typeof pooledHarnessesObj !== "object") {
-      throw new Error("Harness Leaderboard missing pooled '_all' macro harness slice");
-    }
-
     // Equal-model expected rates and asymmetric CI deltas matching upstream macro average across models on shared tasks
+    const expectedModelKeySig = JSON.stringify(modelKeys);
     const pooledPropByHarness = new Map<string, Map<string, PropagatedBmInfo>>();
-    for (const hid of Object.keys(pooledHarnessesObj)) {
+    for (const [hid, pooledRow] of Object.entries(pooledHarnessesObj)) {
+      if (pooledRow?.per_model && typeof pooledRow.per_model === "object") {
+        const rowModelSig = JSON.stringify(Object.keys(pooledRow.per_model).toSorted(compareAscii));
+        if (rowModelSig !== expectedModelKeySig) continue;
+      }
       const bmMap = new Map<string, PropagatedBmInfo>();
       let harnessValid = modelKeys.length > 0;
       for (const bmId of expectedBenchmarkIds) {

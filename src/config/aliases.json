@@ -25,6 +25,14 @@
   },
   {
     "provider": "anthropic",
+    "modelSlug": "claude-opus-5.6",
+    "displayName": "Claude Opus 5.6",
+    "releaseDate": "2026-12-21",
+    "defaultEffort": "medium",
+    "patterns": ["claude[\\s_-]+opus[\\s_-]+5[._-]6", "opus[\\s_-]+5[._-]6"]
+  },
+  {
+    "provider": "anthropic",
     "modelSlug": "claude-opus-5.5",
     "displayName": "Claude Opus 5.5",
     "releaseDate": "2026-09-22",
@@ -66,6 +74,14 @@
       "anthropic[\\s_-]+opus[\\s_-]+4[._-]6",
       "opus[\\s_-]+4[._-]6"
     ]
+  },
+  {
+    "provider": "anthropic",
+    "modelSlug": "claude-sonnet-5.6",
+    "displayName": "Claude Sonnet 5.6",
+    "releaseDate": "2026-12-21",
+    "defaultEffort": "medium",
+    "patterns": ["claude[\\s_-]+sonnet[\\s_-]+5[._-]6", "sonnet[\\s_-]+5[._-]6"]
   },
   {
     "provider": "anthropic",
@@ -124,6 +140,14 @@
     "defaultEffort": "none",
     "revisionStamps": ["2025-10-01", "20251001", "1001"],
     "patterns": ["claude[\\s_-]+haiku[\\s_-]+4[._-]5", "haiku[\\s_-]+4[._-]5"]
+  },
+  {
+    "provider": "openai",
+    "modelSlug": "gpt-6.3-astra",
+    "displayName": "GPT-6.3 Astra",
+    "releaseDate": "2026-12-11",
+    "defaultEffort": "medium",
+    "patterns": ["gpt[\\s_-]*6[._-]3[\\s_-]+astra"]
   },
   {
     "provider": "openai",
@@ -340,6 +364,14 @@
     "releaseDate": "2025-04-16",
     "defaultEffort": "medium",
     "patterns": ["o3"]
+  },
+  {
+    "provider": "google",
+    "modelSlug": "gemini-helium",
+    "displayName": "Gemini Helium",
+    "releaseDate": "2026-12-18",
+    "defaultEffort": "high",
+    "patterns": ["gemini[\\s_-]+(?:4[\\s_-]+)?helium"]
   },
   {
     "provider": "google",
@@ -591,6 +623,14 @@
   },
   {
     "provider": "meta",
+    "modelSlug": "muse-ember-1.1",
+    "displayName": "Muse Ember 1.1",
+    "releaseDate": "2026-12-08",
+    "defaultEffort": "max",
+    "patterns": ["muse[\\s_-]+ember[\\s_-]+1[._-]1"]
+  },
+  {
+    "provider": "meta",
     "modelSlug": "muse-ember",
     "displayName": "Muse Ember",
     "releaseDate": null,
@@ -639,6 +679,15 @@
     "requireExplicitEffort": true,
     "revisionStamps": ["0424", "20260424", "2026-04-24"],
     "patterns": ["deepseek[\\s_-]+v4[\\s_-]+pro(?:[\\s_-]+preview)?"]
+  },
+  {
+    "provider": "deepseek",
+    "modelSlug": "deepseek-v4.1-flash-1214",
+    "displayName": "DeepSeek V4.1 Flash (1214)",
+    "releaseDate": "2026-12-14",
+    "defaultEffort": "high",
+    "revisionStamps": ["1214", "20261214", "2026-12-14"],
+    "patterns": ["deepseek[\\s_-]+v4[._p-]1[\\s_-]+flash[\\s_-]+(?:2026[\\s_-]?)?12[\\s_-]?14"]
   },
   {
     "provider": "deepseek",
@@ -729,6 +778,14 @@
     "releaseDate": "2026-10-22",
     "defaultEffort": "xhigh",
     "patterns": ["qwen[\\s_-]*4[\\s_-]+max"]
+  },
+  {
+    "provider": "alibaba",
+    "modelSlug": "qwen4-35b-a3b",
+    "displayName": "Qwen4 35B A3B",
+    "releaseDate": "2026-12-04",
+    "defaultEffort": "high",
+    "patterns": ["qwen[\\s_-]*4[\\s_-]+35b[\\s_-]+a3b"]
   },
   {
     "provider": "alibaba",
@@ -849,6 +906,14 @@
     "releaseDate": "2026-02-03",
     "defaultEffort": "none",
     "patterns": ["qwen[\\s_-]*3[\\s_-]+coder[\\s_-]+next"]
+  },
+  {
+    "provider": "zhipu",
+    "modelSlug": "glm-5.4",
+    "displayName": "GLM-5.4",
+    "releaseDate": "2026-11-23",
+    "defaultEffort": "max",
+    "patterns": ["glm[\\s_-]+5[._-]4"]
   },
   {
     "provider": "zhipu",

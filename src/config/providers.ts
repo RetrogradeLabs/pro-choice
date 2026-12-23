@@ -178,6 +178,12 @@ export const RETIRED_PURCHASE_SKUS: Readonly<
       "DeepSeek live deepseek-v4-pro endpoint upgraded from the 2026-04-24 Preview checkpoint to the 2026-08-13 GA checkpoint",
     noticeUrl: "https://api-docs.deepseek.com/updates/",
   },
+  "deepseek:deepseek-v4.1-flash-1017": {
+    retiredAt: "2026-12-14",
+    reason:
+      "DeepSeek live flash endpoint upgraded from the 2026-10-17 checkpoint to V4.1 Flash (1214)",
+    noticeUrl: "https://api-docs.deepseek.com/quick_start/pricing/",
+  },
   "deepseek:deepseek-v4.1-flash": {
     retiredAt: "2026-10-17",
     reason:

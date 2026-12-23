@@ -2,38 +2,70 @@
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "aa_agent_frontiercode",
-    "rawModelName": "Muse Ember 1.1 (Max)",
+    "rawModelName": "Muse Glimmer 1.5 (Xhigh)",
     "rawProvider": "meta",
     "rawHarness": "Muse Code",
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
+    "reason": "unresolved_allowlisted_model:Muse Glimmer 1.5"
   },
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "aa_briefcase",
-    "rawModelName": "Muse Ember 1.1 (Max)",
+    "rawModelName": "Muse Glimmer 1.5 (Xhigh)",
     "rawProvider": "Meta",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
+    "reason": "unresolved_allowlisted_model:Muse Glimmer 1.5"
   },
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "aa_briefcase",
-    "rawModelName": "Qwen4 35B A3B (Xhigh)",
-    "rawProvider": "Alibaba",
+    "rawModelName": "Kimi K3.2 Flash (Max)",
+    "rawProvider": "Kimi",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
+    "reason": "unresolved_allowlisted_model:Kimi K3.2 Flash"
   },
   {
     "sourceId": "artificial-analysis",
-    "benchmarkId": "critpt_v2_hard",
-    "rawModelName": "Qwen4 35B A3B (High)",
-    "rawProvider": "Alibaba",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "o3-mini (High)",
+    "rawProvider": "OpenAI",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
+    "reason": "unresolved_allowlisted_model:o3-mini"
   },
   {
     "sourceId": "artificial-analysis",
-    "benchmarkId": "critpt_v2_hard",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "DeepSeek V3.1 Terminus (Reasoning)",
+    "rawProvider": "DeepSeek",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:DeepSeek V3.1 Terminus"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "DeepSeek R1 (Jan '25)",
+    "rawProvider": "DeepSeek",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:DeepSeek R1 (Jan '25)"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "Gemini 2.5 Pro",
+    "rawProvider": "Google",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Gemini 2.5 Pro"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "GPT-5 mini (High)",
+    "rawProvider": "OpenAI",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GPT-5 mini"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
     "rawModelName": "GPT-6.3 Astra (Persistent)",
     "rawProvider": "OpenAI",
     "rawHarness": null,
@@ -41,35 +73,99 @@
   },
   {
     "sourceId": "artificial-analysis",
-    "benchmarkId": "critpt_v2_hard",
-    "rawModelName": "Qwen4 35B A3B (Low)",
-    "rawProvider": "Alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
-  },
-  {
-    "sourceId": "artificial-analysis",
-    "benchmarkId": "critpt_v2_hard",
-    "rawModelName": "Muse Ember 1.1 (Max)",
-    "rawProvider": "Meta",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
-  },
-  {
-    "sourceId": "artificial-analysis",
-    "benchmarkId": "critpt_v2_hard",
-    "rawModelName": "DeepSeek V4.1 Flash 1214 (Max)",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "DeepSeek V3 (Dec '24)",
     "rawProvider": "DeepSeek",
     "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
+    "reason": "unresolved_allowlisted_model:DeepSeek V3 (Dec '24)"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "Qwen3 30B A3B 2507 (Reasoning)",
+    "rawProvider": "Alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3 30B A3B 2507"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "DeepSeek V3 0324",
+    "rawProvider": "DeepSeek",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:DeepSeek V3"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "DeepSeek V4 Flash 0420 (High)",
+    "rawProvider": "DeepSeek",
+    "rawHarness": null,
+    "reason": "unverified_revision_date:deepseek-v4-flash@0420"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "Qwen3.6 27B (Reasoning)",
+    "rawProvider": "Alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3.6 27B"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "Claude 4.5 Sonnet (Reasoning)",
+    "rawProvider": "Anthropic",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Claude 4.5 Sonnet"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "Claude 4.5 Haiku (Reasoning)",
+    "rawProvider": "Anthropic",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Claude 4.5 Haiku"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "Qwen3 32B (Reasoning)",
+    "rawProvider": "Alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3 32B"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "DeepSeek V4 Flash 0420 (Max)",
+    "rawProvider": "DeepSeek",
+    "rawHarness": null,
+    "reason": "unverified_revision_date:deepseek-v4-flash@0420"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
+    "rawModelName": "Qwen3 235B A22B 2507 (Reasoning)",
+    "rawProvider": "Alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3 235B A22B 2507"
   },
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "critpt_v2_hard",
-    "rawModelName": "Qwen4 35B A3B (Non-reasoning)",
-    "rawProvider": "Alibaba",
+    "rawModelName": "Muse Glimmer 1.5 (Xhigh)",
+    "rawProvider": "Meta",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
+    "reason": "unresolved_allowlisted_model:Muse Glimmer 1.5"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "critpt_v2_hard",
+    "rawModelName": "Kimi K3.2 Flash (Max)",
+    "rawProvider": "Kimi",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Kimi K3.2 Flash"
   },
   {
     "sourceId": "artificial-analysis",
@@ -81,59 +177,19 @@
   },
   {
     "sourceId": "artificial-analysis",
-    "benchmarkId": "critpt_v2_hard",
-    "rawModelName": "Qwen4 35B A3B (Xhigh)",
-    "rawProvider": "Alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
-  },
-  {
-    "sourceId": "artificial-analysis",
     "benchmarkId": "frontiercode_2_0",
-    "rawModelName": "Qwen4 35B A3B (High)",
-    "rawProvider": "Alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
-  },
-  {
-    "sourceId": "artificial-analysis",
-    "benchmarkId": "frontiercode_2_0",
-    "rawModelName": "GPT-6.3 Astra (Persistent)",
-    "rawProvider": "OpenAI",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GPT-6.3 Astra (Persistent)"
-  },
-  {
-    "sourceId": "artificial-analysis",
-    "benchmarkId": "frontiercode_2_0",
-    "rawModelName": "Qwen4 35B A3B (Low)",
-    "rawProvider": "Alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
-  },
-  {
-    "sourceId": "artificial-analysis",
-    "benchmarkId": "frontiercode_2_0",
-    "rawModelName": "Muse Ember 1.1 (Max)",
+    "rawModelName": "Muse Glimmer 1.5 (Xhigh)",
     "rawProvider": "Meta",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
+    "reason": "unresolved_allowlisted_model:Muse Glimmer 1.5"
   },
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "frontiercode_2_0",
-    "rawModelName": "DeepSeek V4.1 Flash 1214 (Max)",
-    "rawProvider": "DeepSeek",
+    "rawModelName": "Kimi K3.2 Flash (Max)",
+    "rawProvider": "Kimi",
     "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
-  },
-  {
-    "sourceId": "artificial-analysis",
-    "benchmarkId": "frontiercode_2_0",
-    "rawModelName": "Qwen4 35B A3B (Non-reasoning)",
-    "rawProvider": "Alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
+    "reason": "unresolved_allowlisted_model:Kimi K3.2 Flash"
   },
   {
     "sourceId": "artificial-analysis",
@@ -145,51 +201,19 @@
   },
   {
     "sourceId": "artificial-analysis",
-    "benchmarkId": "frontiercode_2_0",
-    "rawModelName": "Qwen4 35B A3B (Xhigh)",
-    "rawProvider": "Alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
-  },
-  {
-    "sourceId": "artificial-analysis",
     "benchmarkId": "mlcr_aa",
-    "rawModelName": "Muse Ember 1.1 (Max)",
+    "rawModelName": "Muse Glimmer 1.5 (Xhigh)",
     "rawProvider": "Meta",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
+    "reason": "unresolved_allowlisted_model:Muse Glimmer 1.5"
   },
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "mlcr_aa",
-    "rawModelName": "DeepSeek V4.1 Flash 1214 (Max)",
-    "rawProvider": "DeepSeek",
+    "rawModelName": "Kimi K3.2 Flash (Max)",
+    "rawProvider": "Kimi",
     "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
-  },
-  {
-    "sourceId": "artificial-analysis",
-    "benchmarkId": "mlcr_aa",
-    "rawModelName": "Qwen4 35B A3B (Xhigh)",
-    "rawProvider": "Alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
-  },
-  {
-    "sourceId": "aikido",
-    "benchmarkId": "aikido_arena",
-    "rawModelName": "DeepSeek V4.1 Flash 1214",
-    "rawProvider": "DeepSeek",
-    "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
-  },
-  {
-    "sourceId": "aikido",
-    "benchmarkId": "aikido_arena",
-    "rawModelName": "GLM-5.4",
-    "rawProvider": "Z.ai",
-    "rawHarness": null,
-    "reason": "ambiguous_mode_requires_explicit_effort:glm-5.4"
+    "reason": "unresolved_allowlisted_model:Kimi K3.2 Flash"
   },
   {
     "sourceId": "aikido",
@@ -206,6 +230,30 @@
     "rawProvider": "spacexai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Grok 4.20 (Beta Reasoning)"
+  },
+  {
+    "sourceId": "cwe-bench",
+    "benchmarkId": "cwe_bench_v2",
+    "rawModelName": "Gemini Titanium",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Gemini Titanium"
+  },
+  {
+    "sourceId": "epoch",
+    "benchmarkId": "epoch_frontiermath_t13",
+    "rawModelName": "Muse-Glimmer-1.5-30B-GGUF",
+    "rawProvider": "Meta AI",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Muse-Glimmer-1.5-30B-GGUF"
+  },
+  {
+    "sourceId": "epoch",
+    "benchmarkId": "epoch_frontiermath_t13",
+    "rawModelName": "Muse-Glimmer-1.5-30B",
+    "rawProvider": "Meta AI",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Muse-Glimmer-1.5-30B"
   },
   {
     "sourceId": "epoch",
@@ -226,18 +274,10 @@
   {
     "sourceId": "epoch",
     "benchmarkId": "epoch_frontiermath_t13",
-    "rawModelName": "muse-ember-1.1",
-    "rawProvider": "Meta AI",
+    "rawModelName": "gpt-ada",
+    "rawProvider": "OpenAI",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:muse-ember-1.1"
-  },
-  {
-    "sourceId": "epoch",
-    "benchmarkId": "epoch_frontiermath_t13",
-    "rawModelName": "Qwen4-35B-A3B",
-    "rawProvider": "Alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4-35B-A3B"
+    "reason": "unresolved_allowlisted_model:gpt-ada"
   },
   {
     "sourceId": "epoch",
@@ -434,34 +474,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_agent",
-    "rawModelName": "Muse Ember 1.1 (Max)",
-    "rawProvider": "meta",
+    "rawModelName": "Kimi K3.2 Flash (Max)",
+    "rawProvider": "moonshot",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_agent",
-    "rawModelName": "Qwen4-35B-A3B",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4-35B-A3B"
+    "reason": "unresolved_allowlisted_model:Kimi K3.2 Flash"
   },
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_agent_work",
-    "rawModelName": "Muse Ember 1.1 (Max)",
-    "rawProvider": "meta",
+    "rawModelName": "Kimi K3.2 Flash (Max)",
+    "rawProvider": "moonshot",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_agent_work",
-    "rawModelName": "Qwen4-35B-A3B",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4-35B-A3B"
+    "reason": "unresolved_allowlisted_model:Kimi K3.2 Flash"
   },
   {
     "sourceId": "lmarena",
@@ -482,18 +506,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Grok 4.20 Multi-Agent Beta (0309)",
-    "rawProvider": "xai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Grok 4.20 Multi-Agent Beta"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Qwen3.5-Max-Preview",
     "rawProvider": "alibaba",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Qwen3.5-Max-Preview"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Grok 4.20 Multi-Agent Beta (0309)",
+    "rawProvider": "xai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Grok 4.20 Multi-Agent Beta"
   },
   {
     "sourceId": "lmarena",
@@ -674,26 +698,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Qwen3-Max (2025-09-23)",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3-Max"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Qwen3-Max-Preview",
     "rawProvider": "alibaba",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Qwen3-Max-Preview"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Kimi K2.5 (Instant)",
-    "rawProvider": "moonshot",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Kimi K2.5 (Instant)"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Claude 3.7 Sonnet (Thinking 32K, 20250219)",
-    "rawProvider": "anthropic",
-    "rawHarness": null,
-    "reason": "manual_token_budget_distinct_from_effort:32K"
   },
   {
     "sourceId": "lmarena",
@@ -706,10 +722,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Qwen3-Max (2025-09-23)",
-    "rawProvider": "alibaba",
+    "rawModelName": "Claude 3.7 Sonnet (Thinking 32K, 20250219)",
+    "rawProvider": "anthropic",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3-Max"
+    "reason": "manual_token_budget_distinct_from_effort:32K"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Kimi K2.5 (Instant)",
+    "rawProvider": "moonshot",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Kimi K2.5 (Instant)"
   },
   {
     "sourceId": "lmarena",
@@ -738,18 +762,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "DeepSeek-R1 (0528)",
-    "rawProvider": "deepseek",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:DeepSeek-R1"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "DeepSeek-V3.1",
     "rawProvider": "deepseek",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:DeepSeek-V3.1"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "DeepSeek-R1 (0528)",
+    "rawProvider": "deepseek",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:DeepSeek-R1"
   },
   {
     "sourceId": "lmarena",
@@ -834,18 +858,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "GLM-4.5",
-    "rawProvider": "zai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GLM-4.5"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Kimi K2 Preview (0711)",
     "rawProvider": "moonshot",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Kimi K2 Preview"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "GLM-4.5",
+    "rawProvider": "zai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-4.5"
   },
   {
     "sourceId": "lmarena",
@@ -898,18 +922,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Qwen3.5-27B",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3.5-27B"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Gemini 1.5 Pro (002)",
     "rawProvider": "google",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Gemini 1.5 Pro (002)"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Qwen3.5-27B",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3.5-27B"
   },
   {
     "sourceId": "lmarena",
@@ -994,6 +1018,14 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Qwen3-VL-235B-A22B-Thinking",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3-VL-235B-A22B"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "GPT-4o (2024-05-13)",
     "rawProvider": "openai",
     "rawHarness": null,
@@ -1006,14 +1038,6 @@
     "rawProvider": "openai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:o4-mini"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Qwen3-VL-235B-A22B-Thinking",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3-VL-235B-A22B"
   },
   {
     "sourceId": "lmarena",
@@ -1146,18 +1170,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "DeepSeek-V2.5 (1210)",
-    "rawProvider": "deepseek",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:DeepSeek-V2.5"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "GLM-4.5V",
     "rawProvider": "zai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GLM-4.5V"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "DeepSeek-V2.5 (1210)",
+    "rawProvider": "deepseek",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:DeepSeek-V2.5"
   },
   {
     "sourceId": "lmarena",
@@ -1978,18 +2002,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_factuality",
-    "rawModelName": "GPT-5 mini (High)",
-    "rawProvider": "openai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GPT-5 mini"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_factuality",
     "rawModelName": "GLM-4.5-Air",
     "rawProvider": "zai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GLM-4.5-Air"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_factuality",
+    "rawModelName": "GPT-5 mini (High)",
+    "rawProvider": "openai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GPT-5 mini"
   },
   {
     "sourceId": "lmarena",
@@ -2026,26 +2050,10 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_webdev",
-    "rawModelName": "DeepSeek-V4.1-Flash-20261214 (Max)",
-    "rawProvider": "deepseek",
+    "rawModelName": "Kimi K3.2 Flash (Max)",
+    "rawProvider": "moonshot",
     "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@20261214"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_webdev",
-    "rawModelName": "Muse Ember 1.1 (Max)",
-    "rawProvider": "meta",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_webdev",
-    "rawModelName": "Qwen4-35B-A3B",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4-35B-A3B"
+    "reason": "unresolved_allowlisted_model:Kimi K3.2 Flash"
   },
   {
     "sourceId": "lmarena",
@@ -2216,100 +2224,44 @@
     "reason": "unresolved_allowlisted_model:Gemini 2.5 Pro"
   },
   {
-    "sourceId": "livebench",
-    "benchmarkId": "livebench_long_agentic",
-    "rawModelName": "DeepSeek V4.1 Flash 1214",
-    "rawProvider": "DeepSeek",
+    "sourceId": "vals",
+    "benchmarkId": "vals_code_migration",
+    "rawModelName": "meta/muse-glimmer-1.5-30b",
+    "rawProvider": "meta",
     "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
-  },
-  {
-    "sourceId": "livebench",
-    "benchmarkId": "livebench_long_agentic",
-    "rawModelName": "Muse Ember 1.1",
-    "rawProvider": "Meta",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
-  },
-  {
-    "sourceId": "livebench",
-    "benchmarkId": "livebench_long_agentic",
-    "rawModelName": "Qwen4-35B-A3B",
-    "rawProvider": "Alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4-35B-A3B"
+    "reason": "unresolved_allowlisted_model:muse-glimmer-1.5-30b"
   },
   {
     "sourceId": "vals",
     "benchmarkId": "vals_emb",
-    "rawModelName": "meta/muse-ember-1-1",
+    "rawModelName": "meta/muse-glimmer-1.5-30b",
     "rawProvider": "meta",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:muse-ember-1-1"
-  },
-  {
-    "sourceId": "vals",
-    "benchmarkId": "vals_emb",
-    "rawModelName": "deepseek/deepseek-v4.1-flash-1214",
-    "rawProvider": "deepseek",
-    "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
+    "reason": "unresolved_allowlisted_model:muse-glimmer-1.5-30b"
   },
   {
     "sourceId": "vals",
     "benchmarkId": "vals_finance_agent",
-    "rawModelName": "deepseek/deepseek-v4.1-flash-1214",
-    "rawProvider": "deepseek",
-    "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
-  },
-  {
-    "sourceId": "vals",
-    "benchmarkId": "vals_finance_agent",
-    "rawModelName": "meta/muse-ember-1-1",
+    "rawModelName": "meta/muse-glimmer-1.5-30b",
     "rawProvider": "meta",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:muse-ember-1-1"
+    "reason": "unresolved_allowlisted_model:muse-glimmer-1.5-30b"
   },
   {
     "sourceId": "vals",
     "benchmarkId": "vals_legal_research",
-    "rawModelName": "meta/muse-ember-1-1",
+    "rawModelName": "openai/astra-for-law",
+    "rawProvider": "openai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:astra-for-law"
+  },
+  {
+    "sourceId": "vals",
+    "benchmarkId": "vals_legal_research",
+    "rawModelName": "meta/muse-glimmer-1.5-30b",
     "rawProvider": "meta",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:muse-ember-1-1"
-  },
-  {
-    "sourceId": "vals",
-    "benchmarkId": "vals_legal_research",
-    "rawModelName": "zai/glm-legal",
-    "rawProvider": "zai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:glm-legal"
-  },
-  {
-    "sourceId": "vals",
-    "benchmarkId": "vals_legal_research",
-    "rawModelName": "DeepSeek V4",
-    "rawProvider": "deepseek",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:DeepSeek V4"
-  },
-  {
-    "sourceId": "vals",
-    "benchmarkId": "vals_legal_research",
-    "rawModelName": "kimi/kimi-k2.5-thinking",
-    "rawProvider": "kimi",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:kimi-k2.5"
-  },
-  {
-    "sourceId": "vals",
-    "benchmarkId": "vals_legal_research",
-    "rawModelName": "alibaba/qwen3.6-plus",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:qwen3.6-plus"
+    "reason": "unresolved_allowlisted_model:muse-glimmer-1.5-30b"
   },
   {
     "sourceId": "vals",
@@ -2529,19 +2481,27 @@
   },
   {
     "sourceId": "vals",
-    "benchmarkId": "vals_tax_agent",
-    "rawModelName": "deepseek/deepseek-v4.1-flash-1214",
-    "rawProvider": "deepseek",
+    "benchmarkId": "vals_mystery_mechanism",
+    "rawModelName": "meta/muse-glimmer-1.5-30b",
+    "rawProvider": "meta",
     "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
+    "reason": "unresolved_allowlisted_model:muse-glimmer-1.5-30b"
   },
   {
     "sourceId": "vals",
     "benchmarkId": "vals_tax_agent",
-    "rawModelName": "meta/muse-ember-1-1",
+    "rawModelName": "openai/astra-for-law",
+    "rawProvider": "openai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:astra-for-law"
+  },
+  {
+    "sourceId": "vals",
+    "benchmarkId": "vals_tax_agent",
+    "rawModelName": "meta/muse-glimmer-1.5-30b",
     "rawProvider": "meta",
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:muse-ember-1-1"
+    "reason": "unresolved_allowlisted_model:muse-glimmer-1.5-30b"
   },
   {
     "sourceId": "vals",
@@ -2966,14 +2926,6 @@
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:grok-4-fast"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_gamedev",
-    "rawModelName": "glm-5.4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "ambiguous_mode_requires_explicit_effort:glm-5.4"
   },
   {
     "sourceId": "designarena",
@@ -3474,18 +3426,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "gemini-2.5-flash-preview-09-2025",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:gemini-2.5-flash-preview-09-2025"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_svg",
     "rawModelName": "grok-4",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:grok-4"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_svg",
+    "rawModelName": "gemini-2.5-flash-preview-09-2025",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:gemini-2.5-flash-preview-09-2025"
   },
   {
     "sourceId": "designarena",
@@ -3562,14 +3514,6 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "muse-ember-1.1",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:muse-ember-1.1"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "qwen3.8-max-preview",
     "rawProvider": null,
     "rawHarness": null,
@@ -3578,26 +3522,10 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "glm-5.4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "ambiguous_mode_requires_explicit_effort:glm-5.4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "glm-5-turbo",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:glm-5-turbo"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
-    "rawModelName": "qwen4-35b-a3b",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:qwen4-35b-a3b"
   },
   {
     "sourceId": "designarena",
@@ -3730,18 +3658,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "claude-opus-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-opus-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "claude-opus-4-1-20250805",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-opus-4-1"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "claude-opus-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-opus-4"
   },
   {
     "sourceId": "designarena",
@@ -4106,14 +4034,6 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
-    "rawModelName": "DeepSeek V4.1 Flash 1214",
-    "rawProvider": "deepseek",
-    "rawHarness": null,
-    "reason": "unverified_revision_date:deepseek-v4.1-flash@1214"
-  },
-  {
-    "sourceId": "tonebench",
-    "benchmarkId": "tonebench_writing",
     "rawModelName": "GPT-5.6 Terra",
     "rawProvider": "openai",
     "rawHarness": null,
@@ -4126,22 +4046,6 @@
     "rawProvider": "openai",
     "rawHarness": null,
     "reason": "unsupported_or_unknown_effort:ultra"
-  },
-  {
-    "sourceId": "tonebench",
-    "benchmarkId": "tonebench_writing",
-    "rawModelName": "Muse Ember 1.1",
-    "rawProvider": "meta",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Muse Ember 1.1"
-  },
-  {
-    "sourceId": "tonebench",
-    "benchmarkId": "tonebench_writing",
-    "rawModelName": "Qwen4 35B A3B",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen4 35B A3B"
   },
   {
     "sourceId": "tonebench",
@@ -4178,18 +4082,18 @@
   {
     "sourceId": "tonebench",
     "benchmarkId": "tonebench_writing",
-    "rawModelName": "GLM-4.7",
-    "rawProvider": "zhipu",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GLM-4.7"
-  },
-  {
-    "sourceId": "tonebench",
-    "benchmarkId": "tonebench_writing",
     "rawModelName": "GLM-4.6",
     "rawProvider": "zhipu",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GLM-4.6"
+  },
+  {
+    "sourceId": "tonebench",
+    "benchmarkId": "tonebench_writing",
+    "rawModelName": "GLM-4.7",
+    "rawProvider": "zhipu",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-4.7"
   },
   {
     "sourceId": "tonebench",

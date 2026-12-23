@@ -322,7 +322,7 @@ function isPostV2FrontierSlug(provider: ProviderId, slug: string): boolean {
       if (major >= 5 || (major === 4 && minor >= 1)) return true;
       if (major === 4 && minor === 0 && /-(?:pro|flash|ultra|flash-lite)$/.test(slug)) return true;
     }
-    return /^gemini-4-(?!hydrogen$|argon$|carbon$|neon$|pro$|flash$|ultra$)[a-z]{3,}(?:-(?:lite|flash|pro|ultra))?$/.test(
+    return /^gemini-(?:4-)?(?!hydrogen$|argon$|carbon$|neon$|helium$|pro$|flash$|ultra$|nano$|lite$|live$|voice$|image$|video$|audio$|music$|learn$|code$|gemma$)[a-z]{4,}(?:-(?:lite|flash|pro|ultra))?$/.test(
       slug,
     );
   }
@@ -346,7 +346,11 @@ function isPostV2FrontierSlug(provider: ProviderId, slug: string): boolean {
       return major >= 2 || (major === 1 && minor >= 4);
     }
     const museKnown = slug.match(/^muse-(?:ember|wonder)-(\d+)(?:\.(\d+))?$/);
-    if (museKnown) return Number(museKnown[1]) >= 2;
+    if (museKnown) {
+      const major = Number(museKnown[1]);
+      const minor = museKnown[2] !== undefined ? Number(museKnown[2]) : 0;
+      return major >= 2 || (major === 1 && minor >= 1);
+    }
     const museNamed = slug.match(/^muse-(?!spark-|ember-|wonder-)[a-z]{3,}-(\d+)(?:\.(\d+))?$/);
     if (museNamed) return Number(museNamed[1]) >= 1;
     return /^muse-(?:[2-9]|\d{2,})(?:\.\d+)?$/.test(slug);

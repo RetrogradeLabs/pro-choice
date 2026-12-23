@@ -92,8 +92,8 @@ export const pricingAdapter: SourceAdapter = {
         firstPartyProvider === "deepseek" &&
         /^(?:deepseek\/)?deepseek-(?:flash|v4\.1-flash)$/i.test(trimmedKey)
       ) {
-        targetSlug = "deepseek-v4.1-flash-1017";
-        resolvedReleaseDate = "2026-10-17";
+        targetSlug = "deepseek-v4.1-flash-1214";
+        resolvedReleaseDate = "2026-12-14";
       } else if (
         firstPartyProvider === "deepseek" &&
         /^(?:deepseek\/)?deepseek-v4-pro$/i.test(trimmedKey)

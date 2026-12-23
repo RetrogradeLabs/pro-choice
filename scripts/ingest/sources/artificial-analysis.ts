@@ -89,12 +89,11 @@ interface AaEvalModel {
   deprecated?: boolean;
   creator?: { name?: string };
   effort?: { slug?: string; label?: string } | null;
-  briefcaseElo?: number | null;
-  briefcaseBreakdown?: {
-    elo?: number | null;
-    lower95ci?: number | null;
-    upper95ci?: number | null;
-  } | null;
+  score?: number | null;
+  lower95ci?: number | null;
+  upper95ci?: number | null;
+  elo?: number | null;
+  confidenceInterval?: string | null;
 }
 
 interface BoundedScoreSpec {
@@ -250,6 +249,15 @@ function isAaFallbackRoutingLabel(
   );
 }
 
+function isAaCrossModelFallbackLabel(
+  name: string | null,
+  suffix: unknown,
+  effortSlug: unknown,
+): boolean {
+  const joined = `${name ?? ""} ${cleanString(suffix) ?? ""} ${cleanString(effortSlug) ?? ""}`;
+  return /\bfallback\b/i.test(joined) && !isAaFallbackRoutingLabel(name, suffix, effortSlug);
+}
+
 function normalizeAaBaseModelName(name: string | null): string | null {
   if (!name) return null;
   const cleaned = name
@@ -397,37 +405,80 @@ function numericDisagrees(a: number | null, b: number | null, tol = 1e-4): boole
 }
 
 interface AccumulatedInterval {
-  elo?: number | null;
+  elo: number | null;
   lower95ci: number | null;
   upper95ci: number | null;
   hasComplete: boolean;
+  exactBounds: boolean;
+  zeroWidthCi: boolean;
 }
 
-// Retain every seen partial or complete CI bound across duplicate rows so conflicts fire order-independently
-function mergeIntervalBounds(
+type ParsedDeltaCi =
+  | { kind: "bounds"; loDelta: number; hiDelta: number }
+  | { kind: "zero" }
+  | { kind: "invalid" };
+
+function parseBriefcaseDeltaCi(raw: unknown): ParsedDeltaCi {
+  if (typeof raw !== "string") return { kind: "invalid" };
+  const match = raw.trim().match(/^-(\d+(?:\.\d+)?)\s*\/\s*\+(\d+(?:\.\d+)?)$/);
+  if (!match?.[1] || !match[2]) return { kind: "invalid" };
+  const loDelta = Number(match[1]);
+  const hiDelta = Number(match[2]);
+  if (!Number.isFinite(loDelta) || !Number.isFinite(hiDelta) || loDelta < 0 || hiDelta < 0) {
+    return { kind: "invalid" };
+  }
+  if (loDelta === 0 && hiDelta === 0) return { kind: "zero" };
+  return { kind: "bounds", loDelta, hiDelta };
+}
+
+// Reconcile exact float bounds from initialModels with rounded "-lo / +hi" deltas from the full models table
+function mergeBriefcaseInterval(
   prev: AccumulatedInterval | null | undefined,
-  next:
-    | { elo?: number | null; lower95ci?: number | null; upper95ci?: number | null }
-    | null
-    | undefined,
+  next: {
+    elo: number | null;
+    lower95ci: number | null;
+    upper95ci: number | null;
+    exactBounds: boolean;
+    zeroWidthCi: boolean;
+    invalidCi: boolean;
+  },
 ): { chosen: AccumulatedInterval | null; conflict: boolean } {
+  const pElo = parseNumeric(prev?.elo);
+  const nElo = parseNumeric(next.elo);
+  const elo = pElo ?? nElo;
   const pLow = parseNumeric(prev?.lower95ci);
   const pHigh = parseNumeric(prev?.upper95ci);
-  const nLow = parseNumeric(next?.lower95ci);
-  const nHigh = parseNumeric(next?.upper95ci);
-  const nextComplete = nLow !== null && nHigh !== null && nHigh > nLow;
-  const nextInvalidComplete = nLow !== null && nHigh !== null && nHigh <= nLow;
-  const conflict =
-    numericDisagrees(pLow, nLow) || numericDisagrees(pHigh, nHigh) || nextInvalidComplete;
-  const lower95ci = pLow ?? nLow;
-  const upper95ci = pHigh ?? nHigh;
+  const nLow = parseNumeric(next.lower95ci);
+  const nHigh = parseNumeric(next.upper95ci);
+
+  let conflict = next.invalidCi || numericDisagrees(pElo, nElo);
+  const nextComplete = !next.zeroWidthCi && nLow !== null && nHigh !== null && nHigh > nLow;
+  const nextInvalidBounds = !next.zeroWidthCi && nLow !== null && nHigh !== null && nHigh <= nLow;
+  if (nextInvalidBounds) conflict = true;
+
+  const boundTol = prev?.exactBounds && next.exactBounds ? 1e-4 : 0.6;
+  if (numericDisagrees(pLow, nLow, boundTol) || numericDisagrees(pHigh, nHigh, boundTol)) {
+    conflict = true;
+  }
+  if ((prev?.zeroWidthCi && nextComplete) || (prev?.hasComplete && next.zeroWidthCi)) {
+    conflict = true;
+  }
+
+  const preferNext =
+    nextComplete && (!prev?.hasComplete || (next.exactBounds && !prev.exactBounds));
+  const lower95ci = preferNext ? nLow : (pLow ?? nLow);
+  const upper95ci = preferNext ? nHigh : (pHigh ?? nHigh);
+  const exactBounds = preferNext
+    ? next.exactBounds
+    : Boolean(prev?.exactBounds) || (next.exactBounds && nextComplete);
   const hasComplete = Boolean(prev?.hasComplete) || nextComplete;
-  const elo = parseNumeric(next?.elo) ?? parseNumeric(prev?.elo);
-  if (lower95ci === null && upper95ci === null && elo === null) {
+  const zeroWidthCi = !hasComplete && (Boolean(prev?.zeroWidthCi) || next.zeroWidthCi);
+
+  if (elo === null && lower95ci === null && upper95ci === null && !zeroWidthCi) {
     return { chosen: null, conflict };
   }
   return {
-    chosen: { elo, lower95ci, upper95ci, hasComplete },
+    chosen: { elo, lower95ci, upper95ci, hasComplete, exactBounds, zeroWidthCi },
     conflict,
   };
 }
@@ -463,8 +514,8 @@ export const artificialAnalysisAdapter: SourceAdapter = {
       return partitionStats[bmId]!;
     };
 
-    type MergedEvalRow = Omit<AaEvalModel, "briefcaseBreakdown"> & {
-      briefcaseBreakdown?: AccumulatedInterval | null;
+    type MergedEvalRow = AaEvalModel & {
+      briefcaseInterval?: AccumulatedInterval | null;
       rowConflict?: boolean;
     };
 
@@ -473,7 +524,7 @@ export const artificialAnalysisAdapter: SourceAdapter = {
     const evalIdsByPage = new Map<string, Set<string>>();
     const briefcaseRows: MergedEvalRow[] = [];
 
-    // Keep Elo eval rows isolated per page while detecting same-page and cross-page conflicts order-independently
+    // Parse initialModels (exact float CIs + structured effort metadata) and models (full 300+ leaderboard table)
     const ingestEvalPage = (
       res: PromiseSettledResult<string>,
       bmId: "aa_briefcase",
@@ -494,16 +545,14 @@ export const artificialAnalysisAdapter: SourceAdapter = {
         return 0;
       }
       const evalChunks = parseRscFlightChunks(rsc);
-      const arr = [
-        ...extractModelArrayByKey(rsc, "models", evalChunks),
-        ...extractModelArrayByKey(rsc, "initialModels", evalChunks),
-      ] as AaEvalModel[];
+      const initArr = extractModelArrayByKey(rsc, "initialModels", evalChunks) as AaEvalModel[];
+      const modelsArr = extractModelArrayByKey(rsc, "models", evalChunks) as AaEvalModel[];
       const pageRowById = new Map<string, MergedEvalRow>();
 
-      for (const ev of arr) {
-        if (!ev || typeof ev !== "object") continue;
+      const processRow = (ev: AaEvalModel, fromInitialModels: boolean): void => {
+        if (!ev || typeof ev !== "object") return;
         const evId = cleanString(ev.id);
-        if (!evId) continue;
+        if (!evId) return;
         const evCreator = cleanString(ev.creator?.name);
         const malformedEffortObj =
           ev.effort !== undefined &&
@@ -521,21 +570,57 @@ export const artificialAnalysisAdapter: SourceAdapter = {
           );
           st.attempted++;
           st.rejected++;
-          continue;
+          return;
         }
-        pageIds.add(evId);
+        // Grant structured effort-provenance join only to initialModels rows that carry AA's effort object schema
+        if (fromInitialModels) {
+          pageIds.add(evId);
+        }
 
         const prevRow = pageRowById.get(evId);
-        const topBcElo = parseNumeric(ev.briefcaseElo);
-        const breakdownBcElo = parseNumeric(ev.briefcaseBreakdown?.elo);
-        const prevBcElo = parseNumeric(prevRow?.briefcaseElo ?? prevRow?.briefcaseBreakdown?.elo);
-        const nextBcElo = topBcElo ?? breakdownBcElo;
-        const bcInterval = mergeIntervalBounds(prevRow?.briefcaseBreakdown, ev.briefcaseBreakdown);
-        const metricConflict =
-          Boolean(prevRow?.rowConflict) ||
-          numericDisagrees(topBcElo, breakdownBcElo) ||
-          numericDisagrees(prevBcElo, nextBcElo) ||
-          bcInterval.conflict;
+        const rawElo = fromInitialModels ? parseNumeric(ev.score) : parseNumeric(ev.elo);
+        let lower95ci: number | null = null;
+        let upper95ci: number | null = null;
+        let zeroWidthCi = false;
+        let invalidCi = false;
+
+        if (fromInitialModels) {
+          lower95ci = parseNumeric(ev.lower95ci);
+          upper95ci = parseNumeric(ev.upper95ci);
+          if (
+            rawElo !== null &&
+            lower95ci !== null &&
+            upper95ci !== null &&
+            lower95ci === upper95ci &&
+            Math.abs(lower95ci - rawElo) <= 1e-4
+          ) {
+            zeroWidthCi = true;
+          }
+        } else if (
+          rawElo !== null &&
+          ev.confidenceInterval !== undefined &&
+          ev.confidenceInterval !== null
+        ) {
+          const parsedCi = parseBriefcaseDeltaCi(ev.confidenceInterval);
+          if (parsedCi.kind === "bounds") {
+            lower95ci = rawElo - parsedCi.loDelta;
+            upper95ci = rawElo + parsedCi.hiDelta;
+          } else if (parsedCi.kind === "zero") {
+            zeroWidthCi = true;
+          } else {
+            invalidCi = true;
+          }
+        }
+
+        const bcInterval = mergeBriefcaseInterval(prevRow?.briefcaseInterval, {
+          elo: rawElo,
+          lower95ci,
+          upper95ci,
+          exactBounds: fromInitialModels,
+          zeroWidthCi,
+          invalidCi,
+        });
+        const metricConflict = Boolean(prevRow?.rowConflict) || bcInterval.conflict;
 
         const resolvedCreator = ev.creator?.name ? ev.creator : prevRow?.creator;
         pageRowById.set(evId, {
@@ -545,8 +630,7 @@ export const artificialAnalysisAdapter: SourceAdapter = {
           suffix: cleanString(ev.suffix) ?? prevRow?.suffix ?? null,
           ...(resolvedCreator ? { creator: resolvedCreator } : {}),
           effort: ev.effort?.slug ? ev.effort : (prevRow?.effort ?? null),
-          briefcaseElo: nextBcElo ?? prevBcElo ?? null,
-          briefcaseBreakdown: bcInterval.chosen,
+          briefcaseInterval: bcInterval.chosen,
           rowConflict: metricConflict,
         });
 
@@ -561,7 +645,11 @@ export const artificialAnalysisAdapter: SourceAdapter = {
         if (typeof ev.releaseDate === "string") {
           parseIsoDate(ev.releaseDate, nowIso);
         }
-      }
+      };
+
+      for (const ev of initArr) processRow(ev, true);
+      for (const ev of modelsArr) processRow(ev, false);
+
       for (const mergedRow of pageRowById.values()) {
         targetRows.push(mergedRow);
       }
@@ -756,14 +844,18 @@ export const artificialAnalysisAdapter: SourceAdapter = {
       const evId = cleanString(ev.id);
       const evName = cleanString(ev.name);
       if (!evId || !evName) continue;
-      const bc = ev.briefcaseBreakdown;
-      const bcElo = parseNumeric(ev.briefcaseElo ?? bc?.elo);
+      const bc = ev.briefcaseInterval;
+      const bcElo = parseNumeric(bc?.elo);
       if (bcElo === null) continue;
 
       const st = ensureStat("aa_briefcase");
       st.attempted++;
       const ident = evalIdentityById.get(evId);
-      if (ident?.gatedDaybreak) {
+      if (
+        ident?.gatedDaybreak ||
+        bc?.zeroWidthCi ||
+        isAaCrossModelFallbackLabel(evName, ev.suffix, ev.effort?.slug)
+      ) {
         st.excluded++;
         continue;
       }
