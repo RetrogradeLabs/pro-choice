@@ -43,7 +43,7 @@
         </g>
       </g>
       <text x="61" y="29" class="wordmark">prochoice</text>
-      <text x="932" y="28" text-anchor="end" class="meta">6 indices · 47 benchmarks · 2026-12-23</text>
+      <text x="932" y="28" text-anchor="end" class="meta">6 indices · 47 benchmarks · 2026-12-24</text>
       <line x1="0" y1="48" x2="960" y2="48" class="hairline" />
     </g>
 
@@ -58,16 +58,16 @@
       <text x="28" y="73" class="tagline">code migration, and live agentic coding.</text>
 
       <g transform="translate(0, -40)">
-        <path class="spark-area" d="M348 100 L375 95.3 L380.9 89 L390.4 84.2 L401.8 78.9 L405.1 76.8 L410.6 75.3 L412.5 74.4 L412.6 72.7 L436.2 71.9 L448 70 L448 100 L348 100 Z" />
-        <path class="spark-line" d="M348 100 L375 95.3 L380.9 89 L390.4 84.2 L401.8 78.9 L405.1 76.8 L410.6 75.3 L412.5 74.4 L412.6 72.7 L436.2 71.9 L448 70" />
+        <path class="spark-area" d="M348 100 L375 95.3 L381.6 89.1 L390.4 84.2 L401.8 78.9 L405.1 76.8 L410.6 75.2 L412.5 74.4 L412.6 72.7 L417.4 70.2 L448 70 L448 100 L348 100 Z" />
+        <path class="spark-line" d="M348 100 L375 95.3 L381.6 89.1 L390.4 84.2 L401.8 78.9 L405.1 76.8 L410.6 75.2 L412.5 74.4 L412.6 72.7 L417.4 70.2 L448 70" />
         <circle cx="348" cy="100" r="1.8" class="spark-dot" />
         <circle cx="375" cy="95.3" r="1.8" class="spark-dot" />
-        <circle cx="380.9" cy="89" r="1.8" class="spark-dot" />
+        <circle cx="381.6" cy="89.1" r="1.8" class="spark-dot" />
         <circle cx="390.4" cy="84.2" r="1.8" class="spark-dot" />
         <circle cx="401.8" cy="78.9" r="1.8" class="spark-dot" />
         <circle cx="405.1" cy="76.8" r="1.8" class="spark-dot" />
-        <circle cx="410.6" cy="75.3" r="1.8" class="spark-dot" />
-        <circle cx="436.2" cy="71.9" r="1.8" class="spark-dot" />
+        <circle cx="410.6" cy="75.2" r="1.8" class="spark-dot" />
+        <circle cx="417.4" cy="70.2" r="1.8" class="spark-dot" />
         <circle cx="448" cy="70" r="2.8" class="spark-end" />
       </g>
 
@@ -76,12 +76,12 @@
       <text x="28" y="116" class="label">Top score</text>
       <circle cx="105" cy="112" r="3.1" fill="#ff7769" />
       <text x="116" y="116" clip-path="url(#name-clip)"><tspan class="top-name">Claude Fable 5.2</tspan><tspan dx="7" class="effort">Max</tspan></text>
-      <text x="452" y="116" text-anchor="end" class="top-val">90.0 · $32.6</text>
+      <text x="452" y="116" text-anchor="end" class="top-val">90.0 · $32.7</text>
 
       <text x="28" y="139" class="label">Best value</text>
       <circle cx="105" cy="135" r="3.1" fill="#ff7769" />
-      <text x="116" y="139" clip-path="url(#name-clip)"><tspan class="sec-name">Claude Opus 5.6</tspan><tspan dx="7" class="effort">Low</tspan></text>
-      <text x="452" y="139" text-anchor="end" class="sec-val">84.0 · $1.44</text>
+      <text x="116" y="139" clip-path="url(#name-clip)"><tspan class="sec-name">Claude Opus 5.6</tspan><tspan dx="7" class="effort">High</tspan></text>
+      <text x="452" y="139" text-anchor="end" class="sec-val">89.6 · $2.20</text>
     </g>
 
     <g id="cell-writing" transform="translate(480, 48)">
@@ -90,11 +90,11 @@
       <text x="28" y="73" class="tagline">private held-out long-form scripts.</text>
 
       <g transform="translate(-480, -40)">
-        <path class="spark-area" d="M828 100 L874 86.3 L912.2 71.9 L928 70 L928 100 L828 100 Z" />
-        <path class="spark-line" d="M828 100 L874 86.3 L912.2 71.9 L928 70" />
+        <path class="spark-area" d="M828 100 L874 86.6 L912.2 72.8 L928 70 L928 100 L828 100 Z" />
+        <path class="spark-line" d="M828 100 L874 86.6 L912.2 72.8 L928 70" />
         <circle cx="828" cy="100" r="1.8" class="spark-dot" />
-        <circle cx="874" cy="86.3" r="1.8" class="spark-dot" />
-        <circle cx="912.2" cy="71.9" r="1.8" class="spark-dot" />
+        <circle cx="874" cy="86.6" r="1.8" class="spark-dot" />
+        <circle cx="912.2" cy="72.8" r="1.8" class="spark-dot" />
         <circle cx="928" cy="70" r="2.8" class="spark-end" />
       </g>
 
@@ -103,12 +103,12 @@
       <text x="28" y="116" class="label">Top score</text>
       <rect x="102.2" y="109.2" width="5.6" height="5.6" fill="#2ac5a8" />
       <text x="116" y="116" clip-path="url(#name-clip)"><tspan class="top-name">GPT-6.3 Astra</tspan><tspan dx="7" class="effort">Max</tspan></text>
-      <text x="452" y="116" text-anchor="end" class="top-val">79.5 · $0.24</text>
+      <text x="452" y="116" text-anchor="end" class="top-val">80.5 · $0.24</text>
 
       <text x="28" y="139" class="label">Best value</text>
       <polygon points="105,131.6 108.4,137.8 101.6,137.8" fill="#6aa9ff" />
       <text x="116" y="139" clip-path="url(#name-clip)"><tspan class="sec-name">Gemini 4 Carbon</tspan><tspan dx="7" class="effort">High</tspan></text>
-      <text x="452" y="139" text-anchor="end" class="sec-val">77.3 · $0.12</text>
+      <text x="452" y="139" text-anchor="end" class="sec-val">77.2 · $0.12</text>
     </g>
 
     <g id="cell-design" transform="translate(0, 209.5)">
@@ -117,15 +117,15 @@
       <text x="28" y="73" class="tagline">mobile app, and slide blind arenas.</text>
 
       <g transform="translate(0, -200)">
-        <path class="spark-area" d="M348 260 L367 255.8 L367.8 248.3 L398.1 245.6 L403.6 242.1 L413.5 240.6 L427.3 239.5 L448 230 L448 260 L348 260 Z" />
-        <path class="spark-line" d="M348 260 L367 255.8 L367.8 248.3 L398.1 245.6 L403.6 242.1 L413.5 240.6 L427.3 239.5 L448 230" />
+        <path class="spark-area" d="M348 260 L367 254.4 L367.8 247.3 L398.2 244.8 L403.6 241.6 L413.6 240.1 L427.3 239.3 L448 230 L448 260 L348 260 Z" />
+        <path class="spark-line" d="M348 260 L367 254.4 L367.8 247.3 L398.2 244.8 L403.6 241.6 L413.6 240.1 L427.3 239.3 L448 230" />
         <circle cx="348" cy="260" r="1.8" class="spark-dot" />
-        <circle cx="367" cy="255.8" r="1.8" class="spark-dot" />
-        <circle cx="367.8" cy="248.3" r="1.8" class="spark-dot" />
-        <circle cx="398.1" cy="245.6" r="1.8" class="spark-dot" />
-        <circle cx="403.6" cy="242.1" r="1.8" class="spark-dot" />
-        <circle cx="413.5" cy="240.6" r="1.8" class="spark-dot" />
-        <circle cx="427.3" cy="239.5" r="1.8" class="spark-dot" />
+        <circle cx="367" cy="254.4" r="1.8" class="spark-dot" />
+        <circle cx="367.8" cy="247.3" r="1.8" class="spark-dot" />
+        <circle cx="398.2" cy="244.8" r="1.8" class="spark-dot" />
+        <circle cx="403.6" cy="241.6" r="1.8" class="spark-dot" />
+        <circle cx="413.6" cy="240.1" r="1.8" class="spark-dot" />
+        <circle cx="427.3" cy="239.3" r="1.8" class="spark-dot" />
         <circle cx="448" cy="230" r="2.8" class="spark-end" />
       </g>
 
@@ -134,7 +134,7 @@
       <text x="28" y="116" class="label">Top score</text>
       <rect x="102.2" y="109.2" width="5.6" height="5.6" fill="#2ac5a8" />
       <text x="116" y="116" clip-path="url(#name-clip)"><tspan class="top-name">GPT-6.3 Astra</tspan><tspan dx="7" class="effort">Max</tspan></text>
-      <text x="452" y="116" text-anchor="end" class="top-val">95.4 · $2.75</text>
+      <text x="452" y="116" text-anchor="end" class="top-val">95.5 · $2.75</text>
 
       <text x="28" y="139" class="label">Best value</text>
       <polygon points="105,131.4 106.1,133.9 108.6,135 106.1,136.1 105,138.6 103.9,136.1 101.4,135 103.9,133.9" fill="#63b0f5" />
@@ -148,16 +148,16 @@
       <text x="28" y="73" class="tagline">finance, legal, and enterprise research.</text>
 
       <g transform="translate(-480, -200)">
-        <path class="spark-area" d="M828 260 L865.2 259 L872.2 255.6 L874.9 252.7 L889.6 249.8 L899.2 240.9 L911.3 237.1 L926.5 236.4 L928 230 L928 260 L828 260 Z" />
-        <path class="spark-line" d="M828 260 L865.2 259 L872.2 255.6 L874.9 252.7 L889.6 249.8 L899.2 240.9 L911.3 237.1 L926.5 236.4 L928 230" />
+        <path class="spark-area" d="M828 260 L863.8 259 L870.8 255.6 L873.5 252.7 L888.1 249.7 L897.7 237.9 L909.7 237.1 L924.8 236.2 L928 230 L928 260 L828 260 Z" />
+        <path class="spark-line" d="M828 260 L863.8 259 L870.8 255.6 L873.5 252.7 L888.1 249.7 L897.7 237.9 L909.7 237.1 L924.8 236.2 L928 230" />
         <circle cx="828" cy="260" r="1.8" class="spark-dot" />
-        <circle cx="865.2" cy="259" r="1.8" class="spark-dot" />
-        <circle cx="872.2" cy="255.6" r="1.8" class="spark-dot" />
-        <circle cx="874.9" cy="252.7" r="1.8" class="spark-dot" />
-        <circle cx="889.6" cy="249.8" r="1.8" class="spark-dot" />
-        <circle cx="899.2" cy="240.9" r="1.8" class="spark-dot" />
-        <circle cx="911.3" cy="237.1" r="1.8" class="spark-dot" />
-        <circle cx="926.5" cy="236.4" r="1.8" class="spark-dot" />
+        <circle cx="863.8" cy="259" r="1.8" class="spark-dot" />
+        <circle cx="870.8" cy="255.6" r="1.8" class="spark-dot" />
+        <circle cx="873.5" cy="252.7" r="1.8" class="spark-dot" />
+        <circle cx="888.1" cy="249.7" r="1.8" class="spark-dot" />
+        <circle cx="897.7" cy="237.9" r="1.8" class="spark-dot" />
+        <circle cx="909.7" cy="237.1" r="1.8" class="spark-dot" />
+        <circle cx="924.8" cy="236.2" r="1.8" class="spark-dot" />
         <circle cx="928" cy="230" r="2.8" class="spark-end" />
       </g>
 
@@ -166,12 +166,12 @@
       <text x="28" y="116" class="label">Top score</text>
       <rect x="102.2" y="109.2" width="5.6" height="5.6" fill="#2ac5a8" />
       <text x="116" y="116" clip-path="url(#name-clip)"><tspan class="top-name">GPT-6.3 Astra</tspan><tspan dx="7" class="effort">Max</tspan></text>
-      <text x="452" y="116" text-anchor="end" class="top-val">75.8 · $8.06</text>
+      <text x="452" y="116" text-anchor="end" class="top-val">75.8 · $8.71</text>
 
       <text x="28" y="139" class="label">Best value</text>
-      <polygon points="105,131.6 108.4,137.8 101.6,137.8" fill="#6aa9ff" />
-      <text x="116" y="139" clip-path="url(#name-clip)"><tspan class="sec-name">Gemini Helium</tspan><tspan dx="7" class="effort">Extra high</tspan></text>
-      <text x="452" y="139" text-anchor="end" class="sec-val">71.0 · $3.80</text>
+      <circle cx="105" cy="135" r="3.1" fill="#ff7769" />
+      <text x="116" y="139" clip-path="url(#name-clip)"><tspan class="sec-name">Claude Opus 5.6</tspan><tspan dx="7" class="effort">High</tspan></text>
+      <text x="452" y="139" text-anchor="end" class="sec-val">70.5 · $2.20</text>
     </g>
 
     <g id="cell-cyber" transform="translate(0, 371)">
@@ -180,13 +180,12 @@
       <text x="28" y="73" class="tagline">and live attack-defense CTF matches.</text>
 
       <g transform="translate(0, -360)">
-        <path class="spark-area" d="M348 420 L359.9 411.2 L368.7 403.4 L397.9 400.9 L411.1 392.9 L448 390 L448 420 L348 420 Z" />
-        <path class="spark-line" d="M348 420 L359.9 411.2 L368.7 403.4 L397.9 400.9 L411.1 392.9 L448 390" />
+        <path class="spark-area" d="M348 420 L372.1 411.2 L390.1 403.4 L402.9 402.3 L448 390 L448 420 L348 420 Z" />
+        <path class="spark-line" d="M348 420 L372.1 411.2 L390.1 403.4 L402.9 402.3 L448 390" />
         <circle cx="348" cy="420" r="1.8" class="spark-dot" />
-        <circle cx="359.9" cy="411.2" r="1.8" class="spark-dot" />
-        <circle cx="368.7" cy="403.4" r="1.8" class="spark-dot" />
-        <circle cx="397.9" cy="400.9" r="1.8" class="spark-dot" />
-        <circle cx="411.1" cy="392.9" r="1.8" class="spark-dot" />
+        <circle cx="372.1" cy="411.2" r="1.8" class="spark-dot" />
+        <circle cx="390.1" cy="403.4" r="1.8" class="spark-dot" />
+        <circle cx="402.9" cy="402.3" r="1.8" class="spark-dot" />
         <circle cx="448" cy="390" r="2.8" class="spark-end" />
       </g>
 
@@ -194,8 +193,8 @@
 
       <text x="28" y="116" class="label">Top score</text>
       <circle cx="105" cy="112" r="3.1" fill="#ff7769" />
-      <text x="116" y="116" clip-path="url(#name-clip)"><tspan class="top-name">Claude Fable 5.2</tspan><tspan dx="7" class="effort">High</tspan></text>
-      <text x="452" y="116" text-anchor="end" class="top-val">78.4 · $7.93</text>
+      <text x="116" y="116" clip-path="url(#name-clip)"><tspan class="top-name">Claude Opus 5.6</tspan><tspan dx="7" class="effort">High</tspan></text>
+      <text x="452" y="116" text-anchor="end" class="top-val">78.4 · $1.82</text>
 
       <text x="28" y="139" class="label">Best value</text>
       <rect x="102.2" y="132.2" width="5.6" height="5.6" fill="#2ac5a8" />

@@ -18,6 +18,14 @@
   {
     "sourceId": "artificial-analysis",
     "benchmarkId": "aa_briefcase",
+    "rawModelName": "GPT-6.3 Astra (Persistent)",
+    "rawProvider": "OpenAI",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GPT-6.3 Astra (Persistent)"
+  },
+  {
+    "sourceId": "artificial-analysis",
+    "benchmarkId": "aa_briefcase",
     "rawModelName": "Kimi K3.2 Flash (Max)",
     "rawProvider": "Kimi",
     "rawHarness": null,
@@ -62,14 +70,6 @@
     "rawProvider": "OpenAI",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GPT-5 mini"
-  },
-  {
-    "sourceId": "artificial-analysis",
-    "benchmarkId": "aa_briefcase",
-    "rawModelName": "GPT-6.3 Astra (Persistent)",
-    "rawProvider": "OpenAI",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GPT-6.3 Astra (Persistent)"
   },
   {
     "sourceId": "artificial-analysis",
@@ -554,18 +554,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Qwen3.6-Max-Preview",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3.6-Max-Preview"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "GPT-4.5 Preview (2025-02-27)",
     "rawProvider": "openai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GPT-4.5 Preview"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Qwen3.6-Max-Preview",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3.6-Max-Preview"
   },
   {
     "sourceId": "lmarena",
@@ -690,6 +690,14 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Qwen3-Max-Preview",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3-Max-Preview"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Grok 4 (0709)",
     "rawProvider": "xai",
     "rawHarness": null,
@@ -702,14 +710,6 @@
     "rawProvider": "alibaba",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Qwen3-Max"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Qwen3-Max-Preview",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3-Max-Preview"
   },
   {
     "sourceId": "lmarena",
@@ -858,18 +858,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Kimi K2 Preview (0711)",
-    "rawProvider": "moonshot",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Kimi K2 Preview"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "GLM-4.5",
     "rawProvider": "zai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GLM-4.5"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Kimi K2 Preview (0711)",
+    "rawProvider": "moonshot",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Kimi K2 Preview"
   },
   {
     "sourceId": "lmarena",
@@ -1170,18 +1170,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "GLM-4.5V",
-    "rawProvider": "zai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GLM-4.5V"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "DeepSeek-V2.5 (1210)",
     "rawProvider": "deepseek",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:DeepSeek-V2.5"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "GLM-4.5V",
+    "rawProvider": "zai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-4.5V"
   },
   {
     "sourceId": "lmarena",
@@ -1722,6 +1722,14 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_factuality",
+    "rawModelName": "Kimi K3.2 Flash (Max)",
+    "rawProvider": "moonshot",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Kimi K3.2 Flash"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_factuality",
     "rawModelName": "Gemini 2.5 Pro",
     "rawProvider": "google",
     "rawHarness": null,
@@ -2002,18 +2010,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_factuality",
-    "rawModelName": "GLM-4.5-Air",
-    "rawProvider": "zai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GLM-4.5-Air"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_factuality",
     "rawModelName": "GPT-5 mini (High)",
     "rawProvider": "openai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GPT-5 mini"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_factuality",
+    "rawModelName": "GLM-4.5-Air",
+    "rawProvider": "zai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-4.5-Air"
   },
   {
     "sourceId": "lmarena",
@@ -3410,14 +3418,6 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "deepseek-v3p2",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:deepseek-v3p2"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_svg",
     "rawModelName": "deepseek-v3p2-exp",
     "rawProvider": null,
     "rawHarness": null,
@@ -3426,10 +3426,10 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "grok-4",
+    "rawModelName": "deepseek-v3p2",
     "rawProvider": null,
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:grok-4"
+    "reason": "unresolved_allowlisted_model:deepseek-v3p2"
   },
   {
     "sourceId": "designarena",
@@ -3438,6 +3438,14 @@
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:gemini-2.5-flash-preview-09-2025"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_svg",
+    "rawModelName": "grok-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:grok-4"
   },
   {
     "sourceId": "designarena",
@@ -3658,18 +3666,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "claude-opus-4-1-20250805",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-opus-4-1"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "claude-opus-4",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-opus-4"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "claude-opus-4-1-20250805",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-opus-4-1"
   },
   {
     "sourceId": "designarena",

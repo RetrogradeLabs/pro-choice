@@ -3,10 +3,10 @@
     "sourceId": "cwe-bench",
     "label": "Collinear CWE-bench v2 (150 Held-Out Private Tasks)",
     "status": "ok",
-    "fetchedAt": "2026-12-23T19:02:28.966Z",
-    "lastHealthyAt": "2026-12-23T19:02:28.966Z",
+    "fetchedAt": "2026-12-24T13:29:34.211Z",
+    "lastHealthyAt": "2026-12-24T13:29:34.211Z",
     "staleDays": 0,
-    "rowCount": 26,
+    "rowCount": 28,
     "license": "Apache-2.0",
     "sourceUrl": "https://cwe-bench.com/",
     "message": null,
@@ -14,11 +14,11 @@
       {
         "benchmarkId": "cwe_bench_v2",
         "status": "ok",
-        "rowCount": 26,
+        "rowCount": 28,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-23T19:02:28.966Z",
+        "lastHealthyAt": "2026-12-24T13:29:34.211Z",
         "message": null
       }
     ],
@@ -49,7 +49,33 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
+        "sourceUrl": "https://cwe-bench.com/"
+      },
+      {
+        "sourceId": "cwe-bench",
+        "sourceRowId": "cwe-bench:v2-heldout:claude-opus-5-6",
+        "benchmarkId": "cwe_bench_v2",
+        "benchmarkVersion": "2.0-heldout",
+        "domainId": "cyber",
+        "rawModelName": "Claude Opus 5.6",
+        "rawProvider": null,
+        "rawEffort": "high",
+        "rawHarness": null,
+        "observedHarness": "Claude Code",
+        "harnessRegime": "native",
+        "rawScore": 72.7,
+        "seRaw": null,
+        "ciHalfWidth": null,
+        "ciLower": null,
+        "ciUpper": null,
+        "battleCount": 600,
+        "measuredCostUsd": 1.82,
+        "suiteCostUsd": null,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -75,7 +101,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -101,7 +127,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -127,7 +153,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -153,7 +179,33 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
+        "sourceUrl": "https://cwe-bench.com/"
+      },
+      {
+        "sourceId": "cwe-bench",
+        "sourceRowId": "cwe-bench:v2-heldout:claude-sonnet-5-6",
+        "benchmarkId": "cwe_bench_v2",
+        "benchmarkVersion": "2.0-heldout",
+        "domainId": "cyber",
+        "rawModelName": "Claude Sonnet 5.6",
+        "rawProvider": null,
+        "rawEffort": "high",
+        "rawHarness": null,
+        "observedHarness": "Claude Code",
+        "harnessRegime": "native",
+        "rawScore": 66.3,
+        "seRaw": null,
+        "ciHalfWidth": null,
+        "ciLower": null,
+        "ciUpper": null,
+        "battleCount": 600,
+        "measuredCostUsd": 0.96,
+        "suiteCostUsd": null,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -179,7 +231,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -205,7 +257,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -231,7 +283,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -257,7 +309,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -283,7 +335,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -309,7 +361,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -335,7 +387,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -361,7 +413,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -387,7 +439,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -413,7 +465,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -439,7 +491,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -465,7 +517,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -491,7 +543,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -517,7 +569,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -543,7 +595,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -569,7 +621,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -595,7 +647,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -621,7 +673,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -647,7 +699,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -673,7 +725,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       },
       {
@@ -699,7 +751,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-16",
+        "publishedDate": "2026-12-24",
         "sourceUrl": "https://cwe-bench.com/"
       }
     ],
