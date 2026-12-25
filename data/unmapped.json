@@ -554,18 +554,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "GPT-4.5 Preview (2025-02-27)",
-    "rawProvider": "openai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GPT-4.5 Preview"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Qwen3.6-Max-Preview",
     "rawProvider": "alibaba",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Qwen3.6-Max-Preview"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "GPT-4.5 Preview (2025-02-27)",
+    "rawProvider": "openai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GPT-4.5 Preview"
   },
   {
     "sourceId": "lmarena",
@@ -690,6 +690,14 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "Qwen3-Max (2025-09-23)",
+    "rawProvider": "alibaba",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:Qwen3-Max"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Qwen3-Max-Preview",
     "rawProvider": "alibaba",
     "rawHarness": null,
@@ -702,14 +710,6 @@
     "rawProvider": "xai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Grok 4"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "Qwen3-Max (2025-09-23)",
-    "rawProvider": "alibaba",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:Qwen3-Max"
   },
   {
     "sourceId": "lmarena",
@@ -1194,18 +1194,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_creative_writing",
-    "rawModelName": "GLM-4.7-Flash",
-    "rawProvider": "zai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GLM-4.7-Flash"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_creative_writing",
     "rawModelName": "Claude 3.5 Haiku (20241022)",
     "rawProvider": "anthropic",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:Claude 3.5 Haiku"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_creative_writing",
+    "rawModelName": "GLM-4.7-Flash",
+    "rawProvider": "zai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GLM-4.7-Flash"
   },
   {
     "sourceId": "lmarena",
@@ -2010,18 +2010,18 @@
   {
     "sourceId": "lmarena",
     "benchmarkId": "lmarena_factuality",
-    "rawModelName": "GPT-5 mini (High)",
-    "rawProvider": "openai",
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:GPT-5 mini"
-  },
-  {
-    "sourceId": "lmarena",
-    "benchmarkId": "lmarena_factuality",
     "rawModelName": "GLM-4.5-Air",
     "rawProvider": "zai",
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:GLM-4.5-Air"
+  },
+  {
+    "sourceId": "lmarena",
+    "benchmarkId": "lmarena_factuality",
+    "rawModelName": "GPT-5 mini (High)",
+    "rawProvider": "openai",
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:GPT-5 mini"
   },
   {
     "sourceId": "lmarena",
@@ -3418,14 +3418,6 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "deepseek-v3p2-exp",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:deepseek-v3p2-exp"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_svg",
     "rawModelName": "deepseek-v3p2",
     "rawProvider": null,
     "rawHarness": null,
@@ -3434,10 +3426,10 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_svg",
-    "rawModelName": "gemini-2.5-flash-preview-09-2025",
+    "rawModelName": "deepseek-v3p2-exp",
     "rawProvider": null,
     "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:gemini-2.5-flash-preview-09-2025"
+    "reason": "unresolved_allowlisted_model:deepseek-v3p2-exp"
   },
   {
     "sourceId": "designarena",
@@ -3446,6 +3438,14 @@
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:grok-4"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_svg",
+    "rawModelName": "gemini-2.5-flash-preview-09-2025",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:gemini-2.5-flash-preview-09-2025"
   },
   {
     "sourceId": "designarena",
@@ -3666,18 +3666,18 @@
   {
     "sourceId": "designarena",
     "benchmarkId": "designarena_website",
-    "rawModelName": "claude-opus-4",
-    "rawProvider": null,
-    "rawHarness": null,
-    "reason": "unresolved_allowlisted_model:claude-opus-4"
-  },
-  {
-    "sourceId": "designarena",
-    "benchmarkId": "designarena_website",
     "rawModelName": "claude-opus-4-1-20250805",
     "rawProvider": null,
     "rawHarness": null,
     "reason": "unresolved_allowlisted_model:claude-opus-4-1"
+  },
+  {
+    "sourceId": "designarena",
+    "benchmarkId": "designarena_website",
+    "rawModelName": "claude-opus-4",
+    "rawProvider": null,
+    "rawHarness": null,
+    "reason": "unresolved_allowlisted_model:claude-opus-4"
   },
   {
     "sourceId": "designarena",
