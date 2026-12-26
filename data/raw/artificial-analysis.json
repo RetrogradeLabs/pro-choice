@@ -3,10 +3,10 @@
     "sourceId": "artificial-analysis",
     "label": "Artificial Analysis Frontier Suite",
     "status": "ok",
-    "fetchedAt": "2026-12-25T13:19:25.366Z",
-    "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+    "fetchedAt": "2026-12-26T12:39:47.522Z",
+    "lastHealthyAt": "2026-12-26T12:39:47.522Z",
     "staleDays": 0,
-    "rowCount": 715,
+    "rowCount": 716,
     "license": "Public Benchmarks / Attribution Required",
     "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
     "message": null,
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
         "message": null
       },
       {
@@ -28,17 +28,17 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
         "message": null
       },
       {
         "benchmarkId": "aa_briefcase",
         "status": "ok",
-        "rowCount": 333,
+        "rowCount": 334,
         "rejectedCount": 1,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
         "message": null
       },
       {
@@ -48,7 +48,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
         "message": null
       },
       {
@@ -58,7 +58,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
         "message": null
       },
       {
@@ -68,7 +68,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
         "message": null
       },
       {
@@ -78,7 +78,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
         "message": null
       },
       {
@@ -88,7 +88,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
         "message": null
       }
     ],
@@ -3828,6 +3828,31 @@
         "ciHalfWidth": 13.5,
         "ciLower": 1733.6,
         "ciUpper": 1760.6,
+        "battleCount": null,
+        "measuredCostUsd": null,
+        "suiteCostUsd": null,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": null,
+        "sourceUrl": "https://artificialanalysis.ai/evaluations/aa-briefcase"
+      },
+      {
+        "sourceId": "artificial-analysis",
+        "sourceRowId": "aa:aa_briefcase:883e83b3-b4f0-4045-9f0b-5a98405cb38e",
+        "benchmarkId": "aa_briefcase",
+        "benchmarkVersion": "1.1",
+        "domainId": "research",
+        "rawModelName": "Ling 3.3 Flash",
+        "rawProvider": "InclusionAI",
+        "rawEffort": null,
+        "rawHarness": null,
+        "observedHarness": "Stirrup",
+        "harnessRegime": "native",
+        "rawScore": 1632.93,
+        "ciHalfWidth": 11,
+        "ciLower": 1621.93,
+        "ciUpper": 1643.93,
         "battleCount": null,
         "measuredCostUsd": null,
         "suiteCostUsd": null,

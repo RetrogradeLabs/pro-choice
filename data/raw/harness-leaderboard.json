@@ -3,10 +3,10 @@
     "sourceId": "harness-leaderboard",
     "label": "Harness Leaderboard (TB 2.1 + DeepSWE)",
     "status": "ok",
-    "fetchedAt": "2026-12-25T13:19:25.366Z",
-    "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+    "fetchedAt": "2026-12-26T12:39:47.522Z",
+    "lastHealthyAt": "2026-12-26T12:39:47.522Z",
     "staleDays": 0,
-    "rowCount": 150,
+    "rowCount": 174,
     "license": "Apache-2.0",
     "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
     "message": null,
@@ -14,11 +14,11 @@
       {
         "benchmarkId": "__harness_leaderboard__",
         "status": "ok",
-        "rowCount": 150,
+        "rowCount": 174,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-25T13:19:25.366Z",
+        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
         "message": null
       }
     ],
@@ -28,8 +28,8 @@
     "observations": [],
     "pricing": [],
     "harnessLeaderboard": {
-      "sourceVersion": "0.1.23",
-      "upstreamGeneratedAt": "2026-12-25T13:18:57Z",
+      "sourceVersion": "0.1.24",
+      "upstreamGeneratedAt": "2026-12-26T12:38:02Z",
       "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
       "slices": [
         {
@@ -544,6 +544,52 @@
               ]
             },
             {
+              "harnessId": "prime-agent",
+              "name": "Prime Agent",
+              "vendor": "Prime Intellect",
+              "color": "#1F6FEB",
+              "version": "0.10.8",
+              "passRate": 50.77,
+              "ciLower": 44.33,
+              "ciUpper": 57.07,
+              "costPerTrialUsd": 0.1134,
+              "costPerPassUsd": 0.299,
+              "passAll3Rate": 31.12,
+              "tokensPerTrial": 12450000,
+              "agentSecondsPerTrial": 1183,
+              "nScored": 4095,
+              "onFrontier": false,
+              "dominatedById": "goose",
+              "scoreDeficit": 0.82,
+              "costRatio": 1.42,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 40.8,
+                  "ciLower": 32.74,
+                  "ciUpper": 49.49,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 17.87,
+                  "costPerTrialUsd": 0.1759,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 60.73,
+                  "ciLower": 50.68,
+                  "ciUpper": 69.87,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 44.37,
+                  "costPerTrialUsd": 0.03571,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "cline",
               "name": "Cline",
               "vendor": "Cline Bot Inc.",
@@ -958,6 +1004,52 @@
               ]
             },
             {
+              "harnessId": "freehand",
+              "name": "FreeHand 0.1.6",
+              "vendor": "Microsoft Research",
+              "color": "#FF8A2A",
+              "version": "0.1.6",
+              "passRate": 46.3,
+              "ciLower": 40.58,
+              "ciUpper": 52.07,
+              "costPerTrialUsd": 0.2317,
+              "costPerPassUsd": 1.361,
+              "passAll3Rate": 30.91,
+              "tokensPerTrial": 34780000,
+              "agentSecondsPerTrial": 1839,
+              "nScored": 4095,
+              "onFrontier": false,
+              "dominatedById": "goose",
+              "scoreDeficit": 5.29,
+              "costRatio": 2.9,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 35.71,
+                  "ciLower": 29.57,
+                  "ciUpper": 42.83,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 19.17,
+                  "costPerTrialUsd": 0.3765,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 56.9,
+                  "ciLower": 47.24,
+                  "ciUpper": 65.97,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 42.64,
+                  "costPerTrialUsd": 0.05191,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "antigravity",
               "name": "Antigravity CLI",
               "vendor": "Google",
@@ -998,6 +1090,52 @@
                   "ciIsUpperBound": true,
                   "passAll3Rate": 36.9,
                   "costPerTrialUsd": 0.04984,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "freehand-013",
+              "name": "FreeHand 0.1.3",
+              "vendor": "Microsoft Research",
+              "color": "#A34C26",
+              "version": "0.1.3",
+              "passRate": 45.28,
+              "ciLower": 39.64,
+              "ciUpper": 51.03,
+              "costPerTrialUsd": 0.1963,
+              "costPerPassUsd": 1.221,
+              "passAll3Rate": 31.06,
+              "tokensPerTrial": 31060000,
+              "agentSecondsPerTrial": 1801,
+              "nScored": 4095,
+              "onFrontier": false,
+              "dominatedById": "goose",
+              "scoreDeficit": 6.31,
+              "costRatio": 2.46,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 35.43,
+                  "ciLower": 29.33,
+                  "ciUpper": 42.53,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 20.74,
+                  "costPerTrialUsd": 0.3151,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 55.13,
+                  "ciLower": 45.66,
+                  "ciUpper": 64.17,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 41.38,
+                  "costPerTrialUsd": 0.04881,
                   "nTasks": 87,
                   "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
@@ -1182,6 +1320,52 @@
                   "ciIsUpperBound": true,
                   "passAll3Rate": 33.33,
                   "costPerTrialUsd": 0.02527,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "rlm",
+              "name": "RLM",
+              "vendor": "MIT OASYS lab (Alex Zhang)",
+              "color": "#F28C28",
+              "version": "0.1.4",
+              "passRate": 18.86,
+              "ciLower": 14.67,
+              "ciUpper": 24.18,
+              "costPerTrialUsd": 0.01548,
+              "costPerPassUsd": 0.09245,
+              "passAll3Rate": 9.92,
+              "tokensPerTrial": 417500,
+              "agentSecondsPerTrial": 541.3,
+              "nScored": 4095,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 2.78,
+                  "ciLower": 1.29,
+                  "ciUpper": 7.51,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 0.19,
+                  "costPerTrialUsd": 0.01902,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 34.94,
+                  "ciLower": 26.7,
+                  "ciUpper": 44.46,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 19.66,
+                  "costPerTrialUsd": 0.01109,
                   "nTasks": 87,
                   "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
@@ -1425,6 +1609,52 @@
               ]
             },
             {
+              "harnessId": "freehand",
+              "name": "FreeHand 0.1.6",
+              "vendor": "Microsoft Research",
+              "color": "#FF8A2A",
+              "version": "0.1.6",
+              "passRate": 59.41,
+              "ciLower": 52.41,
+              "ciUpper": 65.84,
+              "costPerTrialUsd": 0.01949,
+              "costPerPassUsd": 0.03324,
+              "passAll3Rate": 36.17,
+              "tokensPerTrial": 4198000,
+              "agentSecondsPerTrial": 864.5,
+              "nScored": 585,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 52.16,
+                  "ciLower": 42.83,
+                  "ciUpper": 61.34,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 24.07,
+                  "costPerTrialUsd": 0.02846,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 66.67,
+                  "ciLower": 56.24,
+                  "ciUpper": 75.68,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 48.28,
+                  "costPerTrialUsd": 0.008351,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "zcode",
               "name": "ZCode",
               "vendor": "Zhipu",
@@ -1440,9 +1670,9 @@
               "agentSecondsPerTrial": 1377,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "openhands-sdk",
-              "scoreDeficit": 2.49,
-              "costRatio": 1.19,
+              "dominatedById": "freehand",
+              "scoreDeficit": 0.17,
+              "costRatio": 2.14,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1485,10 +1715,10 @@
               "tokensPerTrial": 7294000,
               "agentSecondsPerTrial": 1065,
               "nScored": 585,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "freehand",
+              "scoreDeficit": 0.19,
+              "costRatio": 1.65,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1532,9 +1762,9 @@
               "agentSecondsPerTrial": 1059,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "kimi-code",
-              "scoreDeficit": 0.12,
-              "costRatio": 1.06,
+              "dominatedById": "freehand",
+              "scoreDeficit": 0.31,
+              "costRatio": 1.75,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1563,6 +1793,52 @@
               ]
             },
             {
+              "harnessId": "freehand-013",
+              "name": "FreeHand 0.1.3",
+              "vendor": "Microsoft Research",
+              "color": "#A34C26",
+              "version": "0.1.3",
+              "passRate": 58.84,
+              "ciLower": 51.83,
+              "ciUpper": 65.32,
+              "costPerTrialUsd": 0.0171,
+              "costPerPassUsd": 0.02941,
+              "passAll3Rate": 37.45,
+              "tokensPerTrial": 3588000,
+              "agentSecondsPerTrial": 937.7,
+              "nScored": 585,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 52.16,
+                  "ciLower": 42.83,
+                  "ciUpper": 61.34,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 27.78,
+                  "costPerTrialUsd": 0.02458,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 65.52,
+                  "ciLower": 55.06,
+                  "ciUpper": 74.66,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 47.13,
+                  "costPerTrialUsd": 0.007802,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "goose",
               "name": "goose",
               "vendor": "Agentic AI Foundation (started by Block)",
@@ -1577,10 +1853,10 @@
               "tokensPerTrial": 4981000,
               "agentSecondsPerTrial": 1115,
               "nScored": 585,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 0.3,
+              "costRatio": 1.36,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1624,9 +1900,9 @@
               "agentSecondsPerTrial": 1094,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "goose",
-              "scoreDeficit": 0.14,
-              "costRatio": 1.28,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 0.44,
+              "costRatio": 1.74,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1670,9 +1946,9 @@
               "agentSecondsPerTrial": 1651,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "goose",
-              "scoreDeficit": 0.23,
-              "costRatio": 1.94,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 0.53,
+              "costRatio": 2.63,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1715,10 +1991,10 @@
               "tokensPerTrial": 4795000,
               "agentSecondsPerTrial": 900.1,
               "nScored": 585,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 0.54,
+              "costRatio": 1.26,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1762,9 +2038,9 @@
               "agentSecondsPerTrial": 1072,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "mini-swe-agent",
-              "scoreDeficit": 0.35,
-              "costRatio": 1.29,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 0.89,
+              "costRatio": 1.63,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1808,9 +2084,9 @@
               "agentSecondsPerTrial": 1397,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "mini-swe-agent",
-              "scoreDeficit": 0.67,
-              "costRatio": 2.33,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.21,
+              "costRatio": 2.94,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1854,9 +2130,9 @@
               "agentSecondsPerTrial": 1098,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "mini-swe-agent",
-              "scoreDeficit": 0.92,
-              "costRatio": 2.14,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.46,
+              "costRatio": 2.69,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1900,9 +2176,9 @@
               "agentSecondsPerTrial": 982.3,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "mini-swe-agent",
-              "scoreDeficit": 1.05,
-              "costRatio": 1.32,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.59,
+              "costRatio": 1.66,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1946,9 +2222,9 @@
               "agentSecondsPerTrial": 893.5,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "mini-swe-agent",
-              "scoreDeficit": 1.08,
-              "costRatio": 1.23,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.62,
+              "costRatio": 1.55,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -1992,9 +2268,9 @@
               "agentSecondsPerTrial": 1463,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "mini-swe-agent",
-              "scoreDeficit": 1.11,
-              "costRatio": 2.01,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.65,
+              "costRatio": 2.54,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -2038,9 +2314,9 @@
               "agentSecondsPerTrial": 1050,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "mini-swe-agent",
-              "scoreDeficit": 1.42,
-              "costRatio": 1.23,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.96,
+              "costRatio": 1.54,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -2084,9 +2360,9 @@
               "agentSecondsPerTrial": 907.7,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "mini-swe-agent",
-              "scoreDeficit": 1.6,
-              "costRatio": 2.16,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 2.14,
+              "costRatio": 2.72,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -2130,9 +2406,9 @@
               "agentSecondsPerTrial": 1275,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "mini-swe-agent",
-              "scoreDeficit": 2.27,
-              "costRatio": 3.17,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 2.81,
+              "costRatio": 4,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -2161,6 +2437,52 @@
               ]
             },
             {
+              "harnessId": "prime-agent",
+              "name": "Prime Agent",
+              "vendor": "Prime Intellect",
+              "color": "#1F6FEB",
+              "version": "0.10.8",
+              "passRate": 54.38,
+              "ciLower": 47.4,
+              "ciUpper": 61.07,
+              "costPerTrialUsd": 0.03661,
+              "costPerPassUsd": 0.06821,
+              "passAll3Rate": 29.95,
+              "tokensPerTrial": 8366000,
+              "agentSecondsPerTrial": 1026,
+              "nScored": 585,
+              "onFrontier": false,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 4.46,
+              "costRatio": 2.14,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 47.84,
+                  "ciLower": 38.66,
+                  "ciUpper": 57.17,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 18.52,
+                  "costPerTrialUsd": 0.05791,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 60.92,
+                  "ciLower": 50.41,
+                  "ciUpper": 70.5,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 41.38,
+                  "costPerTrialUsd": 0.01018,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "pi",
               "name": "Pi",
               "vendor": "Earendil",
@@ -2175,10 +2497,10 @@
               "tokensPerTrial": 4281000,
               "agentSecondsPerTrial": 1030,
               "nScored": 585,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 5.24,
+              "costRatio": 1.14,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -2222,9 +2544,9 @@
               "agentSecondsPerTrial": 1006,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 2.3,
-              "costRatio": 1.55,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 7.54,
+              "costRatio": 1.76,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -2268,9 +2590,9 @@
               "agentSecondsPerTrial": 1301,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 3.33,
-              "costRatio": 1.52,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 8.57,
+              "costRatio": 1.73,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -2314,9 +2636,9 @@
               "agentSecondsPerTrial": 1762,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 5.49,
-              "costRatio": 1.69,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 10.73,
+              "costRatio": 1.92,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -2339,6 +2661,52 @@
                   "ciIsUpperBound": false,
                   "passAll3Rate": 26.44,
                   "costPerTrialUsd": 0.006202,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "rlm",
+              "name": "RLM",
+              "vendor": "MIT OASYS lab (Alex Zhang)",
+              "color": "#F28C28",
+              "version": "0.1.4",
+              "passRate": 24.99,
+              "ciLower": 19.84,
+              "ciUpper": 30.73,
+              "costPerTrialUsd": 0.005303,
+              "costPerPassUsd": 0.0235,
+              "passAll3Rate": 14.94,
+              "tokensPerTrial": 423400,
+              "agentSecondsPerTrial": 803.9,
+              "nScored": 585,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 2.47,
+                  "ciLower": 0.79,
+                  "ciUpper": 7.41,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0,
+                  "costPerTrialUsd": 0.006785,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 47.51,
+                  "ciLower": 37.34,
+                  "ciUpper": 57.88,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 29.89,
+                  "costPerTrialUsd": 0.003462,
                   "nTasks": 87,
                   "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
@@ -2852,6 +3220,52 @@
                   "ciIsUpperBound": false,
                   "passAll3Rate": 27.59,
                   "costPerTrialUsd": 0.03621,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "prime-agent",
+              "name": "Prime Agent",
+              "vendor": "Prime Intellect",
+              "color": "#1F6FEB",
+              "version": "0.10.8",
+              "passRate": 24.67,
+              "ciLower": 19.4,
+              "ciUpper": 31,
+              "costPerTrialUsd": 0.1852,
+              "costPerPassUsd": 0.8025,
+              "passAll3Rate": 11.96,
+              "tokensPerTrial": 21680000,
+              "agentSecondsPerTrial": 1598,
+              "nScored": 585,
+              "onFrontier": false,
+              "dominatedById": "crush",
+              "scoreDeficit": 1.08,
+              "costRatio": 1.7,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 9.88,
+                  "ciLower": 5.56,
+                  "ciUpper": 16.95,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0.93,
+                  "costPerTrialUsd": 0.2965,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 39.46,
+                  "ciLower": 29.85,
+                  "ciUpper": 49.97,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 22.99,
+                  "costPerTrialUsd": 0.04699,
                   "nTasks": 87,
                   "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
@@ -3410,6 +3824,98 @@
               ]
             },
             {
+              "harnessId": "freehand",
+              "name": "FreeHand 0.1.6",
+              "vendor": "Microsoft Research",
+              "color": "#FF8A2A",
+              "version": "0.1.6",
+              "passRate": 14.18,
+              "ciLower": 9.98,
+              "ciUpper": 19.58,
+              "costPerTrialUsd": 0.5664,
+              "costPerPassUsd": 4.478,
+              "passAll3Rate": 7.47,
+              "tokensPerTrial": 69050000,
+              "agentSecondsPerTrial": 2132,
+              "nScored": 585,
+              "onFrontier": false,
+              "dominatedById": "qwen-code",
+              "scoreDeficit": 1.87,
+              "costRatio": 13.46,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 0,
+                  "ciLower": 0,
+                  "ciUpper": 3.44,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0,
+                  "costPerTrialUsd": 0.9042,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 28.35,
+                  "ciLower": 19.95,
+                  "ciUpper": 38.58,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 14.94,
+                  "costPerTrialUsd": 0.1471,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "freehand-013",
+              "name": "FreeHand 0.1.3",
+              "vendor": "Microsoft Research",
+              "color": "#A34C26",
+              "version": "0.1.3",
+              "passRate": 11.49,
+              "ciLower": 7.7,
+              "ciUpper": 16.72,
+              "costPerTrialUsd": 0.3701,
+              "costPerPassUsd": 3.608,
+              "passAll3Rate": 6.32,
+              "tokensPerTrial": 45540000,
+              "agentSecondsPerTrial": 1484,
+              "nScored": 585,
+              "onFrontier": false,
+              "dominatedById": "qwen-code",
+              "scoreDeficit": 4.56,
+              "costRatio": 8.8,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 0,
+                  "ciLower": 0,
+                  "ciUpper": 3.44,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0,
+                  "costPerTrialUsd": 0.5546,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 22.99,
+                  "ciLower": 15.4,
+                  "ciUpper": 32.86,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 12.64,
+                  "costPerTrialUsd": 0.141,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "fx",
               "name": "fx",
               "vendor": "Vercel Labs",
@@ -3456,6 +3962,52 @@
               ]
             },
             {
+              "harnessId": "rlm",
+              "name": "RLM",
+              "vendor": "MIT OASYS lab (Alex Zhang)",
+              "color": "#F28C28",
+              "version": "0.1.4",
+              "passRate": 8.62,
+              "ciLower": 5.37,
+              "ciUpper": 13.57,
+              "costPerTrialUsd": 0.01292,
+              "costPerPassUsd": 0.168,
+              "passAll3Rate": 2.3,
+              "tokensPerTrial": 826500,
+              "agentSecondsPerTrial": 692,
+              "nScored": 585,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 0,
+                  "ciLower": 0,
+                  "ciUpper": 3.44,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0,
+                  "costPerTrialUsd": 0.01481,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 17.24,
+                  "ciLower": 10.74,
+                  "ciUpper": 26.52,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 4.6,
+                  "costPerTrialUsd": 0.01058,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "antigravity",
               "name": "Antigravity CLI",
               "vendor": "Google",
@@ -3471,9 +4023,9 @@
               "agentSecondsPerTrial": 5539,
               "nScored": 585,
               "onFrontier": false,
-              "dominatedById": "qwen-code",
-              "scoreDeficit": 12.6,
-              "costRatio": 11.82,
+              "dominatedById": "rlm",
+              "scoreDeficit": 5.17,
+              "costRatio": 38.49,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -3509,6 +4061,52 @@
           "org": "DeepSeek",
           "entries": [
             {
+              "harnessId": "freehand-013",
+              "name": "FreeHand 0.1.3",
+              "vendor": "Microsoft Research",
+              "color": "#A34C26",
+              "version": "0.1.3",
+              "passRate": 73.1,
+              "ciLower": 66.44,
+              "ciUpper": 78.49,
+              "costPerTrialUsd": 0.06066,
+              "costPerPassUsd": 0.08396,
+              "passAll3Rate": 55.55,
+              "tokensPerTrial": 5833000,
+              "agentSecondsPerTrial": 649,
+              "nScored": 1170,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 64.97,
+                  "ciLower": 55.6,
+                  "ciUpper": 73.31,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 42.13,
+                  "costPerTrialUsd": 0.08436,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 81.23,
+                  "ciLower": 71.78,
+                  "ciUpper": 88.05,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 68.97,
+                  "costPerTrialUsd": 0.03125,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "oppi",
               "name": "Oppi",
               "vendor": "Hugging Face",
@@ -3523,10 +4121,10 @@
               "tokensPerTrial": 7736000,
               "agentSecondsPerTrial": 695.2,
               "nScored": 1170,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 0.14,
+              "costRatio": 1.06,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -3555,6 +4153,98 @@
               ]
             },
             {
+              "harnessId": "prime-agent",
+              "name": "Prime Agent",
+              "vendor": "Prime Intellect",
+              "color": "#1F6FEB",
+              "version": "0.10.8",
+              "passRate": 71.88,
+              "ciLower": 65.24,
+              "ciUpper": 77.32,
+              "costPerTrialUsd": 0.07243,
+              "costPerPassUsd": 0.1023,
+              "passAll3Rate": 52.08,
+              "tokensPerTrial": 8590000,
+              "agentSecondsPerTrial": 512.2,
+              "nScored": 1170,
+              "onFrontier": false,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.22,
+              "costRatio": 1.19,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 61.57,
+                  "ciLower": 52.15,
+                  "ciUpper": 70.2,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 35.19,
+                  "costPerTrialUsd": 0.1008,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 82.18,
+                  "ciLower": 72.83,
+                  "ciUpper": 88.8,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 68.97,
+                  "costPerTrialUsd": 0.03718,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "freehand",
+              "name": "FreeHand 0.1.6",
+              "vendor": "Microsoft Research",
+              "color": "#FF8A2A",
+              "version": "0.1.6",
+              "passRate": 71.75,
+              "ciLower": 65.02,
+              "ciUpper": 77.28,
+              "costPerTrialUsd": 0.06217,
+              "costPerPassUsd": 0.08775,
+              "passAll3Rate": 55.89,
+              "tokensPerTrial": 6100000,
+              "agentSecondsPerTrial": 545.7,
+              "nScored": 1170,
+              "onFrontier": false,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.35,
+              "costRatio": 1.02,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 64.2,
+                  "ciLower": 54.82,
+                  "ciUpper": 72.61,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 41.67,
+                  "costPerTrialUsd": 0.08674,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 79.31,
+                  "ciLower": 69.65,
+                  "ciUpper": 86.49,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 70.11,
+                  "costPerTrialUsd": 0.03166,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "grok-build",
               "name": "Grok Build",
               "vendor": "SpaceXAI",
@@ -3570,9 +4260,9 @@
               "agentSecondsPerTrial": 899.3,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "oppi",
-              "scoreDeficit": 2.28,
-              "costRatio": 1.03,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 2.42,
+              "costRatio": 1.09,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -3616,9 +4306,9 @@
               "agentSecondsPerTrial": 786.5,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "oppi",
-              "scoreDeficit": 2.33,
-              "costRatio": 1,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 2.47,
+              "costRatio": 1.07,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -3662,9 +4352,9 @@
               "agentSecondsPerTrial": 1056,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "oppi",
-              "scoreDeficit": 2.48,
-              "costRatio": 1.19,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 2.62,
+              "costRatio": 1.26,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -3708,9 +4398,9 @@
               "agentSecondsPerTrial": 1031,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "oppi",
-              "scoreDeficit": 3.2,
-              "costRatio": 1.32,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 3.34,
+              "costRatio": 1.4,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -4657,6 +5347,52 @@
                   "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
+            },
+            {
+              "harnessId": "rlm",
+              "name": "RLM",
+              "vendor": "MIT OASYS lab (Alex Zhang)",
+              "color": "#F28C28",
+              "version": "0.1.4",
+              "passRate": 32.19,
+              "ciLower": 26.64,
+              "ciUpper": 38.14,
+              "costPerTrialUsd": 0.03764,
+              "costPerPassUsd": 0.1259,
+              "passAll3Rate": 19.14,
+              "tokensPerTrial": 422200,
+              "agentSecondsPerTrial": 476.9,
+              "nScored": 1170,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 7.87,
+                  "ciLower": 4.19,
+                  "ciUpper": 14.44,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 0.93,
+                  "costPerTrialUsd": 0.04657,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 56.51,
+                  "ciLower": 46.04,
+                  "ciUpper": 66.43,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 37.36,
+                  "costPerTrialUsd": 0.02655,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
             }
           ]
         },
@@ -5356,6 +6092,52 @@
               ]
             },
             {
+              "harnessId": "prime-agent",
+              "name": "Prime Agent",
+              "vendor": "Prime Intellect",
+              "color": "#1F6FEB",
+              "version": "0.10.8",
+              "passRate": 42.83,
+              "ciLower": 36.24,
+              "ciUpper": 49.7,
+              "costPerTrialUsd": 0.08751,
+              "costPerPassUsd": 0.2098,
+              "passAll3Rate": 23.95,
+              "tokensPerTrial": 18460000,
+              "agentSecondsPerTrial": 2143,
+              "nScored": 585,
+              "onFrontier": false,
+              "dominatedById": "goose",
+              "scoreDeficit": 1.05,
+              "costRatio": 1.38,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 32.41,
+                  "ciLower": 24.32,
+                  "ciUpper": 41.71,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 11.11,
+                  "costPerTrialUsd": 0.1438,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 53.26,
+                  "ciLower": 42.86,
+                  "ciUpper": 63.38,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 36.78,
+                  "costPerTrialUsd": 0.01768,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "kimi-code",
               "name": "Kimi Code",
               "vendor": "Moonshot",
@@ -5678,6 +6460,98 @@
               ]
             },
             {
+              "harnessId": "freehand",
+              "name": "FreeHand 0.1.6",
+              "vendor": "Microsoft Research",
+              "color": "#FF8A2A",
+              "version": "0.1.6",
+              "passRate": 21.66,
+              "ciLower": 16.71,
+              "ciUpper": 27.65,
+              "costPerTrialUsd": 0.4049,
+              "costPerPassUsd": 2.042,
+              "passAll3Rate": 12.64,
+              "tokensPerTrial": 91900000,
+              "agentSecondsPerTrial": 5073,
+              "nScored": 585,
+              "onFrontier": false,
+              "dominatedById": "goose",
+              "scoreDeficit": 22.22,
+              "costRatio": 6.38,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 4.63,
+                  "ciLower": 1.99,
+                  "ciUpper": 10.38,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0,
+                  "costPerTrialUsd": 0.7058,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 38.7,
+                  "ciLower": 29.15,
+                  "ciUpper": 49.2,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 25.29,
+                  "costPerTrialUsd": 0.03141,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "freehand-013",
+              "name": "FreeHand 0.1.3",
+              "vendor": "Microsoft Research",
+              "color": "#A34C26",
+              "version": "0.1.3",
+              "passRate": 21.32,
+              "ciLower": 16.4,
+              "ciUpper": 27.29,
+              "costPerTrialUsd": 0.4329,
+              "costPerPassUsd": 2.221,
+              "passAll3Rate": 13.68,
+              "tokensPerTrial": 97890000,
+              "agentSecondsPerTrial": 5127,
+              "nScored": 585,
+              "onFrontier": false,
+              "dominatedById": "goose",
+              "scoreDeficit": 22.56,
+              "costRatio": 6.83,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 4.32,
+                  "ciLower": 1.81,
+                  "ciUpper": 9.97,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0.93,
+                  "costPerTrialUsd": 0.7566,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 38.31,
+                  "ciLower": 28.8,
+                  "ciUpper": 48.82,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 26.44,
+                  "costPerTrialUsd": 0.03108,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "minimax-code",
               "name": "MiniMax Code",
               "vendor": "MiniMax",
@@ -5814,6 +6688,52 @@
                   "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }
               ]
+            },
+            {
+              "harnessId": "rlm",
+              "name": "RLM",
+              "vendor": "MIT OASYS lab (Alex Zhang)",
+              "color": "#F28C28",
+              "version": "0.1.4",
+              "passRate": 4.02,
+              "ciLower": 1.98,
+              "ciUpper": 8.21,
+              "costPerTrialUsd": 0.002186,
+              "costPerPassUsd": 0.06089,
+              "passAll3Rate": 0.57,
+              "tokensPerTrial": 235200,
+              "agentSecondsPerTrial": 279.1,
+              "nScored": 585,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 0,
+                  "ciLower": 0,
+                  "ciUpper": 3.44,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 0,
+                  "costPerTrialUsd": 0.002078,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 8.05,
+                  "ciLower": 3.95,
+                  "ciUpper": 15.69,
+                  "ciIsUpperBound": false,
+                  "passAll3Rate": 1.15,
+                  "costPerTrialUsd": 0.00232,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
             }
           ]
         },
@@ -5869,6 +6789,52 @@
               ]
             },
             {
+              "harnessId": "freehand",
+              "name": "FreeHand 0.1.6",
+              "vendor": "Microsoft Research",
+              "color": "#FF8A2A",
+              "version": "0.1.6",
+              "passRate": 64.51,
+              "ciLower": 57.57,
+              "ciUpper": 70.62,
+              "costPerTrialUsd": 0.1053,
+              "costPerPassUsd": 0.1637,
+              "passAll3Rate": 42.35,
+              "tokensPerTrial": 2666000,
+              "agentSecondsPerTrial": 579.5,
+              "nScored": 1170,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 57.56,
+                  "ciLower": 48.19,
+                  "ciUpper": 66.41,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 30.09,
+                  "costPerTrialUsd": 0.1572,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 71.46,
+                  "ciLower": 61.23,
+                  "ciUpper": 79.89,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 54.6,
+                  "costPerTrialUsd": 0.041,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "grok-build",
               "name": "Grok Build",
               "vendor": "SpaceXAI",
@@ -5883,10 +6849,10 @@
               "tokensPerTrial": 3405000,
               "agentSecondsPerTrial": 1235,
               "nScored": 1170,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "freehand",
+              "scoreDeficit": 1.65,
+              "costRatio": 1.3,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -5930,9 +6896,9 @@
               "agentSecondsPerTrial": 820.5,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "grok-build",
-              "scoreDeficit": 0.02,
-              "costRatio": 1.06,
+              "dominatedById": "freehand",
+              "scoreDeficit": 1.67,
+              "costRatio": 1.37,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -5975,10 +6941,10 @@
               "tokensPerTrial": 3457000,
               "agentSecondsPerTrial": 1167,
               "nScored": 1170,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "freehand",
+              "scoreDeficit": 1.99,
+              "costRatio": 1.2,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6022,9 +6988,9 @@
               "agentSecondsPerTrial": 730.8,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "opencode",
-              "scoreDeficit": 0.4,
-              "costRatio": 1.19,
+              "dominatedById": "freehand",
+              "scoreDeficit": 2.39,
+              "costRatio": 1.43,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6068,9 +7034,9 @@
               "agentSecondsPerTrial": 1110,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "opencode",
-              "scoreDeficit": 0.56,
-              "costRatio": 1.07,
+              "dominatedById": "freehand",
+              "scoreDeficit": 2.55,
+              "costRatio": 1.28,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6114,9 +7080,9 @@
               "agentSecondsPerTrial": 1415,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "opencode",
-              "scoreDeficit": 0.67,
-              "costRatio": 1.44,
+              "dominatedById": "freehand",
+              "scoreDeficit": 2.66,
+              "costRatio": 1.73,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6160,9 +7126,9 @@
               "agentSecondsPerTrial": 733.5,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "opencode",
-              "scoreDeficit": 0.84,
-              "costRatio": 1.08,
+              "dominatedById": "freehand",
+              "scoreDeficit": 2.83,
+              "costRatio": 1.3,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6191,6 +7157,52 @@
               ]
             },
             {
+              "harnessId": "freehand-013",
+              "name": "FreeHand 0.1.3",
+              "vendor": "Microsoft Research",
+              "color": "#A34C26",
+              "version": "0.1.3",
+              "passRate": 61.67,
+              "ciLower": 54.71,
+              "ciUpper": 67.96,
+              "costPerTrialUsd": 0.1007,
+              "costPerPassUsd": 0.162,
+              "passAll3Rate": 42.3,
+              "tokensPerTrial": 2448000,
+              "agentSecondsPerTrial": 804.9,
+              "nScored": 1170,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 55.71,
+                  "ciLower": 46.41,
+                  "ciUpper": 64.62,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 32.87,
+                  "costPerTrialUsd": 0.1554,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 67.62,
+                  "ciLower": 57.26,
+                  "ciUpper": 76.5,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 51.72,
+                  "costPerTrialUsd": 0.03291,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "pi",
               "name": "Pi",
               "vendor": "Earendil",
@@ -6205,10 +7217,10 @@
               "tokensPerTrial": 3003000,
               "agentSecondsPerTrial": 1265,
               "nScored": 1170,
-              "onFrontier": true,
-              "dominatedById": null,
-              "scoreDeficit": null,
-              "costRatio": null,
+              "onFrontier": false,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 0.58,
+              "costRatio": 1.17,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6252,9 +7264,9 @@
               "agentSecondsPerTrial": 667.1,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 0.11,
-              "costRatio": 1.66,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 0.69,
+              "costRatio": 1.94,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6298,9 +7310,9 @@
               "agentSecondsPerTrial": 1282,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 0.44,
-              "costRatio": 1.23,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.02,
+              "costRatio": 1.44,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6344,9 +7356,9 @@
               "agentSecondsPerTrial": 1307,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 0.67,
-              "costRatio": 1.46,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.25,
+              "costRatio": 1.71,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6390,9 +7402,9 @@
               "agentSecondsPerTrial": 1442,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 0.73,
-              "costRatio": 1.24,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.31,
+              "costRatio": 1.45,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6421,6 +7433,52 @@
               ]
             },
             {
+              "harnessId": "prime-agent",
+              "name": "Prime Agent",
+              "vendor": "Prime Intellect",
+              "color": "#1F6FEB",
+              "version": "0.10.8",
+              "passRate": 60.07,
+              "ciLower": 53.12,
+              "ciUpper": 66.43,
+              "costPerTrialUsd": 0.1851,
+              "costPerPassUsd": 0.3121,
+              "passAll3Rate": 37.67,
+              "tokensPerTrial": 5178000,
+              "agentSecondsPerTrial": 638.2,
+              "nScored": 1170,
+              "onFrontier": false,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.6,
+              "costRatio": 1.84,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 52.31,
+                  "ciLower": 43.02,
+                  "ciUpper": 61.43,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 23.61,
+                  "costPerTrialUsd": 0.2806,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 67.82,
+                  "ciLower": 57.47,
+                  "ciUpper": 76.67,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 51.72,
+                  "costPerTrialUsd": 0.06655,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
               "harnessId": "deepseek-harness",
               "name": "DeepSeek Harness",
               "vendor": "DeepSeek",
@@ -6436,9 +7494,9 @@
               "agentSecondsPerTrial": 1656,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 1.04,
-              "costRatio": 1.72,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.62,
+              "costRatio": 2.02,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6482,9 +7540,9 @@
               "agentSecondsPerTrial": 677,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 1.13,
-              "costRatio": 1.39,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 1.71,
+              "costRatio": 1.63,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6528,9 +7586,9 @@
               "agentSecondsPerTrial": 807.9,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 1.65,
-              "costRatio": 1.16,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 2.23,
+              "costRatio": 1.36,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6574,9 +7632,9 @@
               "agentSecondsPerTrial": 1418,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 2.69,
-              "costRatio": 1.1,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 3.27,
+              "costRatio": 1.29,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6620,9 +7678,9 @@
               "agentSecondsPerTrial": 932.7,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 2.83,
-              "costRatio": 1.17,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 3.41,
+              "costRatio": 1.37,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6666,9 +7724,9 @@
               "agentSecondsPerTrial": 1123,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 3.3,
-              "costRatio": 1.26,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 3.88,
+              "costRatio": 1.47,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6712,9 +7770,9 @@
               "agentSecondsPerTrial": 1616,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 4.05,
-              "costRatio": 2.16,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 4.63,
+              "costRatio": 2.53,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6758,9 +7816,9 @@
               "agentSecondsPerTrial": 1092,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 4.64,
-              "costRatio": 1.07,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 5.22,
+              "costRatio": 1.26,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6804,9 +7862,9 @@
               "agentSecondsPerTrial": 1273,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 4.9,
-              "costRatio": 1.29,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 5.48,
+              "costRatio": 1.51,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6850,9 +7908,9 @@
               "agentSecondsPerTrial": 1086,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 5.42,
-              "costRatio": 1.45,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 6,
+              "costRatio": 1.7,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6896,9 +7954,9 @@
               "agentSecondsPerTrial": 1132,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 6.27,
-              "costRatio": 1.23,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 6.85,
+              "costRatio": 1.45,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6942,9 +8000,9 @@
               "agentSecondsPerTrial": 1099,
               "nScored": 1170,
               "onFrontier": false,
-              "dominatedById": "pi",
-              "scoreDeficit": 14.09,
-              "costRatio": 1.3,
+              "dominatedById": "freehand-013",
+              "scoreDeficit": 14.67,
+              "costRatio": 1.52,
               "benchmarks": [
                 {
                   "benchmarkId": "deep-swe",
@@ -6967,6 +8025,52 @@
                   "ciIsUpperBound": true,
                   "passAll3Rate": 42.53,
                   "costPerTrialUsd": 0.06021,
+                  "nTasks": 87,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                }
+              ]
+            },
+            {
+              "harnessId": "rlm",
+              "name": "RLM",
+              "vendor": "MIT OASYS lab (Alex Zhang)",
+              "color": "#F28C28",
+              "version": "0.1.4",
+              "passRate": 24.48,
+              "ciLower": 19.38,
+              "ciUpper": 30.31,
+              "costPerTrialUsd": 0.01936,
+              "costPerPassUsd": 0.08395,
+              "passAll3Rate": 12.64,
+              "tokensPerTrial": 180300,
+              "agentSecondsPerTrial": 454.3,
+              "nScored": 1170,
+              "onFrontier": true,
+              "dominatedById": null,
+              "scoreDeficit": null,
+              "costRatio": null,
+              "benchmarks": [
+                {
+                  "benchmarkId": "deep-swe",
+                  "name": "DeepSWE v1.1",
+                  "passRate": 3.55,
+                  "ciLower": 1.44,
+                  "ciUpper": 8.85,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 0,
+                  "costPerTrialUsd": 0.02485,
+                  "nTasks": 108,
+                  "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
+                },
+                {
+                  "benchmarkId": "terminal-bench-2.1",
+                  "name": "Terminal-Bench 2.1",
+                  "passRate": 45.4,
+                  "ciLower": 35.41,
+                  "ciUpper": 55.78,
+                  "ciIsUpperBound": true,
+                  "passAll3Rate": 25.29,
+                  "costPerTrialUsd": 0.01254,
                   "nTasks": 87,
                   "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard"
                 }

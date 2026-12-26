@@ -1,13 +1,13 @@
 # ProChoice Daily Ingestion Summary
 
-- Generated at: 2026-12-25T13:19:25.366Z
-- Snapshot hash: `ef182dc9f60a10e1`
-- Unmapped allowlisted records: 531
+- Generated at: 2026-12-26T12:39:47.522Z
+- Snapshot hash: `ec3c39c4e2c7c090`
+- Unmapped allowlisted records: 532
 
 ## Mandatory Source Health
 | Source | Status | Rows | Stale Days | Note |
 | :--- | :--- | ---: | ---: | :--- |
-| Artificial Analysis Frontier Suite | OK | 715 | 0 | OK |
+| Artificial Analysis Frontier Suite | OK | 716 | 0 | OK |
 | Aikido Arena Real-World CVE Detection | OK | 15 | 0 | OK |
 | ARC Prize (ARC-AGI-3 Semi-Private) | OK | 105 | 0 | OK |
 | Collinear CWE-bench v2 (150 Held-Out Private Tasks) | OK | 28 | 0 | OK |
@@ -15,12 +15,12 @@
 | Epoch AI Benchmark Hub (2 Frontier Benchmarks) | OK | 215 | 0 | OK |
 | FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | OK | 130 | 0 | OK |
 | LMArena Style-Controlled & Agent Parquet Leaderboards | OK | 930 | 0 | OK |
-| Harness Leaderboard (TB 2.1 + DeepSWE) | OK | 150 | 0 | OK |
+| Harness Leaderboard (TB 2.1 + DeepSWE) | OK | 174 | 0 | OK |
 | LiveBench 2.0 Contamination-Free Suite | OK | 47 | 0 | livebench_long_agentic: Pinned to 20261106; newer upstream LiveBench release 20261216 available |
 | Vals AI Frontier Suite (8 Benchmarks) | OK | 478 | 0 | OK |
 | DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 824 | 0 | OK |
 | Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 464 | 0 | OK |
-| ToneBench Script Writing | OK | 180 | 0 | OK |
+| ToneBench Script Writing | OK | 182 | 0 | OK |
 | First-Party API Pricing (LiteLLM Verified SKUs) | OK | 77 | 0 | OK |
 
 ## Domain Coverage
@@ -58,7 +58,7 @@
 | lmarena_creative_writing | writing | ACTIVE | 9 | 0.00 | 81% | N/A | HEALTHY |
 | tonebench_writing | writing | ACTIVE | 9 | 0.08 | 17% | N/A | WARNING |
 | lmarena_webdev | design_code | ACTIVE | 9 | 0.00 | 92% | 0.96 | HEALTHY |
-| designarena_website | design_code | ACTIVE | 9 | 0.00 | 89% | 0.97 | HEALTHY |
+| designarena_website | design_code | ACTIVE | 9 | 0.00 | 92% | 0.97 | HEALTHY |
 | designarena_svg | design_code | ACTIVE | 9 | 0.00 | 86% | 0.95 | HEALTHY |
 | designarena_3d | design_code | ACTIVE | 9 | 0.00 | 94% | 0.96 | HEALTHY |
 | designarena_gamedev | design_code | ACTIVE | 9 | 0.00 | 86% | 0.95 | HEALTHY |

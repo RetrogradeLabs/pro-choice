@@ -43,7 +43,7 @@
         </g>
       </g>
       <text x="61" y="29" class="wordmark">prochoice</text>
-      <text x="932" y="28" text-anchor="end" class="meta">6 indices · 47 benchmarks · 2026-12-25</text>
+      <text x="932" y="28" text-anchor="end" class="meta">6 indices · 47 benchmarks · 2026-12-26</text>
       <line x1="0" y1="48" x2="960" y2="48" class="hairline" />
     </g>
 
@@ -118,15 +118,15 @@
       <text x="28" y="73" class="tagline">mobile app, and slide blind arenas.</text>
 
       <g transform="translate(0, -200)">
-        <path class="spark-area" d="M348 260 L367 254.5 L367.9 247.4 L398.2 244.8 L403.7 241.6 L413.6 240.2 L427.4 239.3 L448 230 L448 260 L348 260 Z" />
-        <path class="spark-line" d="M348 260 L367 254.5 L367.9 247.4 L398.2 244.8 L403.7 241.6 L413.6 240.2 L427.4 239.3 L448 230" />
+        <path class="spark-area" d="M348 260 L367 254.4 L367.9 247.4 L398.2 244.8 L403.7 241.5 L413.6 240.1 L427.4 239.1 L448 230 L448 260 L348 260 Z" />
+        <path class="spark-line" d="M348 260 L367 254.4 L367.9 247.4 L398.2 244.8 L403.7 241.5 L413.6 240.1 L427.4 239.1 L448 230" />
         <circle cx="348" cy="260" r="1.8" class="spark-dot" />
-        <circle cx="367" cy="254.5" r="1.8" class="spark-dot" />
+        <circle cx="367" cy="254.4" r="1.8" class="spark-dot" />
         <circle cx="367.9" cy="247.4" r="1.8" class="spark-dot" />
         <circle cx="398.2" cy="244.8" r="1.8" class="spark-dot" />
-        <circle cx="403.7" cy="241.6" r="1.8" class="spark-dot" />
-        <circle cx="413.6" cy="240.2" r="1.8" class="spark-dot" />
-        <circle cx="427.4" cy="239.3" r="1.8" class="spark-dot" />
+        <circle cx="403.7" cy="241.5" r="1.8" class="spark-dot" />
+        <circle cx="413.6" cy="240.1" r="1.8" class="spark-dot" />
+        <circle cx="427.4" cy="239.1" r="1.8" class="spark-dot" />
         <circle cx="448" cy="230" r="2.8" class="spark-end" />
       </g>
 
@@ -140,7 +140,7 @@
       <text x="28" y="139" class="label">Best value</text>
       <polygon points="105,131.4 106.1,133.9 108.6,135 106.1,136.1 105,138.6 103.9,136.1 101.4,135 103.9,133.9" fill="#1c6099" />
       <text x="116" y="139" clip-path="url(#name-clip)"><tspan class="sec-name">Muse Ember 1.1</tspan><tspan dx="7" class="effort">Max</tspan></text>
-      <text x="452" y="139" text-anchor="end" class="sec-val">68.9 · $0.017</text>
+      <text x="452" y="139" text-anchor="end" class="sec-val">68.8 · $0.017</text>
     </g>
 
     <g id="cell-research" transform="translate(480, 209.5)">
@@ -210,10 +210,11 @@
       <text x="28" y="73" class="tagline">and fixed open-model control suites.</text>
 
       <g transform="translate(-480, -360)">
-        <path class="spark-area" d="M828 420 L897 414.9 L928 390 L928 420 L828 420 Z" />
-        <path class="spark-line" d="M828 420 L897 414.9 L928 390" />
+        <path class="spark-area" d="M828 420 L914.1 391.5 L923.7 391.2 L928 390 L928 420 L828 420 Z" />
+        <path class="spark-line" d="M828 420 L914.1 391.5 L923.7 391.2 L928 390" />
         <circle cx="828" cy="420" r="1.8" class="spark-dot" />
-        <circle cx="897" cy="414.9" r="1.8" class="spark-dot" />
+        <circle cx="914.1" cy="391.5" r="1.8" class="spark-dot" />
+        <circle cx="923.7" cy="391.2" r="1.8" class="spark-dot" />
         <circle cx="928" cy="390" r="2.8" class="spark-end" />
       </g>
 
@@ -226,8 +227,8 @@
 
       <text x="28" y="139" class="label">Best value</text>
       <circle cx="105" cy="135" r="3.1" fill="#55534e" />
-      <text x="116" y="139" clip-path="url(#name-clip)"><tspan class="sec-name">Bionic</tspan><tspan dx="7" class="effort">v0.1.4</tspan></text>
-      <text x="452" y="139" text-anchor="end" class="sec-val">47.0% · $0.22</text>
+      <text x="116" y="139" clip-path="url(#name-clip)"><tspan class="sec-name">goose</tspan><tspan dx="7" class="effort">v1.63.0</tspan></text>
+      <text x="452" y="139" text-anchor="end" class="sec-val">46.7% · $0.19</text>
     </g>
 
     <g id="footer">
