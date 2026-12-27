@@ -3,8 +3,8 @@
     "sourceId": "artificial-analysis",
     "label": "Artificial Analysis Frontier Suite",
     "status": "ok",
-    "fetchedAt": "2026-12-26T12:39:47.522Z",
-    "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+    "fetchedAt": "2026-12-27T12:51:24.485Z",
+    "lastHealthyAt": "2026-12-27T12:51:24.485Z",
     "staleDays": 0,
     "rowCount": 716,
     "license": "Public Benchmarks / Attribution Required",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
         "message": null
       },
       {
@@ -28,7 +28,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
         "message": null
       },
       {
@@ -38,7 +38,7 @@
         "rejectedCount": 1,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
         "message": null
       },
       {
@@ -48,7 +48,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
         "message": null
       },
       {
@@ -58,7 +58,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
         "message": null
       },
       {
@@ -68,7 +68,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
         "message": null
       },
       {
@@ -78,7 +78,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
         "message": null
       },
       {
@@ -88,7 +88,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
         "message": null
       }
     ],
@@ -264,7 +264,7 @@
         "ciUpper": null,
         "battleCount": null,
         "measuredCostUsd": null,
-        "suiteCostUsd": 0.371877,
+        "suiteCostUsd": 0.29119,
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
@@ -314,7 +314,7 @@
         "ciUpper": null,
         "battleCount": null,
         "measuredCostUsd": null,
-        "suiteCostUsd": 0.547476,
+        "suiteCostUsd": 0.832809,
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
@@ -843,7 +843,7 @@
         "ciUpper": null,
         "battleCount": null,
         "measuredCostUsd": null,
-        "suiteCostUsd": 6.864888,
+        "suiteCostUsd": 9.958996,
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
@@ -1577,7 +1577,7 @@
         "ciUpper": null,
         "battleCount": null,
         "measuredCostUsd": null,
-        "suiteCostUsd": 0.223571,
+        "suiteCostUsd": 0.299021,
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,

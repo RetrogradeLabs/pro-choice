@@ -2,24 +2,24 @@
   "health": {
     "sourceId": "frontier-harness",
     "label": "FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0)",
-    "status": "ok",
-    "fetchedAt": "2026-12-26T12:39:47.522Z",
+    "status": "degraded",
+    "fetchedAt": "2026-12-27T12:51:24.485Z",
     "lastHealthyAt": "2026-12-26T12:39:47.522Z",
-    "staleDays": 0,
+    "staleDays": 1,
     "rowCount": 130,
     "license": "Public Research Leaderboard / Attribution Required",
     "sourceUrl": "https://frontierharness.org/leaderboard/v1.1/",
-    "message": null,
+    "message": "harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses); retained 6 cached slices",
     "subFeeds": [
       {
         "benchmarkId": "__harness_leaderboard__",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 130,
         "rejectedCount": 53,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-26T12:39:47.522Z",
-        "message": null
+        "message": "harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses)"
       }
     ],
     "pricingHealth": null

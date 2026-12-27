@@ -3,8 +3,8 @@
     "sourceId": "arcprize",
     "label": "ARC Prize (ARC-AGI-3 Semi-Private)",
     "status": "ok",
-    "fetchedAt": "2026-12-26T12:39:47.522Z",
-    "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+    "fetchedAt": "2026-12-27T12:51:24.485Z",
+    "lastHealthyAt": "2026-12-27T12:51:24.485Z",
     "staleDays": 0,
     "rowCount": 105,
     "license": "Public Research Leaderboard / Attribution Required",
@@ -18,7 +18,7 @@
         "rejectedCount": 1,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-26T12:39:47.522Z",
+        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
         "message": null
       }
     ],
