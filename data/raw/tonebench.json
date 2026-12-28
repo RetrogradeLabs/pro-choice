@@ -3,8 +3,8 @@
     "sourceId": "tonebench",
     "label": "ToneBench Script Writing",
     "status": "ok",
-    "fetchedAt": "2026-12-27T12:51:24.485Z",
-    "lastHealthyAt": "2026-12-27T12:51:24.485Z",
+    "fetchedAt": "2026-12-28T15:53:30.806Z",
+    "lastHealthyAt": "2026-12-28T15:53:30.806Z",
     "staleDays": 0,
     "rowCount": 182,
     "license": "Public Research Leaderboard / Attribution Required",
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-27T12:51:24.485Z",
+        "lastHealthyAt": "2026-12-28T15:53:30.806Z",
         "message": null
       }
     ],

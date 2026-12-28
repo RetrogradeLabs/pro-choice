@@ -1,7 +1,7 @@
 # ProChoice Daily Ingestion Summary
 
-- Generated at: 2026-12-27T12:51:24.485Z
-- Snapshot hash: `63293930567cdbcc`
+- Generated at: 2026-12-28T15:53:30.806Z
+- Snapshot hash: `3c31e5a1e6fd183e`
 - Unmapped allowlisted records: 533
 
 ## Mandatory Source Health
@@ -13,12 +13,12 @@
 | Collinear CWE-bench v2 (150 Held-Out Private Tasks) | OK | 28 | 0 | OK |
 | CyberArena Attack-Defense CTF (mc-v1) | OK | 14 | 0 | OK |
 | Epoch AI Benchmark Hub (2 Frontier Benchmarks) | OK | 215 | 0 | OK |
-| FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | DEGRADED | 130 | 1 | harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses); retained 6 cached slices |
+| FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | DEGRADED | 130 | 2 | harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses); retained 6 cached slices |
 | LMArena Style-Controlled & Agent Parquet Leaderboards | OK | 930 | 0 | OK |
 | Harness Leaderboard (TB 2.1 + DeepSWE) | OK | 174 | 0 | OK |
 | LiveBench 2.0 Contamination-Free Suite | OK | 47 | 0 | livebench_long_agentic: Pinned to 20261106; newer upstream LiveBench release 20261216 available |
 | Vals AI Frontier Suite (8 Benchmarks) | OK | 478 | 0 | OK |
-| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 827 | 0 | OK |
+| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 830 | 0 | OK |
 | Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 464 | 0 | OK |
 | ToneBench Script Writing | OK | 182 | 0 | OK |
 | First-Party API Pricing (LiteLLM Verified SKUs) | OK | 77 | 0 | OK |
@@ -28,7 +28,7 @@
 | :--- | :--- | ---: | ---: | ---: |
 | Coding | coding-v3.0.0 | 70 | 78 | 9 |
 | Writing | writing-v5.0.0 | 40 | 154 | 8 |
-| Design | design-code-v4.0.0 | 69 | 69 | 9 |
+| Design | design-code-v4.0.0 | 70 | 69 | 9 |
 | Research | research-v5.0.0 | 63 | 235 | 9 |
 | Cyber | cyber-v3.0.0 | 31 | 8 | 9 |
 | Harnesses | harnesses-v3.0.0 | 56 | 2 | 12 |
@@ -58,7 +58,7 @@
 | lmarena_creative_writing | writing | ACTIVE | 9 | 0.00 | 81% | N/A | HEALTHY |
 | tonebench_writing | writing | ACTIVE | 9 | 0.08 | 17% | N/A | WARNING |
 | lmarena_webdev | design_code | ACTIVE | 9 | 0.00 | 92% | 0.96 | HEALTHY |
-| designarena_website | design_code | ACTIVE | 9 | 0.00 | 92% | 0.96 | HEALTHY |
+| designarena_website | design_code | ACTIVE | 9 | 0.00 | 89% | 0.97 | HEALTHY |
 | designarena_svg | design_code | ACTIVE | 9 | 0.00 | 86% | 0.95 | HEALTHY |
 | designarena_3d | design_code | ACTIVE | 9 | 0.00 | 94% | 0.96 | HEALTHY |
 | designarena_gamedev | design_code | ACTIVE | 9 | 0.00 | 89% | 0.95 | HEALTHY |
