@@ -1,24 +1,24 @@
 # ProChoice Daily Ingestion Summary
 
-- Generated at: 2026-12-28T15:53:30.806Z
-- Snapshot hash: `3c31e5a1e6fd183e`
-- Unmapped allowlisted records: 533
+- Generated at: 2026-12-29T14:44:18.290Z
+- Snapshot hash: `4db329a6d9989a5f`
+- Unmapped allowlisted records: 546
 
 ## Mandatory Source Health
 | Source | Status | Rows | Stale Days | Note |
 | :--- | :--- | ---: | ---: | :--- |
-| Artificial Analysis Frontier Suite | OK | 716 | 0 | OK |
+| Artificial Analysis Frontier Suite | OK | 730 | 0 | OK |
 | Aikido Arena Real-World CVE Detection | OK | 15 | 0 | OK |
 | ARC Prize (ARC-AGI-3 Semi-Private) | OK | 105 | 0 | OK |
 | Collinear CWE-bench v2 (150 Held-Out Private Tasks) | OK | 28 | 0 | OK |
 | CyberArena Attack-Defense CTF (mc-v1) | OK | 14 | 0 | OK |
 | Epoch AI Benchmark Hub (2 Frontier Benchmarks) | OK | 215 | 0 | OK |
-| FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | DEGRADED | 130 | 2 | harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses); retained 6 cached slices |
-| LMArena Style-Controlled & Agent Parquet Leaderboards | OK | 930 | 0 | OK |
+| FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | DEGRADED | 130 | 3 | harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses); retained 6 cached slices |
+| LMArena Style-Controlled & Agent Parquet Leaderboards | OK | 935 | 0 | OK |
 | Harness Leaderboard (TB 2.1 + DeepSWE) | OK | 174 | 0 | OK |
 | LiveBench 2.0 Contamination-Free Suite | OK | 47 | 0 | livebench_long_agentic: Pinned to 20261106; newer upstream LiveBench release 20261216 available |
 | Vals AI Frontier Suite (8 Benchmarks) | OK | 478 | 0 | OK |
-| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 830 | 0 | OK |
+| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 831 | 0 | OK |
 | Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 464 | 0 | OK |
 | ToneBench Script Writing | OK | 182 | 0 | OK |
 | First-Party API Pricing (LiteLLM Verified SKUs) | OK | 77 | 0 | OK |
@@ -26,16 +26,16 @@
 ## Domain Coverage
 | Domain | Epoch | Eligible | Provisional | Frontier Curves |
 | :--- | :--- | ---: | ---: | ---: |
-| Coding | coding-v3.0.0 | 70 | 78 | 9 |
+| Coding | coding-v3.0.0 | 70 | 80 | 9 |
 | Writing | writing-v5.0.0 | 40 | 154 | 8 |
 | Design | design-code-v4.0.0 | 70 | 69 | 9 |
-| Research | research-v5.0.0 | 63 | 235 | 9 |
+| Research | research-v5.0.0 | 63 | 237 | 9 |
 | Cyber | cyber-v3.0.0 | 31 | 8 | 9 |
 | Harnesses | harnesses-v3.0.0 | 56 | 2 | 12 |
 
 ## Longitudinal Epoch Linking
-- coding-v3.0.0/standardized vs coding-v2.0.0.json: Verified Mean-Sigma link (n=55, labs=9, r=0.970)
-- writing-v5.0.0/native vs writing-v4.0.0.json: Verified Mean-Sigma link (n=39, labs=8, r=0.992)
+- coding-v3.0.0/standardized vs coding-v2.0.0.json: Verified Mean-Sigma link (n=55, labs=9, r=0.972)
+- writing-v5.0.0/native vs writing-v4.0.0.json: Verified Mean-Sigma link (n=39, labs=8, r=0.991)
 - design-code-v4.0.0/native vs design-code-v3.0.0.json: Verified Mean-Sigma link (n=69, labs=9, r=0.996)
 - research-v5.0.0/native vs research-v4.0.0.json: Verified Mean-Sigma link (n=51, labs=9, r=0.980)
 - cyber-v3.0.0/native vs cyber-v2.0.0.json: Verified Mean-Sigma link (n=33, labs=9, r=0.995)
@@ -48,17 +48,17 @@
 
 | Benchmark | Domain | State | Top Labs | S_index | Sep | LOO Tau | Status |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
-| frontiercode_2_0 | coding | ACTIVE | 9 | 0.19 | 50% | 0.96 | HEALTHY |
+| frontiercode_2_0 | coding | ACTIVE | 9 | 0.19 | 50% | 0.95 | HEALTHY |
 | epoch_cursorbench | coding | ACTIVE | 5 | N/A | N/A | 0.98 | WARNING |
-| lmarena_agent | coding | ACTIVE | 9 | 0.00 | 78% | 0.95 | HEALTHY |
-| surge_sudo_l7 | coding | ACTIVE | 8 | 0.08 | 54% | 0.97 | HEALTHY |
+| lmarena_agent | coding | ACTIVE | 9 | 0.00 | 72% | 0.95 | HEALTHY |
+| surge_sudo_l7 | coding | ACTIVE | 8 | 0.08 | 54% | 0.96 | HEALTHY |
 | vals_code_migration | coding | ACTIVE | 9 | 0.00 | 83% | 0.98 | HEALTHY |
 | livebench_long_agentic | coding | ACTIVE | 9 | 0.25 | 39% | 0.98 | WARNING |
 | aa_agent_frontiercode | harnesses | ACTIVE | 8 | 0.16 | 54% | N/A | HEALTHY |
 | lmarena_creative_writing | writing | ACTIVE | 9 | 0.00 | 81% | N/A | HEALTHY |
 | tonebench_writing | writing | ACTIVE | 9 | 0.08 | 17% | N/A | WARNING |
 | lmarena_webdev | design_code | ACTIVE | 9 | 0.00 | 92% | 0.96 | HEALTHY |
-| designarena_website | design_code | ACTIVE | 9 | 0.00 | 89% | 0.97 | HEALTHY |
+| designarena_website | design_code | ACTIVE | 9 | 0.00 | 92% | 0.97 | HEALTHY |
 | designarena_svg | design_code | ACTIVE | 9 | 0.00 | 86% | 0.95 | HEALTHY |
 | designarena_3d | design_code | ACTIVE | 9 | 0.00 | 94% | 0.96 | HEALTHY |
 | designarena_gamedev | design_code | ACTIVE | 9 | 0.00 | 89% | 0.95 | HEALTHY |
@@ -69,12 +69,12 @@
 | critpt_v2_hard | research | ACTIVE | 9 | 0.42 | 36% | 0.99 | WARNING |
 | aa_analyst_agent | research | ACTIVE | 7 | 0.87 | 29% | 1.00 | WARNING |
 | aa_mka | research | ACTIVE | 7 | 0.58 | 52% | 1.00 | WARNING |
-| aa_briefcase | research | ACTIVE | 9 | 0.00 | 92% | 0.95 | HEALTHY |
-| aa_harvey_lab | research | ACTIVE | 7 | 0.48 | 48% | 0.99 | WARNING |
-| lmarena_factuality | research | ACTIVE | 9 | 0.00 | 92% | 0.95 | HEALTHY |
+| aa_briefcase | research | ACTIVE | 9 | 0.00 | 92% | 0.96 | HEALTHY |
+| aa_harvey_lab | research | ACTIVE | 7 | 0.48 | 48% | 1.00 | WARNING |
+| lmarena_factuality | research | ACTIVE | 9 | 0.00 | 94% | 0.95 | HEALTHY |
 | vals_legal_research | research | ACTIVE | 8 | 0.04 | 14% | 0.99 | WARNING |
 | vals_finance_agent | research | ACTIVE | 9 | 0.21 | 19% | 0.99 | WARNING |
-| vals_emb | research | ACTIVE | 9 | 0.03 | 19% | 1.00 | WARNING |
+| vals_emb | research | ACTIVE | 9 | 0.03 | 19% | 0.99 | WARNING |
 | vals_tax_agent | research | ACTIVE | 9 | 0.01 | 47% | 0.94 | WARNING |
 | vals_mystery_mechanism | research | ACTIVE | 9 | 0.00 | 67% | 0.99 | HEALTHY |
 | vals_medcode | research | ACTIVE | 9 | 0.00 | 72% | 0.97 | HEALTHY |
@@ -84,12 +84,12 @@
 | surge_dayjob_healthcare | research | ACTIVE | 9 | 0.50 | 64% | 0.99 | HEALTHY |
 | surge_corecraft | research | ACTIVE | 9 | N/A | N/A | 0.99 | WARNING |
 | surge_riemann | research | ACTIVE | 9 | 0.38 | 50% | 0.99 | HEALTHY |
-| epoch_frontiermath_t13 | research | ACTIVE | 9 | 0.00 | 72% | 0.97 | HEALTHY |
+| epoch_frontiermath_t13 | research | ACTIVE | 9 | 0.00 | 72% | 0.96 | HEALTHY |
 | arc_agi_3 | research | ACTIVE | 6 | 0.00 | 73% | 0.97 | HEALTHY |
 | lmarena_agent_work | research | ACTIVE | 9 | 0.00 | 75% | 0.96 | HEALTHY |
 | vals_a2j | research | ACTIVE | 9 | 0.00 | 58% | 0.98 | HEALTHY |
 | surge_dayjob_tax | research | ACTIVE | 9 | 0.52 | 31% | 1.00 | WARNING |
-| surge_handbook | research | ACTIVE | 9 | 0.50 | 36% | 1.00 | WARNING |
+| surge_handbook | research | ACTIVE | 9 | 0.50 | 36% | 0.99 | WARNING |
 | surge_chartography | research | ACTIVE | 9 | 0.40 | 42% | 0.99 | WARNING |
 | surge_complex_constraints | research | ACTIVE | 9 | 0.54 | 28% | 1.00 | WARNING |
 | cwe_bench_v2 | cyber | ACTIVE | 9 | 0.55 | 53% | N/A | WARNING |
