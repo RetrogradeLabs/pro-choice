@@ -3,8 +3,8 @@
     "sourceId": "pricing",
     "label": "First-Party API Pricing (LiteLLM Verified SKUs)",
     "status": "ok",
-    "fetchedAt": "2026-12-29T14:44:18.290Z",
-    "lastHealthyAt": "2026-12-29T14:44:18.290Z",
+    "fetchedAt": "2026-12-30T13:51:37.124Z",
+    "lastHealthyAt": "2026-12-30T13:51:37.124Z",
     "staleDays": 0,
     "rowCount": 77,
     "license": "MIT / Public API",
@@ -18,7 +18,7 @@
       "rejectedCount": 0,
       "consecutiveDropDays": 0,
       "lastLowCountDate": null,
-      "lastHealthyAt": "2026-12-29T14:44:18.290Z",
+      "lastHealthyAt": "2026-12-30T13:51:37.124Z",
       "message": null
     }
   },
