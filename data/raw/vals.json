@@ -3,10 +3,10 @@
     "sourceId": "vals",
     "label": "Vals AI Frontier Suite (8 Benchmarks)",
     "status": "ok",
-    "fetchedAt": "2026-12-30T13:51:37.124Z",
-    "lastHealthyAt": "2026-12-30T13:51:37.124Z",
+    "fetchedAt": "2026-12-31T14:04:31.857Z",
+    "lastHealthyAt": "2026-12-31T14:04:31.857Z",
     "staleDays": 0,
-    "rowCount": 478,
+    "rowCount": 479,
     "license": "Public Benchmarks / Attribution Required",
     "sourceUrl": "https://www.vals.ai/benchmarks",
     "message": null,
@@ -18,7 +18,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-30T13:51:37.124Z",
+        "lastHealthyAt": "2026-12-31T14:04:31.857Z",
         "message": null
       },
       {
@@ -28,7 +28,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-30T13:51:37.124Z",
+        "lastHealthyAt": "2026-12-31T14:04:31.857Z",
         "message": null
       },
       {
@@ -38,7 +38,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-30T13:51:37.124Z",
+        "lastHealthyAt": "2026-12-31T14:04:31.857Z",
         "message": null
       },
       {
@@ -48,17 +48,17 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-30T13:51:37.124Z",
+        "lastHealthyAt": "2026-12-31T14:04:31.857Z",
         "message": null
       },
       {
         "benchmarkId": "vals_legal_research",
         "status": "ok",
-        "rowCount": 52,
+        "rowCount": 53,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-30T13:51:37.124Z",
+        "lastHealthyAt": "2026-12-31T14:04:31.857Z",
         "message": null
       },
       {
@@ -68,7 +68,7 @@
         "rejectedCount": 4,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-30T13:51:37.124Z",
+        "lastHealthyAt": "2026-12-31T14:04:31.857Z",
         "message": null
       },
       {
@@ -78,7 +78,7 @@
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-30T13:51:37.124Z",
+        "lastHealthyAt": "2026-12-31T14:04:31.857Z",
         "message": null
       },
       {
@@ -88,7 +88,7 @@
         "rejectedCount": 1,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
-        "lastHealthyAt": "2026-12-30T13:51:37.124Z",
+        "lastHealthyAt": "2026-12-31T14:04:31.857Z",
         "message": null
       }
     ],
@@ -4803,7 +4803,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4829,7 +4829,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4855,7 +4855,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4881,7 +4881,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4907,7 +4907,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4933,7 +4933,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4959,7 +4959,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -4986,7 +4986,33 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
+        "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
+      },
+      {
+        "sourceId": "vals",
+        "sourceRowId": "vals:legal_research:alibaba/qwen4-max",
+        "benchmarkId": "vals_legal_research",
+        "benchmarkVersion": "2",
+        "domainId": "research",
+        "rawModelName": "alibaba/qwen4-max",
+        "rawProvider": "alibaba",
+        "rawEffort": "xhigh",
+        "rawHarness": null,
+        "observedHarness": "Direct API",
+        "harnessRegime": "native",
+        "rawScore": 59.62,
+        "seRaw": 3.41,
+        "ciHalfWidth": 6.6836,
+        "ciLower": null,
+        "ciUpper": null,
+        "battleCount": 208,
+        "measuredCostUsd": 1.339915,
+        "suiteCostUsd": null,
+        "measuredInputTokens": null,
+        "measuredOutputTokens": null,
+        "evalDate": null,
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5012,7 +5038,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5038,7 +5064,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5065,7 +5091,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5091,7 +5117,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5117,7 +5143,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5143,7 +5169,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5169,7 +5195,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5195,7 +5221,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5221,7 +5247,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5247,7 +5273,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5273,7 +5299,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5300,7 +5326,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5326,7 +5352,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5352,7 +5378,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5378,7 +5404,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5404,7 +5430,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5431,7 +5457,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5457,7 +5483,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5483,7 +5509,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5509,7 +5535,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5535,7 +5561,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5561,7 +5587,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5587,7 +5613,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5613,7 +5639,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5639,7 +5665,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5665,7 +5691,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5691,7 +5717,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5717,7 +5743,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5743,7 +5769,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5769,7 +5795,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5795,7 +5821,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5821,7 +5847,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5847,7 +5873,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5873,7 +5899,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5899,7 +5925,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5925,7 +5951,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5951,7 +5977,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -5978,7 +6004,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6004,7 +6030,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6030,7 +6056,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6056,7 +6082,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6082,7 +6108,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6108,7 +6134,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {
@@ -6134,7 +6160,7 @@
         "measuredInputTokens": null,
         "measuredOutputTokens": null,
         "evalDate": null,
-        "publishedDate": "2026-12-22",
+        "publishedDate": "2026-12-30",
         "sourceUrl": "https://www.vals.ai/benchmarks/legal_research"
       },
       {

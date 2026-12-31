@@ -1,24 +1,24 @@
 # ProChoice Daily Ingestion Summary
 
-- Generated at: 2026-12-30T13:51:37.124Z
-- Snapshot hash: `b1d88cdaf34b9677`
-- Unmapped allowlisted records: 546
+- Generated at: 2026-12-31T14:04:31.857Z
+- Snapshot hash: `c322083aa20f6191`
+- Unmapped allowlisted records: 547
 
 ## Mandatory Source Health
 | Source | Status | Rows | Stale Days | Note |
 | :--- | :--- | ---: | ---: | :--- |
-| Artificial Analysis Frontier Suite | OK | 730 | 0 | OK |
+| Artificial Analysis Frontier Suite | OK | 731 | 0 | OK |
 | Aikido Arena Real-World CVE Detection | OK | 15 | 0 | OK |
 | ARC Prize (ARC-AGI-3 Semi-Private) | OK | 105 | 0 | OK |
 | Collinear CWE-bench v2 (150 Held-Out Private Tasks) | OK | 28 | 0 | OK |
 | CyberArena Attack-Defense CTF (mc-v1) | OK | 14 | 0 | OK |
 | Epoch AI Benchmark Hub (2 Frontier Benchmarks) | OK | 215 | 0 | OK |
-| FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | DEGRADED | 130 | 4 | harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses); retained 6 cached slices |
+| FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | DEGRADED | 130 | 5 | harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses); retained 6 cached slices |
 | LMArena Style-Controlled & Agent Parquet Leaderboards | OK | 936 | 0 | OK |
 | Harness Leaderboard (TB 2.1 + DeepSWE) | OK | 174 | 0 | OK |
 | LiveBench 2.0 Contamination-Free Suite | OK | 47 | 0 | livebench_long_agentic: Pinned to 20261106; newer upstream LiveBench release 20261216 available |
-| Vals AI Frontier Suite (8 Benchmarks) | OK | 478 | 0 | OK |
-| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 834 | 0 | OK |
+| Vals AI Frontier Suite (8 Benchmarks) | OK | 479 | 0 | OK |
+| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 835 | 0 | OK |
 | Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 464 | 0 | OK |
 | ToneBench Script Writing | OK | 182 | 0 | OK |
 | First-Party API Pricing (LiteLLM Verified SKUs) | OK | 77 | 0 | OK |
@@ -58,21 +58,21 @@
 | lmarena_creative_writing | writing | ACTIVE | 9 | 0.00 | 81% | N/A | HEALTHY |
 | tonebench_writing | writing | ACTIVE | 9 | 0.08 | 17% | N/A | WARNING |
 | lmarena_webdev | design_code | ACTIVE | 9 | 0.00 | 89% | 0.96 | HEALTHY |
-| designarena_website | design_code | ACTIVE | 9 | 0.00 | 92% | 0.97 | HEALTHY |
+| designarena_website | design_code | ACTIVE | 9 | 0.00 | 89% | 0.97 | HEALTHY |
 | designarena_svg | design_code | ACTIVE | 9 | 0.00 | 86% | 0.95 | HEALTHY |
 | designarena_3d | design_code | ACTIVE | 9 | 0.00 | 94% | 0.96 | HEALTHY |
-| designarena_gamedev | design_code | ACTIVE | 9 | 0.00 | 86% | 0.96 | HEALTHY |
+| designarena_gamedev | design_code | ACTIVE | 9 | 0.00 | 86% | 0.95 | HEALTHY |
 | designarena_dataviz | design_code | ACTIVE | 9 | 0.00 | 75% | 0.99 | HEALTHY |
 | designarena_mobileapps | design_code | ACTIVE | 8 | 0.00 | 79% | 0.98 | HEALTHY |
 | designarena_slides | design_code | ACTIVE | 8 | 0.00 | 79% | 0.99 | HEALTHY |
-| mlcr_aa | research | ACTIVE | 9 | 0.30 | 44% | 0.98 | WARNING |
-| critpt_v2_hard | research | ACTIVE | 9 | 0.42 | 36% | 0.99 | WARNING |
+| mlcr_aa | research | ACTIVE | 9 | 0.30 | 44% | 0.97 | WARNING |
+| critpt_v2_hard | research | ACTIVE | 9 | 0.42 | 36% | 0.98 | WARNING |
 | aa_analyst_agent | research | ACTIVE | 7 | 0.87 | 29% | 1.00 | WARNING |
 | aa_mka | research | ACTIVE | 7 | 0.58 | 52% | 1.00 | WARNING |
 | aa_briefcase | research | ACTIVE | 9 | 0.00 | 92% | 0.96 | HEALTHY |
 | aa_harvey_lab | research | ACTIVE | 7 | 0.48 | 48% | 1.00 | WARNING |
 | lmarena_factuality | research | ACTIVE | 9 | 0.00 | 94% | 0.95 | HEALTHY |
-| vals_legal_research | research | ACTIVE | 8 | 0.04 | 14% | 0.99 | WARNING |
+| vals_legal_research | research | ACTIVE | 9 | 0.23 | 11% | 0.99 | WARNING |
 | vals_finance_agent | research | ACTIVE | 9 | 0.21 | 19% | 0.99 | WARNING |
 | vals_emb | research | ACTIVE | 9 | 0.03 | 19% | 0.99 | WARNING |
 | vals_tax_agent | research | ACTIVE | 9 | 0.01 | 47% | 0.94 | WARNING |
@@ -80,7 +80,7 @@
 | vals_medcode | research | ACTIVE | 9 | 0.00 | 72% | 0.97 | HEALTHY |
 | surge_gdp_xlsx | research | ACTIVE | 9 | 0.25 | 28% | 0.99 | WARNING |
 | surge_dayjob_finance | research | ACTIVE | 9 | 0.29 | 56% | 0.99 | HEALTHY |
-| surge_dayjob_law | research | ACTIVE | 8 | 0.13 | 64% | 1.00 | HEALTHY |
+| surge_dayjob_law | research | ACTIVE | 8 | 0.13 | 64% | 0.99 | HEALTHY |
 | surge_dayjob_healthcare | research | ACTIVE | 9 | 0.50 | 64% | 0.99 | HEALTHY |
 | surge_corecraft | research | ACTIVE | 9 | N/A | N/A | 0.99 | WARNING |
 | surge_riemann | research | ACTIVE | 9 | 0.38 | 50% | 0.99 | HEALTHY |
