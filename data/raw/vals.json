@@ -2,94 +2,94 @@
   "health": {
     "sourceId": "vals",
     "label": "Vals AI Frontier Suite (8 Benchmarks)",
-    "status": "ok",
-    "fetchedAt": "2026-12-31T14:04:31.857Z",
+    "status": "degraded",
+    "fetchedAt": "2027-01-01T14:43:15.548Z",
     "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-    "staleDays": 0,
+    "staleDays": 1,
     "rowCount": 479,
     "license": "Public Benchmarks / Attribution Required",
     "sourceUrl": "https://www.vals.ai/benchmarks",
-    "message": null,
+    "message": "endpoint error for vals_a2j: Vals refusal_fallback module missing models payload; retained 27 cached rows; endpoint error for vals_code_migration: Vals refusal_fallback module missing models payload; retained 34 cached rows; endpoint error for vals_emb: Vals refusal_fallback module missing models payload; retained 61 cached rows; endpoint error for vals_finance_agent: Vals refusal_fallback module missing models payload; retained 58 cached rows; endpoint error for vals_legal_research: Vals refusal_fallback module missing models payload; retained 53 cached rows; endpoint error for vals_medcode: Vals refusal_fallback module missing models payload; retained 106 cached rows; endpoint error for vals_mystery_mechanism: Vals refusal_fallback module missing models payload; retained 39 cached rows; endpoint error for vals_tax_agent: Vals refusal_fallback module missing models payload; retained 101 cached rows",
     "subFeeds": [
       {
         "benchmarkId": "vals_a2j",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 27,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-        "message": null
+        "message": "endpoint error for vals_a2j: Vals refusal_fallback module missing models payload"
       },
       {
         "benchmarkId": "vals_code_migration",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 34,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-        "message": null
+        "message": "endpoint error for vals_code_migration: Vals refusal_fallback module missing models payload"
       },
       {
         "benchmarkId": "vals_emb",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 61,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-        "message": null
+        "message": "endpoint error for vals_emb: Vals refusal_fallback module missing models payload"
       },
       {
         "benchmarkId": "vals_finance_agent",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 58,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-        "message": null
+        "message": "endpoint error for vals_finance_agent: Vals refusal_fallback module missing models payload"
       },
       {
         "benchmarkId": "vals_legal_research",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 53,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-        "message": null
+        "message": "endpoint error for vals_legal_research: Vals refusal_fallback module missing models payload"
       },
       {
         "benchmarkId": "vals_medcode",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 106,
-        "rejectedCount": 4,
+        "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-        "message": null
+        "message": "endpoint error for vals_medcode: Vals refusal_fallback module missing models payload"
       },
       {
         "benchmarkId": "vals_mystery_mechanism",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 39,
         "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-        "message": null
+        "message": "endpoint error for vals_mystery_mechanism: Vals refusal_fallback module missing models payload"
       },
       {
         "benchmarkId": "vals_tax_agent",
-        "status": "ok",
+        "status": "degraded",
         "rowCount": 101,
-        "rejectedCount": 1,
+        "rejectedCount": 0,
         "consecutiveDropDays": 0,
         "lastLowCountDate": null,
         "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-        "message": null
+        "message": "endpoint error for vals_tax_agent: Vals refusal_fallback module missing models payload"
       }
     ],
     "pricingHealth": null
