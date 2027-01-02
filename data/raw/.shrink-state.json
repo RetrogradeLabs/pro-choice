@@ -1,7 +1,7 @@
 {
   "harness-leaderboard::__harness_leaderboard__": {
-    "consecutiveDropDays": 1,
-    "lastLowCountDate": "2027-01-01",
+    "consecutiveDropDays": 2,
+    "lastLowCountDate": "2027-01-02",
     "baselineRowCount": 174
   }
 }

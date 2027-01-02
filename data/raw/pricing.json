@@ -3,8 +3,8 @@
     "sourceId": "pricing",
     "label": "First-Party API Pricing (LiteLLM Verified SKUs)",
     "status": "ok",
-    "fetchedAt": "2027-01-01T14:43:15.548Z",
-    "lastHealthyAt": "2027-01-01T14:43:15.548Z",
+    "fetchedAt": "2027-01-02T13:15:31.830Z",
+    "lastHealthyAt": "2027-01-02T13:15:31.830Z",
     "staleDays": 0,
     "rowCount": 77,
     "license": "MIT / Public API",
@@ -18,7 +18,7 @@
       "rejectedCount": 0,
       "consecutiveDropDays": 0,
       "lastLowCountDate": null,
-      "lastHealthyAt": "2027-01-01T14:43:15.548Z",
+      "lastHealthyAt": "2027-01-02T13:15:31.830Z",
       "message": null
     }
   },
@@ -366,9 +366,9 @@
         "servingProvider": "google",
         "apiSku": "gemini/gemini-3.7-flash",
         "modelSlug": "gemini-3.7-flash",
-        "inputPer1mUsd": 0.75,
-        "outputPer1mUsd": 3.75,
-        "cachedInputPer1mUsd": 0.075,
+        "inputPer1mUsd": 1.5,
+        "outputPer1mUsd": 7.5,
+        "cachedInputPer1mUsd": 0.15,
         "contextWindow": 1048576,
         "releaseDate": "2026-06-18",
         "sourceId": "litellm"

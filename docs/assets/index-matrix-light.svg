@@ -43,7 +43,7 @@
         </g>
       </g>
       <text x="61" y="29" class="wordmark">prochoice</text>
-      <text x="932" y="28" text-anchor="end" class="meta">6 indices · 47 benchmarks · 2027-01-01</text>
+      <text x="932" y="28" text-anchor="end" class="meta">6 indices · 47 benchmarks · 2027-01-02</text>
       <line x1="0" y1="48" x2="960" y2="48" class="hairline" />
     </g>
 
@@ -90,10 +90,10 @@
       <text x="28" y="73" class="tagline">private held-out long-form scripts.</text>
 
       <g transform="translate(-480, -40)">
-        <path class="spark-area" d="M828 100 L874 88.3 L889.8 86.4 L896.4 79.5 L912.2 72.4 L928 70 L928 100 L828 100 Z" />
-        <path class="spark-line" d="M828 100 L874 88.3 L889.8 86.4 L896.4 79.5 L912.2 72.4 L928 70" />
+        <path class="spark-area" d="M828 100 L880.5 89.7 L889.8 86.4 L896.4 79.5 L912.2 72.4 L928 70 L928 100 L828 100 Z" />
+        <path class="spark-line" d="M828 100 L880.5 89.7 L889.8 86.4 L896.4 79.5 L912.2 72.4 L928 70" />
         <circle cx="828" cy="100" r="1.8" class="spark-dot" />
-        <circle cx="874" cy="88.3" r="1.8" class="spark-dot" />
+        <circle cx="880.5" cy="89.7" r="1.8" class="spark-dot" />
         <circle cx="889.8" cy="86.4" r="1.8" class="spark-dot" />
         <circle cx="896.4" cy="79.5" r="1.8" class="spark-dot" />
         <circle cx="912.2" cy="72.4" r="1.8" class="spark-dot" />
@@ -119,17 +119,17 @@
       <text x="28" y="73" class="tagline">mobile app, and slide blind arenas.</text>
 
       <g transform="translate(0, -200)">
-        <path class="spark-area" d="M348 260 L367 254.4 L367.9 247.5 L398.4 245 L403.8 241.3 L408.6 240.7 L413.5 240.3 L427.4 238.9 L437.4 233.5 L448 230 L448 260 L348 260 Z" />
-        <path class="spark-line" d="M348 260 L367 254.4 L367.9 247.5 L398.4 245 L403.8 241.3 L408.6 240.7 L413.5 240.3 L427.4 238.9 L437.4 233.5 L448 230" />
+        <path class="spark-area" d="M348 260 L367 254.5 L367.9 247.5 L398.4 245.1 L403.8 241.4 L408.6 240.9 L413.5 240.3 L427.4 238.9 L437.4 233.6 L448 230 L448 260 L348 260 Z" />
+        <path class="spark-line" d="M348 260 L367 254.5 L367.9 247.5 L398.4 245.1 L403.8 241.4 L408.6 240.9 L413.5 240.3 L427.4 238.9 L437.4 233.6 L448 230" />
         <circle cx="348" cy="260" r="1.8" class="spark-dot" />
-        <circle cx="367" cy="254.4" r="1.8" class="spark-dot" />
+        <circle cx="367" cy="254.5" r="1.8" class="spark-dot" />
         <circle cx="367.9" cy="247.5" r="1.8" class="spark-dot" />
-        <circle cx="398.4" cy="245" r="1.8" class="spark-dot" />
-        <circle cx="403.8" cy="241.3" r="1.8" class="spark-dot" />
-        <circle cx="408.6" cy="240.7" r="1.8" class="spark-dot" />
+        <circle cx="398.4" cy="245.1" r="1.8" class="spark-dot" />
+        <circle cx="403.8" cy="241.4" r="1.8" class="spark-dot" />
+        <circle cx="408.6" cy="240.9" r="1.8" class="spark-dot" />
         <circle cx="413.5" cy="240.3" r="1.8" class="spark-dot" />
         <circle cx="427.4" cy="238.9" r="1.8" class="spark-dot" />
-        <circle cx="437.4" cy="233.5" r="1.8" class="spark-dot" />
+        <circle cx="437.4" cy="233.6" r="1.8" class="spark-dot" />
         <circle cx="448" cy="230" r="2.8" class="spark-end" />
       </g>
 

@@ -3,23 +3,23 @@
     "sourceId": "harness-leaderboard",
     "label": "Harness Leaderboard (TB 2.1 + DeepSWE)",
     "status": "degraded",
-    "fetchedAt": "2027-01-01T14:43:15.548Z",
+    "fetchedAt": "2027-01-02T13:15:31.830Z",
     "lastHealthyAt": "2026-12-31T14:04:31.857Z",
     "staleDays": 1,
     "rowCount": 174,
     "license": "Apache-2.0",
     "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-    "message": "harness board shrunk from 174 rows (6 slices) to 145 rows (5 slices) (day 1/3); retained 6 cached slices",
+    "message": "harness board shrunk from 174 rows (6 slices) to 145 rows (5 slices) (day 2/3); retained 6 cached slices",
     "subFeeds": [
       {
         "benchmarkId": "__harness_leaderboard__",
         "status": "degraded",
         "rowCount": 174,
         "rejectedCount": 0,
-        "consecutiveDropDays": 1,
-        "lastLowCountDate": "2027-01-01",
+        "consecutiveDropDays": 2,
+        "lastLowCountDate": "2027-01-02",
         "lastHealthyAt": "2026-12-31T14:04:31.857Z",
-        "message": "harness board shrunk from 174 rows (6 slices) to 145 rows (5 slices) (day 1/3)"
+        "message": "harness board shrunk from 174 rows (6 slices) to 145 rows (5 slices) (day 2/3)"
       }
     ],
     "pricingHealth": null

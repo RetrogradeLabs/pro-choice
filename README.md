@@ -19,13 +19,13 @@ Open-source LLM leaderboard and coding agent harness benchmark by [Retrograde La
 
 ## Live composite indices
 
-Snapshot `b3572a85b6a697a6`, updated `2027-01-01` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
+Snapshot `3f494c55d6b0bed7`, updated `2027-01-02` from 15 live benchmark and first-party pricing feeds across 47 active private and live benchmarks with unique dataset lineages within each domain. Default model picks cover the five Western providers shown on initial load; toggle DeepSeek, Moonshot, Alibaba, and Zhipu on [prochoice.industries](https://prochoice.industries) to compare all nine.
 
 | Composite index | Active benchmarks | Budget | Best value | Top score |
 | :--- | :---: | :--- | :--- | :--- |
 | [Coding](https://prochoice.industries/coding) | 6 | GPT-6 Luna at 21.8, \$0.0048 | N/A | Claude Opus 5.6 at 90.0, \$2.20 |
 | [Writing](https://prochoice.industries/writing) | 2 | GPT-6 Luna at 45.7, \$0.0030 | Gemini 4 Carbon at 77.8, \$0.12 | GPT-6.3 Astra at 80.6, \$0.24 |
-| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 49.5, \$0.0050 | Muse Ember 1.1 at 68.6, \$0.017 | GPT-6.3 Astra at 95.3, \$2.76 |
+| [Design](https://prochoice.industries/design) | 8 | GPT-6 Luna at 49.6, \$0.0050 | Muse Ember 1.1 at 68.6, \$0.017 | GPT-6.3 Astra at 95.3, \$2.76 |
 | [Research](https://prochoice.industries/research) | 27 | Muse Ember 1.1 at 55.4, \$0.093 | Claude Opus 5.6 at 70.4, \$2.20 | GPT-6.3 Astra at 75.8, \$9.33 |
 | [Cyber](https://prochoice.industries/cyber) | 3 | GPT-6.1 Terra at 56.4, \$0.44 | GPT-6.2 Sol at 68.6, \$0.80 | Claude Opus 5.6 at 78.4, \$1.82 |
 | [Harnesses](https://prochoice.industries/harnesses) | 1 (+3 controlled) | RLM at 11.6%, \$0.036 | goose at 46.7%, \$0.19 | Oppi at 48.5%, \$0.24 |

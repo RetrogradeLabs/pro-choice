@@ -1,7 +1,7 @@
 # ProChoice Daily Ingestion Summary
 
-- Generated at: 2027-01-01T14:43:15.548Z
-- Snapshot hash: `b3572a85b6a697a6`
+- Generated at: 2027-01-02T13:15:31.830Z
+- Snapshot hash: `3f494c55d6b0bed7`
 - Unmapped allowlisted records: 547
 
 ## Mandatory Source Health
@@ -13,12 +13,12 @@
 | Collinear CWE-bench v2 (150 Held-Out Private Tasks) | OK | 28 | 0 | OK |
 | CyberArena Attack-Defense CTF (mc-v1) | OK | 14 | 0 | OK |
 | Epoch AI Benchmark Hub (2 Frontier Benchmarks) | OK | 215 | 0 | OK |
-| FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | DEGRADED | 130 | 6 | harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses); retained 6 cached slices |
+| FrontierHarness Eval v1.1 (TB 2.1 + TB 4.0) | DEGRADED | 130 | 7 | harness board error: Incomplete FrontierHarness board (5/6 models, 0 pooled harnesses); retained 6 cached slices |
 | LMArena Style-Controlled & Agent Parquet Leaderboards | OK | 936 | 0 | OK |
-| Harness Leaderboard (TB 2.1 + DeepSWE) | DEGRADED | 174 | 1 | harness board shrunk from 174 rows (6 slices) to 145 rows (5 slices) (day 1/3); retained 6 cached slices |
+| Harness Leaderboard (TB 2.1 + DeepSWE) | DEGRADED | 174 | 1 | harness board shrunk from 174 rows (6 slices) to 145 rows (5 slices) (day 2/3); retained 6 cached slices |
 | LiveBench 2.0 Contamination-Free Suite | OK | 47 | 0 | livebench_long_agentic: Pinned to 20261106; newer upstream LiveBench release 20261216 available |
 | Vals AI Frontier Suite (8 Benchmarks) | DEGRADED | 479 | 1 | endpoint error for vals_a2j: Vals refusal_fallback module missing models payload; retained 27 cached rows; endpoint error for vals_code_migration: Vals refusal_fallback module missing models payload; retained 34 cached rows; endpoint error for vals_emb: Vals refusal_fallback module missing models payload; retained 61 cached rows; endpoint error for vals_finance_agent: Vals refusal_fallback module missing models payload; retained 58 cached rows; endpoint error for vals_legal_research: Vals refusal_fallback module missing models payload; retained 53 cached rows; endpoint error for vals_medcode: Vals refusal_fallback module missing models payload; retained 106 cached rows; endpoint error for vals_mystery_mechanism: Vals refusal_fallback module missing models payload; retained 39 cached rows; endpoint error for vals_tax_agent: Vals refusal_fallback module missing models payload; retained 101 cached rows |
-| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 836 | 0 | OK |
+| DesignArena Visual & Agentic Arenas (7 Modalities) | OK | 838 | 0 | OK |
 | Surge AI Frontier Benchmarks (11 Benchmarks) | OK | 464 | 0 | OK |
 | ToneBench Script Writing | OK | 182 | 0 | OK |
 | First-Party API Pricing (LiteLLM Verified SKUs) | OK | 77 | 0 | OK |
@@ -36,7 +36,7 @@
 ## Longitudinal Epoch Linking
 - coding-v3.0.0/standardized vs coding-v2.0.0.json: Verified Mean-Sigma link (n=53, labs=9, r=0.972)
 - writing-v5.0.0/native vs writing-v4.0.0.json: Verified Mean-Sigma link (n=39, labs=8, r=0.991)
-- design-code-v4.0.0/native vs design-code-v3.0.0.json: Verified Mean-Sigma link (n=69, labs=9, r=0.996)
+- design-code-v4.0.0/native vs design-code-v3.0.0.json: Verified Mean-Sigma link (n=69, labs=9, r=0.997)
 - research-v5.0.0/native vs research-v4.0.0.json: Verified Mean-Sigma link (n=49, labs=9, r=0.982)
 - cyber-v3.0.0/native vs cyber-v2.0.0.json: Verified Mean-Sigma link (n=33, labs=9, r=0.995)
 - harnesses-v3.0.0/native vs harnesses-v2.0.0.json: Construct shift detected (r=0.849 < 0.85); epoch scales are incomparable
@@ -59,12 +59,12 @@
 | tonebench_writing | writing | ACTIVE | 9 | 0.08 | 17% | N/A | WARNING |
 | lmarena_webdev | design_code | ACTIVE | 9 | 0.00 | 89% | 0.97 | HEALTHY |
 | designarena_website | design_code | ACTIVE | 9 | 0.00 | 92% | 0.96 | HEALTHY |
-| designarena_svg | design_code | ACTIVE | 9 | 0.00 | 86% | 0.96 | HEALTHY |
-| designarena_3d | design_code | ACTIVE | 9 | 0.00 | 94% | 0.96 | HEALTHY |
+| designarena_svg | design_code | ACTIVE | 9 | 0.00 | 86% | 0.95 | HEALTHY |
+| designarena_3d | design_code | ACTIVE | 9 | 0.00 | 97% | 0.96 | HEALTHY |
 | designarena_gamedev | design_code | ACTIVE | 9 | 0.00 | 89% | 0.96 | HEALTHY |
 | designarena_dataviz | design_code | ACTIVE | 9 | 0.00 | 75% | 0.99 | HEALTHY |
 | designarena_mobileapps | design_code | ACTIVE | 8 | 0.00 | 79% | 0.98 | HEALTHY |
-| designarena_slides | design_code | ACTIVE | 8 | 0.00 | 79% | 0.98 | HEALTHY |
+| designarena_slides | design_code | ACTIVE | 8 | 0.00 | 82% | 0.99 | HEALTHY |
 | mlcr_aa | research | ACTIVE | 8 | 0.30 | 46% | 0.97 | WARNING |
 | critpt_v2_hard | research | ACTIVE | 8 | 0.42 | 36% | 0.98 | WARNING |
 | aa_analyst_agent | research | ACTIVE | 6 | 0.66 | 27% | 1.00 | WARNING |
